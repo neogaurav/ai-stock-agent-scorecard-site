@@ -1,21 +1,21 @@
 {
   "totals": {
     "predictions": 265,
-    "resolved": 204,
+    "resolved": 206,
     "CLOSED_EARLY": 34,
     "TARGET_HIT": 89,
-    "STOPPED": 81,
+    "STOPPED": 83,
     "CANCELLED": 24,
     "PENDING_ENTRY": 6,
-    "OPEN": 31
+    "OPEN": 29
   },
   "overall": {
     "n": 265,
-    "resolved": 204,
-    "win_rate": 0.505,
-    "hit_rate": 0.524,
-    "avg_r": 0.034,
-    "total_r": 7.02,
+    "resolved": 206,
+    "win_rate": 0.5,
+    "hit_rate": 0.517,
+    "avg_r": 0.024,
+    "total_r": 5.02,
     "early_closes": 34,
     "early_wins": 14,
     "early_losses": 20,
@@ -24,7 +24,7 @@
     "reentries": 0,
     "reentries_resolved": 0,
     "reentry_avg_r": null,
-    "brier": 0.2393
+    "brier": 0.2382
   },
   "agents": [
     {
@@ -47,11 +47,11 @@
     {
       "agent": "portfolio-manager",
       "n": 126,
-      "resolved": 103,
-      "win_rate": 0.505,
-      "hit_rate": 0.536,
-      "avg_r": 0.031,
-      "total_r": 3.2,
+      "resolved": 104,
+      "win_rate": 0.5,
+      "hit_rate": 0.529,
+      "avg_r": 0.021,
+      "total_r": 2.2,
       "early_closes": 19,
       "early_wins": 7,
       "early_losses": 12,
@@ -64,11 +64,11 @@
     {
       "agent": "trader",
       "n": 128,
-      "resolved": 92,
-      "win_rate": 0.478,
-      "hit_rate": 0.474,
-      "avg_r": -0.002,
-      "total_r": -0.17,
+      "resolved": 93,
+      "win_rate": 0.473,
+      "hit_rate": 0.468,
+      "avg_r": -0.013,
+      "total_r": -1.17,
       "early_closes": 14,
       "early_wins": 7,
       "early_losses": 7,
@@ -82,9 +82,9 @@
   "calibration": [
     {
       "bucket": "under 50%",
-      "n": 108,
-      "stated": 0.417,
-      "actual": 0.444,
+      "n": 110,
+      "stated": 0.416,
+      "actual": 0.436,
       "verdict": "calibrated"
     },
     {
@@ -111,9 +111,9 @@
   ],
   "insights": [
     "event-reviewer leads with +0.44R per call over 9 resolved calls.",
-    "trader is net negative (-0.00R per call); weigh it less or change its horizon.",
-    "portfolio-manager loses on horizons under 30 days (-0.09R) but wins at 30+ (+0.13R).",
-    "trader loses on horizons under 30 days (-0.17R) but wins at 30+ (+0.21R).",
+    "trader is net negative (-0.01R per call); weigh it less or change its horizon.",
+    "portfolio-manager loses on horizons under 30 days (-0.11R) but wins at 30+ (+0.13R).",
+    "trader loses on horizons under 30 days (-0.18R) but wins at 30+ (+0.21R).",
     "portfolio-manager closed 19 calls early (7 up, 12 down, -0.19R on average).",
     "trader closed 14 calls early (7 up, 7 down, -0.10R on average)."
   ],
