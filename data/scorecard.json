@@ -1,21 +1,21 @@
 {
   "totals": {
     "predictions": 265,
-    "resolved": 210,
+    "resolved": 212,
     "CLOSED_EARLY": 34,
     "TARGET_HIT": 91,
-    "STOPPED": 85,
+    "STOPPED": 87,
     "CANCELLED": 24,
     "PENDING_ENTRY": 6,
-    "OPEN": 25
+    "OPEN": 23
   },
   "overall": {
     "n": 265,
-    "resolved": 210,
-    "win_rate": 0.5,
-    "hit_rate": 0.517,
-    "avg_r": 0.026,
-    "total_r": 5.53,
+    "resolved": 212,
+    "win_rate": 0.495,
+    "hit_rate": 0.511,
+    "avg_r": 0.017,
+    "total_r": 3.53,
     "early_closes": 34,
     "early_wins": 14,
     "early_losses": 20,
@@ -24,7 +24,7 @@
     "reentries": 0,
     "reentries_resolved": 0,
     "reentry_avg_r": null,
-    "brier": 0.2382
+    "brier": 0.2384
   },
   "agents": [
     {
@@ -47,11 +47,11 @@
     {
       "agent": "portfolio-manager",
       "n": 126,
-      "resolved": 106,
-      "win_rate": 0.5,
-      "hit_rate": 0.529,
-      "avg_r": 0.023,
-      "total_r": 2.46,
+      "resolved": 107,
+      "win_rate": 0.495,
+      "hit_rate": 0.523,
+      "avg_r": 0.014,
+      "total_r": 1.46,
       "early_closes": 19,
       "early_wins": 7,
       "early_losses": 12,
@@ -64,11 +64,11 @@
     {
       "agent": "trader",
       "n": 128,
-      "resolved": 95,
-      "win_rate": 0.474,
-      "hit_rate": 0.469,
-      "avg_r": -0.01,
-      "total_r": -0.91,
+      "resolved": 96,
+      "win_rate": 0.469,
+      "hit_rate": 0.463,
+      "avg_r": -0.02,
+      "total_r": -1.91,
       "early_closes": 14,
       "early_wins": 7,
       "early_losses": 7,
@@ -82,16 +82,16 @@
   "calibration": [
     {
       "bucket": "under 50%",
-      "n": 112,
+      "n": 113,
       "stated": 0.416,
-      "actual": 0.438,
+      "actual": 0.434,
       "verdict": "calibrated"
     },
     {
       "bucket": "50\u201360%",
-      "n": 60,
-      "stated": 0.515,
-      "actual": 0.633,
+      "n": 61,
+      "stated": 0.516,
+      "actual": 0.623,
       "verdict": "underconfident"
     },
     {
@@ -111,9 +111,9 @@
   ],
   "insights": [
     "event-reviewer leads with +0.44R per call over 9 resolved calls.",
-    "trader is net negative (-0.01R per call); weigh it less or change its horizon.",
-    "portfolio-manager loses on horizons under 30 days (-0.11R) but wins at 30+ (+0.13R).",
-    "trader loses on horizons under 30 days (-0.18R) but wins at 30+ (+0.21R).",
+    "trader is net negative (-0.02R per call); weigh it less or change its horizon.",
+    "portfolio-manager loses on horizons under 30 days (-0.13R) but wins at 30+ (+0.13R).",
+    "trader loses on horizons under 30 days (-0.20R) but wins at 30+ (+0.21R).",
     "portfolio-manager closed 19 calls early (7 up, 12 down, -0.19R on average).",
     "trader closed 14 calls early (7 up, 7 down, -0.10R on average)."
   ],
@@ -682,12 +682,12 @@
       "horizon_days": 21,
       "claim": "Undo failed-gate tranche; base floor 51.1 before 62.6",
       "id": "INTC-portfolio-manager-a4c03400",
-      "status": "OPEN",
-      "r": null,
+      "status": "STOPPED",
+      "r": -1.0,
       "fill_price": 54.8,
       "fill_date": "2026-11-25",
-      "exit_price": null,
-      "exit_date": null,
+      "exit_price": 62.6,
+      "exit_date": "2026-12-01",
       "bars_used": 3,
       "closed_by": null,
       "close_reason": null,
