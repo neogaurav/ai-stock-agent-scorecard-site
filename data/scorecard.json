@@ -6,9 +6,9 @@
     "TARGET_HIT": 91,
     "STOPPED": 87,
     "CANCELLED": 24,
-    "PENDING_ENTRY": 6,
+    "PENDING_ENTRY": 4,
     "OPEN": 20,
-    "CLOSING": 3
+    "CLOSING": 5
   },
   "overall": {
     "n": 265,
@@ -200,16 +200,16 @@
       "horizon_days": 21,
       "claim": "Fade unconfirmed SpaceX spike at 201; 175 before 219",
       "id": "BE-portfolio-manager-b12df450",
-      "status": "PENDING_ENTRY",
+      "status": "CLOSING",
       "r": null,
       "fill_price": null,
       "fill_date": null,
       "exit_price": null,
       "exit_date": null,
       "bars_used": 0,
-      "closed_by": null,
-      "close_reason": null,
-      "closed_on": null
+      "closed_by": "close-BE-event-reviewer-41efe804",
+      "close_reason": "Closed above 217.85 lower high and 200-day; 219 stop hit",
+      "closed_on": "2026-12-02"
     },
     {
       "ticker": "BE",
@@ -223,16 +223,16 @@
       "horizon_days": 21,
       "claim": "Fade SpaceX spike into 201; 175 before 219",
       "id": "BE-trader-0fd570e4",
-      "status": "PENDING_ENTRY",
+      "status": "CLOSING",
       "r": null,
       "fill_price": null,
       "fill_date": null,
       "exit_price": null,
       "exit_date": null,
       "bars_used": 0,
-      "closed_by": null,
-      "close_reason": null,
-      "closed_on": null
+      "closed_by": "close-BE-event-reviewer-41efe804",
+      "close_reason": "Closed above 217.85 lower high and 200-day; 219 stop hit",
+      "closed_on": "2026-12-02"
     },
     {
       "ticker": "PANW",
