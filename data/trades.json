@@ -6201,8 +6201,8 @@
     "horizon_days": 21,
     "confidence": 0.42,
     "claim": "Exit to 0.10x or flat pre-print; 86.5 before 131.15",
-    "status": "OPEN",
-    "status_label": "Open",
+    "status": "CLOSING",
+    "status_label": "Closing at next open",
     "group": "open",
     "entered_on": "2026-11-28",
     "entered_at": 106.79,
@@ -6210,10 +6210,10 @@
     "exited_at": null,
     "r": null,
     "days_held": null,
-    "early": false,
+    "early": true,
     "reentry_of": null,
-    "close_reason": null,
-    "closed_on": null
+    "close_reason": "Q3 guide +20% sequential undercuts the slowdown premise; margin rules conflict",
+    "closed_on": "2026-12-02"
   },
   {
     "id": "TER-trader-81ca3972",

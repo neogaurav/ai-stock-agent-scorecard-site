@@ -7,7 +7,8 @@
     "STOPPED": 87,
     "CANCELLED": 24,
     "PENDING_ENTRY": 6,
-    "OPEN": 23
+    "OPEN": 22,
+    "CLOSING": 1
   },
   "overall": {
     "n": 265,
@@ -475,16 +476,16 @@
       "horizon_days": 21,
       "claim": "Exit to 0.10x or flat pre-print; 86.5 before 131.15",
       "id": "CRDO-portfolio-manager-cccdd47f",
-      "status": "OPEN",
+      "status": "CLOSING",
       "r": null,
       "fill_price": 106.79,
       "fill_date": "2026-11-28",
       "exit_price": null,
       "exit_date": null,
       "bars_used": 2,
-      "closed_by": null,
-      "close_reason": null,
-      "closed_on": null
+      "closed_by": "close-CRDO-event-reviewer-93a45af1",
+      "close_reason": "Q3 guide +20% sequential undercuts the slowdown premise; margin rules conflict",
+      "closed_on": "2026-12-02"
     },
     {
       "ticker": "CRDO",
