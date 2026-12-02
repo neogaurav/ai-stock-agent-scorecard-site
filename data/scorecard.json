@@ -7,8 +7,8 @@
     "STOPPED": 87,
     "CANCELLED": 24,
     "PENDING_ENTRY": 6,
-    "OPEN": 22,
-    "CLOSING": 1
+    "OPEN": 20,
+    "CLOSING": 3
   },
   "overall": {
     "n": 265,
@@ -338,16 +338,16 @@
       "horizon_days": 30,
       "claim": "Fade failed rally at 540; 460 before 590",
       "id": "LITE-portfolio-manager-efea7b7f",
-      "status": "OPEN",
+      "status": "CLOSING",
       "r": null,
       "fill_price": 540.0,
       "fill_date": "2026-11-30",
       "exit_price": null,
       "exit_date": null,
       "bars_used": 2,
-      "closed_by": null,
-      "close_reason": null,
-      "closed_on": null
+      "closed_by": "close-LITE-event-reviewer-0b42aac8",
+      "close_reason": "Upgrade conditions met: closes above 544.38, MRVL print intact, spread above 10%",
+      "closed_on": "2026-12-02"
     },
     {
       "ticker": "LITE",
@@ -361,16 +361,16 @@
       "horizon_days": 30,
       "claim": "Short a failed rally at 540; 460 before 590",
       "id": "LITE-trader-ff22393e",
-      "status": "OPEN",
+      "status": "CLOSING",
       "r": null,
       "fill_price": 540.0,
       "fill_date": "2026-11-30",
       "exit_price": null,
       "exit_date": null,
       "bars_used": 2,
-      "closed_by": null,
-      "close_reason": null,
-      "closed_on": null
+      "closed_by": "close-LITE-event-reviewer-0b42aac8",
+      "close_reason": "Upgrade conditions met: closes above 544.38, MRVL print intact, spread above 10%",
+      "closed_on": "2026-12-02"
     },
     {
       "ticker": "TER",
