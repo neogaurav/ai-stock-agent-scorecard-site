@@ -7,8 +7,8 @@
     "STOPPED": 94,
     "CANCELLED": 24,
     "PENDING_ENTRY": 5,
-    "OPEN": 15,
-    "CLOSING": 3
+    "OPEN": 13,
+    "CLOSING": 5
   },
   "overall": {
     "n": 266,
@@ -155,16 +155,16 @@
       "horizon_days": 38,
       "claim": "Underweight holds; 101.4 retest before 120.2 reclaim",
       "id": "GLW-portfolio-manager-be44175d",
-      "status": "OPEN",
+      "status": "CLOSING",
       "r": null,
       "fill_price": 108.6,
       "fill_date": "2026-12-01",
       "exit_price": null,
       "exit_date": null,
       "bars_used": 1,
-      "closed_by": null,
-      "close_reason": null,
-      "closed_on": null
+      "closed_by": "close-GLW-event-reviewer-4d0741b0",
+      "close_reason": "Restore triggers fired; Hold band reached; short near stop, catalyst unknown",
+      "closed_on": "2026-12-03"
     },
     {
       "ticker": "GLW",
@@ -178,16 +178,16 @@
       "horizon_days": 38,
       "claim": "Underweight holds; 101.4 gap fill before 120.2 reclaim",
       "id": "GLW-trader-f2e3bad2",
-      "status": "OPEN",
+      "status": "CLOSING",
       "r": null,
       "fill_price": 108.6,
       "fill_date": "2026-12-01",
       "exit_price": null,
       "exit_date": null,
       "bars_used": 1,
-      "closed_by": null,
-      "close_reason": null,
-      "closed_on": null
+      "closed_by": "close-GLW-event-reviewer-4d0741b0",
+      "close_reason": "Restore triggers fired; Hold band reached; short near stop, catalyst unknown",
+      "closed_on": "2026-12-03"
     },
     {
       "ticker": "COHR",
