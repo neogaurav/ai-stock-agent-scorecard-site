@@ -6901,8 +6901,8 @@
     "horizon_days": 21,
     "confidence": 0.45,
     "claim": "Trim to half weight into bounce; 185 before 211.5",
-    "status": "OPEN",
-    "status_label": "Open",
+    "status": "CLOSING",
+    "status_label": "Closing at next open",
     "group": "open",
     "entered_on": "2026-11-27",
     "entered_at": 200.0,
@@ -6910,10 +6910,10 @@
     "exited_at": null,
     "r": null,
     "days_held": null,
-    "early": false,
+    "early": true,
     "reentry_of": null,
-    "close_reason": null,
-    "closed_on": null
+    "close_reason": "FQ3 beat but Q4 cRPO guide ~9%; stock -11% after hours, below levels",
+    "closed_on": "2026-12-03"
   },
   {
     "id": "NOW-portfolio-manager-03603130",
@@ -6957,8 +6957,8 @@
     "horizon_days": 21,
     "confidence": 0.45,
     "claim": "Trim into bounce near 200; 185 before 211.5",
-    "status": "OPEN",
-    "status_label": "Open",
+    "status": "CLOSING",
+    "status_label": "Closing at next open",
     "group": "open",
     "entered_on": "2026-11-27",
     "entered_at": 200.0,
@@ -6966,10 +6966,10 @@
     "exited_at": null,
     "r": null,
     "days_held": null,
-    "early": false,
+    "early": true,
     "reentry_of": null,
-    "close_reason": null,
-    "closed_on": null
+    "close_reason": "FQ3 beat but Q4 cRPO guide ~9%; stock -11% after hours, below levels",
+    "closed_on": "2026-12-03"
   },
   {
     "id": "NOW-trader-da43cd9a",
