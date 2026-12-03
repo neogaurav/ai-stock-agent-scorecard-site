@@ -1,22 +1,21 @@
 {
   "totals": {
     "predictions": 267,
-    "resolved": 226,
+    "resolved": 228,
     "CLOSED_EARLY": 35,
     "TARGET_HIT": 95,
-    "STOPPED": 96,
+    "STOPPED": 98,
     "CANCELLED": 24,
     "PENDING_ENTRY": 5,
-    "OPEN": 10,
-    "CLOSING": 2
+    "OPEN": 10
   },
   "overall": {
     "n": 267,
-    "resolved": 226,
-    "win_rate": 0.482,
-    "hit_rate": 0.497,
-    "avg_r": -0.003,
-    "total_r": -0.6,
+    "resolved": 228,
+    "win_rate": 0.478,
+    "hit_rate": 0.492,
+    "avg_r": -0.011,
+    "total_r": -2.6,
     "early_closes": 35,
     "early_wins": 14,
     "early_losses": 21,
@@ -25,7 +24,7 @@
     "reentries": 0,
     "reentries_resolved": 0,
     "reentry_avg_r": null,
-    "brier": 0.2367
+    "brier": 0.2366
   },
   "agents": [
     {
@@ -48,11 +47,11 @@
     {
       "agent": "portfolio-manager",
       "n": 128,
-      "resolved": 114,
-      "win_rate": 0.482,
-      "hit_rate": 0.511,
-      "avg_r": -0.002,
-      "total_r": -0.25,
+      "resolved": 115,
+      "win_rate": 0.478,
+      "hit_rate": 0.505,
+      "avg_r": -0.011,
+      "total_r": -1.25,
       "early_closes": 20,
       "early_wins": 7,
       "early_losses": 13,
@@ -65,11 +64,11 @@
     {
       "agent": "trader",
       "n": 128,
-      "resolved": 103,
-      "win_rate": 0.456,
-      "hit_rate": 0.449,
-      "avg_r": -0.042,
-      "total_r": -4.33,
+      "resolved": 104,
+      "win_rate": 0.452,
+      "hit_rate": 0.444,
+      "avg_r": -0.051,
+      "total_r": -5.33,
       "early_closes": 14,
       "early_wins": 7,
       "early_losses": 7,
@@ -83,17 +82,17 @@
   "calibration": [
     {
       "bucket": "under 50%",
-      "n": 126,
+      "n": 127,
       "stated": 0.417,
-      "actual": 0.421,
+      "actual": 0.417,
       "verdict": "calibrated"
     },
     {
       "bucket": "50\u201360%",
-      "n": 61,
-      "stated": 0.516,
-      "actual": 0.623,
-      "verdict": "underconfident"
+      "n": 62,
+      "stated": 0.515,
+      "actual": 0.613,
+      "verdict": "close"
     },
     {
       "bucket": "60\u201370%",
@@ -112,10 +111,10 @@
   ],
   "insights": [
     "event-reviewer leads with +0.44R per call over 9 resolved calls.",
-    "portfolio-manager is net negative (-0.00R per call); weigh it less or change its horizon.",
-    "trader is net negative (-0.04R per call); weigh it less or change its horizon.",
-    "portfolio-manager loses on horizons under 30 days (-0.10R) but wins at 30+ (+0.08R).",
-    "trader loses on horizons under 30 days (-0.16R) but wins at 30+ (+0.10R).",
+    "portfolio-manager is net negative (-0.01R per call); weigh it less or change its horizon.",
+    "trader is net negative (-0.05R per call); weigh it less or change its horizon.",
+    "portfolio-manager loses on horizons under 30 days (-0.10R) but wins at 30+ (+0.06R).",
+    "trader loses on horizons under 30 days (-0.16R) but wins at 30+ (+0.08R).",
     "portfolio-manager closed 20 calls early (7 up, 13 down, -0.20R on average).",
     "trader closed 14 calls early (7 up, 7 down, -0.10R on average)."
   ],
@@ -178,16 +177,16 @@
       "horizon_days": 38,
       "claim": "Underweight holds; 101.4 retest before 120.2 reclaim",
       "id": "GLW-portfolio-manager-be44175d",
-      "status": "CLOSING",
-      "r": null,
+      "status": "STOPPED",
+      "r": -1.0,
       "fill_price": 108.6,
       "fill_date": "2026-12-01",
-      "exit_price": null,
-      "exit_date": null,
+      "exit_price": 120.2,
+      "exit_date": "2026-12-03",
       "bars_used": 2,
-      "closed_by": "close-GLW-event-reviewer-4d0741b0",
-      "close_reason": "Restore triggers fired; Hold band reached; short near stop, catalyst unknown",
-      "closed_on": "2026-12-03"
+      "closed_by": null,
+      "close_reason": null,
+      "closed_on": null
     },
     {
       "ticker": "GLW",
@@ -201,16 +200,16 @@
       "horizon_days": 38,
       "claim": "Underweight holds; 101.4 gap fill before 120.2 reclaim",
       "id": "GLW-trader-f2e3bad2",
-      "status": "CLOSING",
-      "r": null,
+      "status": "STOPPED",
+      "r": -1.0,
       "fill_price": 108.6,
       "fill_date": "2026-12-01",
-      "exit_price": null,
-      "exit_date": null,
+      "exit_price": 120.2,
+      "exit_date": "2026-12-03",
       "bars_used": 2,
-      "closed_by": "close-GLW-event-reviewer-4d0741b0",
-      "close_reason": "Restore triggers fired; Hold band reached; short near stop, catalyst unknown",
-      "closed_on": "2026-12-03"
+      "closed_by": null,
+      "close_reason": null,
+      "closed_on": null
     },
     {
       "ticker": "COHR",
