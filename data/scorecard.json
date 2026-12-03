@@ -1,21 +1,21 @@
 {
   "totals": {
     "predictions": 267,
-    "resolved": 228,
+    "resolved": 229,
     "CLOSED_EARLY": 35,
     "TARGET_HIT": 95,
-    "STOPPED": 98,
+    "STOPPED": 99,
     "CANCELLED": 24,
     "PENDING_ENTRY": 4,
-    "OPEN": 11
+    "OPEN": 10
   },
   "overall": {
     "n": 267,
-    "resolved": 228,
-    "win_rate": 0.478,
-    "hit_rate": 0.492,
-    "avg_r": -0.011,
-    "total_r": -2.6,
+    "resolved": 229,
+    "win_rate": 0.476,
+    "hit_rate": 0.49,
+    "avg_r": -0.016,
+    "total_r": -3.6,
     "early_closes": 35,
     "early_wins": 14,
     "early_losses": 21,
@@ -47,11 +47,11 @@
     {
       "agent": "portfolio-manager",
       "n": 128,
-      "resolved": 115,
-      "win_rate": 0.478,
-      "hit_rate": 0.505,
-      "avg_r": -0.011,
-      "total_r": -1.25,
+      "resolved": 116,
+      "win_rate": 0.474,
+      "hit_rate": 0.5,
+      "avg_r": -0.019,
+      "total_r": -2.25,
       "early_closes": 20,
       "early_wins": 7,
       "early_losses": 13,
@@ -82,9 +82,9 @@
   "calibration": [
     {
       "bucket": "under 50%",
-      "n": 127,
-      "stated": 0.417,
-      "actual": 0.417,
+      "n": 128,
+      "stated": 0.418,
+      "actual": 0.414,
       "verdict": "calibrated"
     },
     {
@@ -111,9 +111,9 @@
   ],
   "insights": [
     "event-reviewer leads with +0.44R per call over 9 resolved calls.",
-    "portfolio-manager is net negative (-0.01R per call); weigh it less or change its horizon.",
+    "portfolio-manager is net negative (-0.02R per call); weigh it less or change its horizon.",
     "trader is net negative (-0.05R per call); weigh it less or change its horizon.",
-    "portfolio-manager loses on horizons under 30 days (-0.10R) but wins at 30+ (+0.06R).",
+    "portfolio-manager loses on horizons under 30 days (-0.10R) but wins at 30+ (+0.04R).",
     "trader loses on horizons under 30 days (-0.16R) but wins at 30+ (+0.08R).",
     "portfolio-manager closed 20 calls early (7 up, 13 down, -0.20R on average).",
     "trader closed 14 calls early (7 up, 7 down, -0.10R on average)."
@@ -154,12 +154,12 @@
       "horizon_days": 63,
       "claim": "Trim failed rebound at 104; 89 before 117.5",
       "id": "RBRK-portfolio-manager-bbbcb5ee",
-      "status": "OPEN",
-      "r": null,
+      "status": "STOPPED",
+      "r": -1.0,
       "fill_price": 106.54000091552734,
       "fill_date": "2026-12-03",
-      "exit_price": null,
-      "exit_date": null,
+      "exit_price": 117.5,
+      "exit_date": "2026-12-03",
       "bars_used": 1,
       "closed_by": null,
       "close_reason": null,
