@@ -5,8 +5,8 @@
     "CLOSED_EARLY": 35,
     "TARGET_HIT": 95,
     "STOPPED": 99,
-    "CANCELLED": 24,
-    "CLOSING": 1,
+    "CANCELLED": 22,
+    "CLOSING": 3,
     "OPEN": 10,
     "PENDING_ENTRY": 3
   },
@@ -21,7 +21,7 @@
     "early_wins": 14,
     "early_losses": 21,
     "early_avg_r": -0.168,
-    "cancelled": 24,
+    "cancelled": 22,
     "reentries": 0,
     "reentries_resolved": 0,
     "reentry_avg_r": null,
@@ -57,7 +57,7 @@
       "early_wins": 7,
       "early_losses": 13,
       "early_avg_r": -0.196,
-      "cancelled": 7,
+      "cancelled": 6,
       "reentries": 0,
       "reentries_resolved": 0,
       "reentry_avg_r": null
@@ -74,7 +74,7 @@
       "early_wins": 7,
       "early_losses": 7,
       "early_avg_r": -0.102,
-      "cancelled": 17,
+      "cancelled": 16,
       "reentries": 0,
       "reentries_resolved": 0,
       "reentry_avg_r": null
