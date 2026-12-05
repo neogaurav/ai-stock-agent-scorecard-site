@@ -6565,8 +6565,8 @@
     "horizon_days": 40,
     "confidence": 0.45,
     "claim": "Cut to 0.25x below 197.50; 179 before 246.6",
-    "status": "OPEN",
-    "status_label": "Open",
+    "status": "CLOSING",
+    "status_label": "Closing at next open",
     "group": "open",
     "entered_on": "2026-11-25",
     "entered_at": 196.64,
@@ -6574,10 +6574,10 @@
     "exited_at": null,
     "r": null,
     "days_held": null,
-    "early": false,
+    "early": true,
     "reentry_of": null,
-    "close_reason": null,
-    "closed_on": null
+    "close_reason": "Close below 221 Underweight trigger amid AI-capex selloff; rating under review",
+    "closed_on": "2026-12-05"
   },
   {
     "id": "MXL-trader-65fb9905",

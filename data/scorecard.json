@@ -6,8 +6,8 @@
     "TARGET_HIT": 95,
     "STOPPED": 99,
     "CANCELLED": 24,
-    "CLOSING": 1,
-    "OPEN": 10,
+    "CLOSING": 2,
+    "OPEN": 9,
     "PENDING_ENTRY": 3
   },
   "overall": {
