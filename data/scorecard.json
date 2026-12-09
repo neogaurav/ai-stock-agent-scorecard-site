@@ -1,16 +1,16 @@
 {
   "totals": {
-    "predictions": 267,
+    "predictions": 268,
     "resolved": 233,
     "CLOSED_EARLY": 36,
     "TARGET_HIT": 98,
     "STOPPED": 99,
     "CANCELLED": 25,
     "OPEN": 6,
-    "PENDING_ENTRY": 3
+    "PENDING_ENTRY": 4
   },
   "overall": {
-    "n": 267,
+    "n": 268,
     "resolved": 233,
     "win_rate": 0.485,
     "hit_rate": 0.497,
@@ -46,7 +46,7 @@
     },
     {
       "agent": "portfolio-manager",
-      "n": 128,
+      "n": 129,
       "resolved": 117,
       "win_rate": 0.479,
       "hit_rate": 0.505,
@@ -119,6 +119,29 @@
     "trader closed 14 calls early (7 up, 7 down, -0.10R on average)."
   ],
   "recent": [
+    {
+      "ticker": "UBER",
+      "direction": "short",
+      "agent": "portfolio-manager",
+      "issued_at": "2026-12-09T03:01:47+00:00",
+      "entry": 65.0,
+      "stop": 68.3,
+      "target": 61.0,
+      "confidence": 0.47,
+      "horizon_days": 30,
+      "claim": "Sell failed rally at 65; 61.0 before 68.3",
+      "id": "UBER-portfolio-manager-7a353ee5",
+      "status": "PENDING_ENTRY",
+      "r": null,
+      "fill_price": null,
+      "fill_date": null,
+      "exit_price": null,
+      "exit_date": null,
+      "bars_used": 0,
+      "closed_by": null,
+      "close_reason": null,
+      "closed_on": null
+    },
     {
       "ticker": "GLW",
       "direction": "short",
@@ -667,29 +690,6 @@
       "exit_price": null,
       "exit_date": null,
       "bars_used": 8,
-      "closed_by": null,
-      "close_reason": null,
-      "closed_on": null
-    },
-    {
-      "ticker": "HPE",
-      "direction": "short",
-      "agent": "portfolio-manager",
-      "issued_at": "2026-11-25T03:05:34+00:00",
-      "entry": 40.19,
-      "stop": 45.65,
-      "target": 35.6,
-      "confidence": 0.38,
-      "horizon_days": 63,
-      "claim": "Cut to 40% on margin guide; 35.6 before 45.65",
-      "id": "HPE-portfolio-manager-2bf3418f",
-      "status": "STOPPED",
-      "r": -1.0,
-      "fill_price": 40.19,
-      "fill_date": "2026-11-25",
-      "exit_price": 45.65,
-      "exit_date": "2026-12-01",
-      "bars_used": 6,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
