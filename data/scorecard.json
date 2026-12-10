@@ -1,21 +1,21 @@
 {
   "totals": {
     "predictions": 268,
-    "resolved": 233,
+    "resolved": 234,
     "CLOSED_EARLY": 36,
-    "TARGET_HIT": 98,
+    "TARGET_HIT": 99,
     "STOPPED": 99,
     "CANCELLED": 25,
-    "OPEN": 6,
+    "OPEN": 5,
     "PENDING_ENTRY": 4
   },
   "overall": {
     "n": 268,
-    "resolved": 233,
-    "win_rate": 0.485,
-    "hit_rate": 0.497,
-    "avg_r": 0.003,
-    "total_r": 0.76,
+    "resolved": 234,
+    "win_rate": 0.487,
+    "hit_rate": 0.5,
+    "avg_r": 0.007,
+    "total_r": 1.6,
     "early_closes": 36,
     "early_wins": 15,
     "early_losses": 21,
@@ -47,11 +47,11 @@
     {
       "agent": "portfolio-manager",
       "n": 129,
-      "resolved": 117,
-      "win_rate": 0.479,
-      "hit_rate": 0.505,
-      "avg_r": -0.006,
-      "total_r": -0.73,
+      "resolved": 118,
+      "win_rate": 0.483,
+      "hit_rate": 0.51,
+      "avg_r": 0.001,
+      "total_r": 0.1,
       "early_closes": 20,
       "early_wins": 7,
       "early_losses": 13,
@@ -89,10 +89,10 @@
     },
     {
       "bucket": "50\u201360%",
-      "n": 62,
+      "n": 63,
       "stated": 0.515,
-      "actual": 0.613,
-      "verdict": "close"
+      "actual": 0.619,
+      "verdict": "underconfident"
     },
     {
       "bucket": "60\u201370%",
@@ -111,9 +111,8 @@
   ],
   "insights": [
     "event-reviewer leads with +0.41R per call over 10 resolved calls.",
-    "portfolio-manager is net negative (-0.01R per call); weigh it less or change its horizon.",
     "trader is net negative (-0.02R per call); weigh it less or change its horizon.",
-    "portfolio-manager loses on horizons under 30 days (-0.07R) but wins at 30+ (+0.04R).",
+    "portfolio-manager loses on horizons under 30 days (-0.07R) but wins at 30+ (+0.06R).",
     "trader loses on horizons under 30 days (-0.13R) but wins at 30+ (+0.10R).",
     "portfolio-manager closed 20 calls early (7 up, 13 down, -0.20R on average).",
     "trader closed 14 calls early (7 up, 7 down, -0.10R on average)."
