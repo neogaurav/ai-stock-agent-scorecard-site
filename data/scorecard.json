@@ -7,7 +7,8 @@
     "STOPPED": 99,
     "CANCELLED": 25,
     "OPEN": 5,
-    "PENDING_ENTRY": 4
+    "CLOSING": 2,
+    "PENDING_ENTRY": 2
   },
   "overall": {
     "n": 268,
