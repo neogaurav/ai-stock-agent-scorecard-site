@@ -1,6 +1,6 @@
 {
   "totals": {
-    "predictions": 268,
+    "predictions": 269,
     "resolved": 234,
     "CLOSED_EARLY": 36,
     "TARGET_HIT": 99,
@@ -8,10 +8,10 @@
     "CANCELLED": 25,
     "OPEN": 3,
     "CLOSING": 4,
-    "PENDING_ENTRY": 2
+    "PENDING_ENTRY": 3
   },
   "overall": {
-    "n": 268,
+    "n": 269,
     "resolved": 234,
     "win_rate": 0.487,
     "hit_rate": 0.5,
@@ -47,7 +47,7 @@
     },
     {
       "agent": "portfolio-manager",
-      "n": 129,
+      "n": 130,
       "resolved": 118,
       "win_rate": 0.483,
       "hit_rate": 0.51,
@@ -119,6 +119,29 @@
     "trader closed 14 calls early (7 up, 7 down, -0.10R on average)."
   ],
   "recent": [
+    {
+      "ticker": "CRM",
+      "direction": "short",
+      "agent": "portfolio-manager",
+      "issued_at": "2026-12-12T02:39:42+00:00",
+      "entry": 172.0,
+      "stop": 185.5,
+      "target": 155.0,
+      "confidence": 0.45,
+      "horizon_days": 42,
+      "claim": "Sell bounce to 172; 155 before 185.5",
+      "id": "CRM-portfolio-manager-564849e3",
+      "status": "PENDING_ENTRY",
+      "r": null,
+      "fill_price": null,
+      "fill_date": null,
+      "exit_price": null,
+      "exit_date": null,
+      "bars_used": 0,
+      "closed_by": null,
+      "close_reason": null,
+      "closed_on": null
+    },
     {
       "ticker": "UBER",
       "direction": "short",
@@ -660,29 +683,6 @@
       "horizon_days": 21,
       "claim": "Stay token underweight; February low 286.04 before 352.91 reclaim",
       "id": "AMAT-portfolio-manager-97e5c847",
-      "status": "CLOSING",
-      "r": null,
-      "fill_price": 323.76,
-      "fill_date": "2026-11-26",
-      "exit_price": null,
-      "exit_date": null,
-      "bars_used": 11,
-      "closed_by": "close-AMAT-event-reviewer-d40756b6",
-      "close_reason": "10-K filed: FQ4 OCF/NI 1.21x passes full-weight gate; levels updated",
-      "closed_on": "2026-12-12"
-    },
-    {
-      "ticker": "AMAT",
-      "direction": "short",
-      "agent": "trader",
-      "issued_at": "2026-11-26T02:08:25+00:00",
-      "entry": 323.76,
-      "stop": 352.91,
-      "target": 286.04,
-      "confidence": 0.42,
-      "horizon_days": 21,
-      "claim": "Stay underweight; February low 286.04 before 352.91 reclaim",
-      "id": "AMAT-trader-7638ce3d",
       "status": "CLOSING",
       "r": null,
       "fill_price": 323.76,
