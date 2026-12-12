@@ -6621,8 +6621,8 @@
     "horizon_days": 21,
     "confidence": 0.45,
     "claim": "Stay token underweight; February low 286.04 before 352.91 reclaim",
-    "status": "OPEN",
-    "status_label": "Open",
+    "status": "CLOSING",
+    "status_label": "Closing at next open",
     "group": "open",
     "entered_on": "2026-11-26",
     "entered_at": 323.76,
@@ -6630,10 +6630,10 @@
     "exited_at": null,
     "r": null,
     "days_held": null,
-    "early": false,
+    "early": true,
     "reentry_of": null,
-    "close_reason": null,
-    "closed_on": null
+    "close_reason": "10-K filed: FQ4 OCF/NI 1.21x passes full-weight gate; levels updated",
+    "closed_on": "2026-12-12"
   },
   {
     "id": "AMAT-trader-7638ce3d",
@@ -6649,8 +6649,8 @@
     "horizon_days": 21,
     "confidence": 0.42,
     "claim": "Stay underweight; February low 286.04 before 352.91 reclaim",
-    "status": "OPEN",
-    "status_label": "Open",
+    "status": "CLOSING",
+    "status_label": "Closing at next open",
     "group": "open",
     "entered_on": "2026-11-26",
     "entered_at": 323.76,
@@ -6658,10 +6658,10 @@
     "exited_at": null,
     "r": null,
     "days_held": null,
-    "early": false,
+    "early": true,
     "reentry_of": null,
-    "close_reason": null,
-    "closed_on": null
+    "close_reason": "10-K filed: FQ4 OCF/NI 1.21x passes full-weight gate; levels updated",
+    "closed_on": "2026-12-12"
   },
   {
     "id": "HPE-portfolio-manager-ddfbd102",

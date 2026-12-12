@@ -6,8 +6,8 @@
     "TARGET_HIT": 99,
     "STOPPED": 99,
     "CANCELLED": 25,
-    "OPEN": 5,
-    "CLOSING": 2,
+    "OPEN": 3,
+    "CLOSING": 4,
     "PENDING_ENTRY": 2
   },
   "overall": {
@@ -660,16 +660,16 @@
       "horizon_days": 21,
       "claim": "Stay token underweight; February low 286.04 before 352.91 reclaim",
       "id": "AMAT-portfolio-manager-97e5c847",
-      "status": "OPEN",
+      "status": "CLOSING",
       "r": null,
       "fill_price": 323.76,
       "fill_date": "2026-11-26",
       "exit_price": null,
       "exit_date": null,
       "bars_used": 11,
-      "closed_by": null,
-      "close_reason": null,
-      "closed_on": null
+      "closed_by": "close-AMAT-event-reviewer-d40756b6",
+      "close_reason": "10-K filed: FQ4 OCF/NI 1.21x passes full-weight gate; levels updated",
+      "closed_on": "2026-12-12"
     },
     {
       "ticker": "AMAT",
@@ -683,16 +683,16 @@
       "horizon_days": 21,
       "claim": "Stay underweight; February low 286.04 before 352.91 reclaim",
       "id": "AMAT-trader-7638ce3d",
-      "status": "OPEN",
+      "status": "CLOSING",
       "r": null,
       "fill_price": 323.76,
       "fill_date": "2026-11-26",
       "exit_price": null,
       "exit_date": null,
       "bars_used": 11,
-      "closed_by": null,
-      "close_reason": null,
-      "closed_on": null
+      "closed_by": "close-AMAT-event-reviewer-d40756b6",
+      "close_reason": "10-K filed: FQ4 OCF/NI 1.21x passes full-weight gate; levels updated",
+      "closed_on": "2026-12-12"
     }
   ]
 }
