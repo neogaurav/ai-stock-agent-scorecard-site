@@ -136,7 +136,7 @@
       "fill_date": null,
       "exit_price": null,
       "exit_date": null,
-      "bars_used": 1,
+      "bars_used": 2,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -159,7 +159,7 @@
       "fill_date": null,
       "exit_price": null,
       "exit_date": null,
-      "bars_used": 3,
+      "bars_used": 4,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -182,7 +182,7 @@
       "fill_date": null,
       "exit_price": null,
       "exit_date": null,
-      "bars_used": 7,
+      "bars_used": 8,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -274,7 +274,7 @@
       "fill_date": "2026-12-01",
       "exit_price": 262.0,
       "exit_date": "2026-12-02",
-      "bars_used": 9,
+      "bars_used": 10,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -481,7 +481,7 @@
       "fill_date": "2026-11-30",
       "exit_price": 251.0,
       "exit_date": "2026-12-02",
-      "bars_used": 11,
+      "bars_used": 12,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -504,7 +504,7 @@
       "fill_date": "2026-11-30",
       "exit_price": 251.0,
       "exit_date": "2026-12-02",
-      "bars_used": 11,
+      "bars_used": 12,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -573,7 +573,7 @@
       "fill_date": "2026-11-28",
       "exit_price": 113.83,
       "exit_date": "2026-12-03",
-      "bars_used": 11,
+      "bars_used": 12,
       "closed_by": "close-CRDO-event-reviewer-93a45af1",
       "close_reason": "Q3 guide +20% sequential undercuts the slowdown premise; margin rules conflict",
       "closed_on": "2026-12-02"
@@ -688,7 +688,7 @@
       "fill_date": "2026-11-26",
       "exit_price": 307.14,
       "exit_date": "2026-12-14",
-      "bars_used": 12,
+      "bars_used": 13,
       "closed_by": "close-AMAT-event-reviewer-d40756b6",
       "close_reason": "10-K filed: FQ4 OCF/NI 1.21x passes full-weight gate; levels updated",
       "closed_on": "2026-12-12"
