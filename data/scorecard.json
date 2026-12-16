@@ -7,7 +7,8 @@
     "STOPPED": 101,
     "CANCELLED": 27,
     "OPEN": 1,
-    "PENDING_ENTRY": 3
+    "CLOSING": 1,
+    "PENDING_ENTRY": 2
   },
   "overall": {
     "n": 269,
@@ -177,16 +178,16 @@
       "horizon_days": 35,
       "claim": "Fade at 120s resistance with falling SMH; 106 before 133",
       "id": "GLW-portfolio-manager-3827a3cc",
-      "status": "PENDING_ENTRY",
+      "status": "CLOSING",
       "r": null,
       "fill_price": null,
       "fill_date": null,
       "exit_price": null,
       "exit_date": null,
       "bars_used": 8,
-      "closed_by": null,
-      "close_reason": null,
-      "closed_on": null
+      "closed_by": "close-GLW-event-reviewer-a939d7b6",
+      "close_reason": "Close below 100 met the decision's Sell condition; levels above price are stale",
+      "closed_on": "2026-12-16"
     },
     {
       "ticker": "RBRK",
