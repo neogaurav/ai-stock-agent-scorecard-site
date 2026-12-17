@@ -1,27 +1,25 @@
 {
   "totals": {
     "predictions": 269,
-    "resolved": 238,
+    "resolved": 239,
     "CLOSED_EARLY": 38,
     "TARGET_HIT": 99,
-    "STOPPED": 101,
-    "CANCELLED": 27,
-    "OPEN": 1,
-    "CLOSING": 1,
+    "STOPPED": 102,
+    "CANCELLED": 28,
     "PENDING_ENTRY": 2
   },
   "overall": {
     "n": 269,
-    "resolved": 238,
-    "win_rate": 0.487,
-    "hit_rate": 0.495,
-    "avg_r": 0.003,
-    "total_r": 0.74,
+    "resolved": 239,
+    "win_rate": 0.485,
+    "hit_rate": 0.493,
+    "avg_r": -0.002,
+    "total_r": -0.43,
     "early_closes": 38,
     "early_wins": 17,
     "early_losses": 21,
     "early_avg_r": -0.123,
-    "cancelled": 27,
+    "cancelled": 28,
     "reentries": 0,
     "reentries_resolved": 0,
     "reentry_avg_r": null,
@@ -31,11 +29,11 @@
     {
       "agent": "event-reviewer",
       "n": 11,
-      "resolved": 10,
-      "win_rate": 0.8,
-      "hit_rate": 0.875,
-      "avg_r": 0.406,
-      "total_r": 4.06,
+      "resolved": 11,
+      "win_rate": 0.727,
+      "hit_rate": 0.778,
+      "avg_r": 0.263,
+      "total_r": 2.89,
       "early_closes": 2,
       "early_wins": 1,
       "early_losses": 1,
@@ -57,7 +55,7 @@
       "early_wins": 8,
       "early_losses": 13,
       "early_avg_r": -0.16,
-      "cancelled": 7,
+      "cancelled": 8,
       "reentries": 0,
       "reentries_resolved": 0,
       "reentry_avg_r": null
@@ -90,10 +88,10 @@
     },
     {
       "bucket": "50\u201360%",
-      "n": 63,
+      "n": 64,
       "stated": 0.515,
-      "actual": 0.619,
-      "verdict": "underconfident"
+      "actual": 0.609,
+      "verdict": "close"
     },
     {
       "bucket": "60\u201370%",
@@ -111,7 +109,7 @@
     }
   ],
   "insights": [
-    "event-reviewer leads with +0.41R per call over 10 resolved calls.",
+    "event-reviewer leads with +0.26R per call over 11 resolved calls.",
     "portfolio-manager is net negative (-0.00R per call); weigh it less or change its horizon.",
     "trader is net negative (-0.03R per call); weigh it less or change its horizon.",
     "portfolio-manager loses on horizons under 30 days (-0.06R) but wins at 30+ (+0.04R).",
@@ -138,7 +136,7 @@
       "fill_date": null,
       "exit_price": null,
       "exit_date": null,
-      "bars_used": 3,
+      "bars_used": 4,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -161,7 +159,7 @@
       "fill_date": null,
       "exit_price": null,
       "exit_date": null,
-      "bars_used": 5,
+      "bars_used": 6,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -178,13 +176,13 @@
       "horizon_days": 35,
       "claim": "Fade at 120s resistance with falling SMH; 106 before 133",
       "id": "GLW-portfolio-manager-3827a3cc",
-      "status": "CLOSING",
+      "status": "CANCELLED",
       "r": null,
       "fill_price": null,
       "fill_date": null,
       "exit_price": null,
       "exit_date": null,
-      "bars_used": 9,
+      "bars_used": 10,
       "closed_by": "close-GLW-event-reviewer-a939d7b6",
       "close_reason": "Close below 100 met the decision's Sell condition; levels above price are stale",
       "closed_on": "2026-12-16"
@@ -276,7 +274,7 @@
       "fill_date": "2026-12-01",
       "exit_price": 262.0,
       "exit_date": "2026-12-02",
-      "bars_used": 11,
+      "bars_used": 12,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -483,7 +481,7 @@
       "fill_date": "2026-11-30",
       "exit_price": 251.0,
       "exit_date": "2026-12-02",
-      "bars_used": 13,
+      "bars_used": 14,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -506,7 +504,7 @@
       "fill_date": "2026-11-30",
       "exit_price": 251.0,
       "exit_date": "2026-12-02",
-      "bars_used": 13,
+      "bars_used": 14,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -575,7 +573,7 @@
       "fill_date": "2026-11-28",
       "exit_price": 113.83,
       "exit_date": "2026-12-03",
-      "bars_used": 13,
+      "bars_used": 14,
       "closed_by": "close-CRDO-event-reviewer-93a45af1",
       "close_reason": "Q3 guide +20% sequential undercuts the slowdown premise; margin rules conflict",
       "closed_on": "2026-12-02"
@@ -690,7 +688,7 @@
       "fill_date": "2026-11-26",
       "exit_price": 307.14,
       "exit_date": "2026-12-14",
-      "bars_used": 14,
+      "bars_used": 15,
       "closed_by": "close-AMAT-event-reviewer-d40756b6",
       "close_reason": "10-K filed: FQ4 OCF/NI 1.21x passes full-weight gate; levels updated",
       "closed_on": "2026-12-12"
