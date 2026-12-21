@@ -6,7 +6,8 @@
     "TARGET_HIT": 99,
     "STOPPED": 102,
     "CANCELLED": 28,
-    "PENDING_ENTRY": 3
+    "PENDING_ENTRY": 2,
+    "OPEN": 1
   },
   "overall": {
     "n": 270,
@@ -130,13 +131,13 @@
       "horizon_days": 63,
       "claim": "Post-print pullback buy at 30.1; 33.4 before 27.9",
       "id": "CCL-portfolio-manager-c324c2e4",
-      "status": "PENDING_ENTRY",
+      "status": "OPEN",
       "r": null,
-      "fill_price": null,
-      "fill_date": null,
+      "fill_price": 30.100000381469727,
+      "fill_date": "2026-12-21",
       "exit_price": null,
       "exit_date": null,
-      "bars_used": 0,
+      "bars_used": 1,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -159,7 +160,7 @@
       "fill_date": null,
       "exit_price": null,
       "exit_date": null,
-      "bars_used": 5,
+      "bars_used": 6,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -182,7 +183,7 @@
       "fill_date": null,
       "exit_price": null,
       "exit_date": null,
-      "bars_used": 7,
+      "bars_used": 8,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -205,7 +206,7 @@
       "fill_date": null,
       "exit_price": null,
       "exit_date": null,
-      "bars_used": 11,
+      "bars_used": 12,
       "closed_by": "close-GLW-event-reviewer-a939d7b6",
       "close_reason": "Close below 100 met the decision's Sell condition; levels above price are stale",
       "closed_on": "2026-12-16"
@@ -297,7 +298,7 @@
       "fill_date": "2026-12-01",
       "exit_price": 262.0,
       "exit_date": "2026-12-02",
-      "bars_used": 13,
+      "bars_used": 14,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
@@ -596,7 +597,7 @@
       "fill_date": "2026-11-28",
       "exit_price": 113.83,
       "exit_date": "2026-12-03",
-      "bars_used": 15,
+      "bars_used": 16,
       "closed_by": "close-CRDO-event-reviewer-93a45af1",
       "close_reason": "Q3 guide +20% sequential undercuts the slowdown premise; margin rules conflict",
       "closed_on": "2026-12-02"
