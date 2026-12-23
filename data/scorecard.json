@@ -298,7 +298,7 @@
       "fill_date": "2026-12-01",
       "exit_price": 262.0,
       "exit_date": "2026-12-02",
-      "bars_used": 15,
+      "bars_used": 14,
       "closed_by": null,
       "close_reason": null,
       "closed_on": null
