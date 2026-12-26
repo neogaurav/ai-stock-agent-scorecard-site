@@ -6,7 +6,8 @@
     "TARGET_HIT": 99,
     "STOPPED": 102,
     "CANCELLED": 28,
-    "PENDING_ENTRY": 2,
+    "PENDING_ENTRY": 1,
+    "CLOSING": 1,
     "OPEN": 1
   },
   "overall": {
@@ -154,16 +155,16 @@
       "horizon_days": 42,
       "claim": "Sell bounce to 172; 155 before 185.5",
       "id": "CRM-portfolio-manager-564849e3",
-      "status": "PENDING_ENTRY",
+      "status": "CLOSING",
       "r": null,
       "fill_price": null,
       "fill_date": null,
       "exit_price": null,
       "exit_date": null,
       "bars_used": 9,
-      "closed_by": null,
-      "close_reason": null,
-      "closed_on": null
+      "closed_by": "close-CRM-event-reviewer-20351d26",
+      "close_reason": "154.9 sell line broke; 172 short never filled and its target was reached",
+      "closed_on": "2026-12-26"
     },
     {
       "ticker": "UBER",
