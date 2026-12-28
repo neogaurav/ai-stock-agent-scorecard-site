@@ -322,5 +322,32 @@
   "at": "2026-12-28T17:06:17-05:00",
   "reason": "The evidence conflicts. The stock and the chip sector fund (SMH) are both in downtrends, growth is slowing, and new US limits on chip equipment sales to China are about to become law while China was about 21% of Q3 revenue. Against a short, the company has no borrowings, trades at a fair 18.8 times expected 2027 earnings, has made a higher low at 209, and the broad market is rising. A short with a 13% target and 10% stop closed profitably only 36% of the time on this stock in similar downtrends, and at 228 the price is between the buy zone (209-217) and the sell zone (250-260.50).",
   "would_change": "For a buy: a pullback to 209-217 that holds above 207, with SMH no longer falling, or a close above 260.50. For a short: a rally into 250-260.50 that fails while SMH is still falling, or a close below 207. Clear word on whether the export law covers test equipment, or the results expected January 27, could also decide it."
+ },
+ {
+  "ticker": "TSM",
+  "name": "Taiwan Semiconductor Manufacturing Company Limited",
+  "decision": "Hold",
+  "price": 348.04,
+  "at": "2026-12-28T17:09:16-05:00",
+  "reason": "The reports disagree. The business is strong and looks cheap at 14.9 times estimated 2027 earnings, with Q3 dollar revenue up 41%, but the stock is in a downtrend below its 50-day and 200-day averages, and the chip fund SMH, which it follows closely, is falling too. News is neutral overall, though Taiwan rhetoric and an export control bill with no quantified effect on TSMC add risk. At 348.03 the price is between the buy zone (317.30-326.00) and the sell zone (363.00-380.75), with earnings due on January 14.",
+  "would_change": "Toward a buy: a close above 385.70, which would confirm a double bottom, or a pullback to 317.30-326.00 that holds while SMH stops falling. Toward a short: a close below 314.40 with SMH still falling, or a cut to guidance at the January 14 results."
+ },
+ {
+  "ticker": "TTWO",
+  "name": "Take-Two Interactive Software, Inc.",
+  "decision": "Hold",
+  "price": 210.26,
+  "at": "2026-12-28T17:12:07-05:00",
+  "reason": "The reports do not line up behind either direction. The chart is in a downtrend, with the price of 210.20 below its 20, 50 and 200-day averages, but it sits between the buy zone (196-201) and the sell zone (214.80-222). The GTA VI launch was very strong, yet analysts already expect about $4.44B of December-quarter revenue, well above the top of company guidance at $3.42B, so good results may already be priced in. A short would go against a rising market and a sector fund up 9.2% in 20 days, and the news has no fresh driver.",
+  "would_change": "For a buy: a pullback to 196-201 that holds above 194, or a close above 225. For a short: a close below 194 with the sector fund also turning down. December-quarter results in early February, or a confirmed date for GTA VI Online, would also reopen the question."
+ },
+ {
+  "ticker": "TXG",
+  "name": "10x Genomics, Inc.",
+  "decision": "Hold",
+  "price": 70.8,
+  "at": "2026-12-28T17:14:36-05:00",
+  "reason": "The reports do not line up behind either direction. The chart is in an uptrend, but at 70.79 the price sits between the buy zone (64.0-67.3) and the sell zone (75.4-77.7) after a 25% gain in 20 days. The shares cost about 14 times trailing sales while Q3 revenue grew 1.1%, which argues against buying; the uptrend, about $500M of net cash and narrowing losses argue against a short. The news is neutral and the health care sector is sideways, so neither tips the balance.",
+  "would_change": "For a buy: a pullback into 64.0-67.3 that holds above 61.0, together with evidence that the new Atera platform is lifting sales, such as Q4 revenue at or above the top of the implied $172-182M range. For a short: a failed rally at 75.4-77.7 or a close below 61.0, with weak Q4 sales or guidance. Management presents on January 11 and earnings are due February 11."
  }
 ]
