@@ -169,5 +169,23 @@
   "at": "2026-12-28T16:02:20-05:00",
   "reason": "Only one of the three reports supports a call. Fundamentals favour the long side: revenue grew 50% last quarter and the shares trade at about 9.5 times expected FY27 earnings, though margins are under pressure. The chart is sideways at 49.96, between its buy zone (46.30-48.70) and nearby resistance at 51.30-53.70, and there is no new company news. The technology sector fund is still in a downtrend, which argues against buying just below resistance.",
   "would_change": "A pullback into 46.30-48.70 that holds above 45.30 while the technology sector stops falling, or a close above 55.44, would make a buy worth considering. A close below 45.30 or a cut to margin guidance would weaken the case for owning it."
+ },
+ {
+  "ticker": "INTC",
+  "name": "Intel Corporation",
+  "decision": "Hold",
+  "price": 58.44,
+  "at": "2026-12-28T16:05:45-05:00",
+  "reason": "The evidence does not line up in one direction. Fundamentals lean negative: Q4 guidance has non-GAAP gross margin falling to 38.0% from 44.1%, 2027 EPS estimates were cut from $2.12 to $1.79 in 60 days, and the stock still trades at 32.6x forward earnings. But the price has been basing between about 49 and 64 since early November, momentum is neutral, and news is balanced ahead of a chip export law due January 1 whose effect on Intel is unclear. At 58.44 the stock is between the buy zone (51.00-53.50) and the sell zone (62.50-65.00), and SPY is in an uptrend while the chip sector fund SMH is in a downtrend.",
+  "would_change": "For a short: a rally into 62.50-65.00 that stalls while SMH stays in a downtrend, or a close below 49.16. For a buy: a close above 66.00, or a hold of 51.00-53.50 with SMH turning up. Clarity on whether the export law covers Crescent Island, or the next earnings report, expected in late January, could also shift the view."
+ },
+ {
+  "ticker": "LITE",
+  "name": "Lumentum Holdings Inc.",
+  "decision": "Hold",
+  "price": 633.56,
+  "at": "2026-12-28T16:09:21-05:00",
+  "reason": "The business is strong: revenue rose 137% last quarter and guidance implies about 140% growth. But the shares are tied to Marvell at a fixed 4.5 Marvell shares each and trade about 13% below that value, because the deal still needs approval in China and the FTC has asked for more information. The price of 633.54 is in the middle of its range, below the 50-day and 200-day averages, and the technology sector fund is in a downtrend. Only one of the three reports supports buying, and strong growth argues against a short.",
+  "would_change": "For a buy: a pullback to 575-608 that holds above 539 with the technology sector no longer falling, or clear progress on China's approval. For a short: a rally into 690-736 that fails, or a close below 539, especially if China acts against the deal."
  }
 ]
