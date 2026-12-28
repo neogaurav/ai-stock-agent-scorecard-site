@@ -52,5 +52,32 @@
   "at": "2026-12-28T15:17:34-05:00",
   "reason": "BB is in an uptrend and beat on fiscal Q3 with revenue up 15% and QNX up 35%, but at 13.01 it is up about 44% in 20 days, with RSI near 72 and resistance close above at 13.62. The other reports do not support buying here: news is neutral, and the stock trades at about 51 times next fiscal year's estimated EPS while Q4 guidance implies only about 2% revenue growth. A short would go against rising trends in the stock, the software sector and the market.",
   "would_change": "For a buy: a pullback to 11.40-11.85 that holds above 11.20, or new evidence that growth is faster than the Q4 guidance implies. For a short: a close below 11.20 with the software sector also turning down."
+ },
+ {
+  "ticker": "BE",
+  "name": "Bloom Energy Corporation",
+  "decision": "Hold",
+  "price": 212.9,
+  "at": "2026-12-28T15:21:12-05:00",
+  "reason": "No two of the three reports support the same direction. The chart is sideways: at 213.17 the price sits between the 195-203 buy zone and the 228-236.50 sell zone, above its 50-day average but below its 200-day at 228.78. Q3 revenue grew 138% and margins improved, but the shares cost about 39.5 times expected 2027 earnings, Q3 free cash flow was about -$181M and guidance implies slower growth in Q4. News is neutral, with no new company announcement, and a rising SPY and strong 20-day gains argue against a short.",
+  "would_change": "For a buy: a pullback to 195-203 that holds above 189, or a close above 241.37, with supportive company news such as a confirmed large order. For a short: a rejection at 228-236.50 with SPY and XLI turning down, or a close below 189. Q4 results in February could change the view either way."
+ },
+ {
+  "ticker": "CCL",
+  "name": "Carnival Corporation Ltd.",
+  "decision": "Hold",
+  "price": 29.92,
+  "at": "2026-12-28T15:24:18-05:00",
+  "reason": "The reports do not line up behind a call. The stock is in an uptrend above its 50-day and 200-day averages, but at 29.94 it sits between the buy zone (28.80-29.55) and the sell zone (31.20-31.80) with momentum fading. Growth is slowing, 2027 EPS guidance of about $2.50 is below consensus and leans on the second half, and the valuation looks fair. The Dec 28 US strikes in Havana add a risk that is only hours old, while the uptrends in the stock, SPY and the consumer discretionary fund argue against a short.",
+  "would_change": "For a buy: a pullback into 28.80-29.55 that holds above 28.00, with no cruise sailings cancelled or rerouted over Cuba. For a short: a close below 28.00, especially with rerouted sailings or a cut to 2027 guidance."
+ },
+ {
+  "ticker": "CLS",
+  "name": "Celestica Inc.",
+  "decision": "Hold",
+  "price": 228.04,
+  "at": "2026-12-28T15:28:06-05:00",
+  "reason": "Only one of the three reports supports a buy. Fundamentals are strong: Q3 revenue rose 83% and the shares cost about 10.6 times guided 2027 adjusted EPS, though that depends on a few large customers and management expects to use cash in 2027. The chart does not confirm it: at about 228 the stock is below its 50-day (235.76) and 200-day (319.05) averages, and the technology sector fund is also in a downtrend. News is neutral, and a short would go against strong growth and a possible base.",
+  "would_change": "Toward a buy: a close above 255, which would clear the 50-day average and the December highs, or a pullback to 208-219 that holds while the technology sector improves. Toward a short: a close below 200, or confirmed delays or cuts to a major 2027 customer program. Q4 results, expected January 27, could also settle it."
  }
 ]
