@@ -79,5 +79,23 @@
   "at": "2026-12-28T15:28:06-05:00",
   "reason": "Only one of the three reports supports a buy. Fundamentals are strong: Q3 revenue rose 83% and the shares cost about 10.6 times guided 2027 adjusted EPS, though that depends on a few large customers and management expects to use cash in 2027. The chart does not confirm it: at about 228 the stock is below its 50-day (235.76) and 200-day (319.05) averages, and the technology sector fund is also in a downtrend. News is neutral, and a short would go against strong growth and a possible base.",
   "would_change": "Toward a buy: a close above 255, which would clear the 50-day average and the December highs, or a pullback to 208-219 that holds while the technology sector improves. Toward a short: a close below 200, or confirmed delays or cuts to a major 2027 customer program. Q4 results, expected January 27, could also settle it."
+ },
+ {
+  "ticker": "COHR",
+  "name": "Coherent Corp.",
+  "decision": "Hold",
+  "price": 252.29,
+  "at": "2026-12-28T15:32:27-05:00",
+  "reason": "The reports do not agree on a direction. Revenue grew 49.9% last quarter and about 24 times expected fiscal 2027 earnings is reasonable for that growth, but free cash flow was -$868M and the company depends on indium phosphide substrates made mostly in China while Beijing is promising countermeasures to the new US export bill. The price of 252.51 sits between the buy zone (219-233) and the sell zone (280-297), momentum has just turned down, and the technology sector fund is in a downtrend while the S&P 500 is rising. That is not enough support for a buy or a short.",
+  "would_change": "For a buy: a pullback to 219-233 that holds above 218 with the technology sector no longer falling, or a close above 298. For a short: China restricting indium phosphide exports, or a close below 218. The next earnings report, listed for February 3, could also change the view."
+ },
+ {
+  "ticker": "CRDO",
+  "name": "Credo Technology Group Holding Ltd",
+  "decision": "Hold",
+  "price": 92.77,
+  "at": "2026-12-28T15:36:43-05:00",
+  "reason": "The reports disagree. The business is strong (fiscal Q2 revenue of $540.2M, up 101.5%, and $872.6M of cash and short-term investments) and trades at about 9.4x fiscal 2028 estimated earnings, but one customer was 51% of revenue and sales to everyone else fell from the prior quarter. The chart is in a clear downtrend, below the 50-day and 200-day averages, and the chip sector fund SMH is in a downtrend too, which argues against buying. At 92.70 the price sits between the buy zone (83.50-88.00) and the sell zone (101.00-107.80), and the news is neutral, so neither a buy nor a short has two reports behind it.",
+  "would_change": "For a buy: the price holding 83.50-88.00 while SMH stabilizes, or a close above 107.80, which would break the run of lower highs. For a short: a rally that fails in 101.00-107.80, or a close below 83.50, with SMH still falling. A new large order, a customer cutback or the signing of the chip export bill would also prompt a fresh look."
  }
 ]
