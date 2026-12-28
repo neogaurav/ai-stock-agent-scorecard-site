@@ -24,7 +24,7 @@ td{padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:t
 .n{text-align:right;font-variant-numeric:tabular-nums;padding-left:12px;padding-right:0;white-space:nowrap}
 .side{font-size:13px;color:var(--muted);margin-left:4px}
 .up{color:var(--up-ink);font-weight:600}.down{color:var(--down-ink);font-weight:600}
-details{margin-top:2px;max-width:46ch}summary{cursor:pointer;font-size:13px;color:var(--muted);width:max-content}
+details{margin-top:2px;max-width:56ch}summary{cursor:pointer;font-size:13px;color:var(--muted);width:max-content}
 details p{margin:6px 0;font-size:14px}
 :focus-visible{outline:2px solid var(--up);outline-offset:2px;border-radius:3px}
 .chart{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 32px}
@@ -49,10 +49,11 @@ main,header,footer{padding-left:18px;padding-right:18px}h1{margin-top:28px}
 </style></head><body>
 <header>AI Stock Agent Scorecard</header>
 <main>
-<h1>No finished calls yet</h1><p class="lede">The agents have not made a call yet. Each one appears here the moment it is issued.</p>
+<h1>No finished calls yet</h1><p class="lede">3 stocks reviewed so far, and none is a buy or a short yet.</p>
 <dl class="kpis"><div><dt>Win rate</dt><dd>-</dd><p>no finished calls</p></div><div><dt>Average return per call</dt><dd>-</dd><p>no finished calls</p></div><div><dt>S&P 500, same days</dt><dd>-</dd><p>for comparison</p></div><div><dt>Open now</dt><dd>0</dd><p>0 waiting for entry</p></div></dl>
 <section><h2>Open calls</h2><p class='empty'>No calls are open.</p></section>
 
+<section><h2>Watching</h2><p class='sub'>Reviewed, but neither a buy nor a short right now. These do not count toward the win rate.</p><table class='wide'><thead><tr><th>Stock</th><th>Decision</th><th>Reviewed</th><th class='n'>Price then</th></tr></thead><tbody><tr><td><b>ALAB</b> <span class='side'>Astera Labs, Inc.</span><details><summary>Why</summary><p>The reports do not line up. The business is strong (Q3 revenue up 154%, no borrowings), but the valuation is only fair and one customer was 53% of Q3 revenue. The stock is in a downtrend, near the middle of its 167-244 range, and the semiconductor fund SMH, which it tracks closely, is falling too. News is slightly negative, with a China AI chip export bill awaiting signature, so neither a buy nor a short has two reports behind it.</p><p><b>What would change it.</b> For a buy: a pullback to 170-182 that holds above 167, or a close above 246, with SMH no longer falling. For a short: a close below 167, or a failed rally into 230-244 with SMH still in a downtrend.</p></details></td><td data-l='Decision'>Hold</td><td data-l='Reviewed'>Dec 28, 2026</td><td class='n' data-l='Price then'>$206.14</td></tr><tr><td><b>AMAT</b> <span class='side'>Applied Materials, Inc.</span><details><summary>Why</summary><p>The reports disagree. Fundamentals are strong: revenue grew 53% in the latest quarter, guidance implies about 58% growth, and the shares cost about 15.6 times fiscal 2027 consensus earnings. But the stock is in a downtrend below its 20, 50 and 200-day averages, the chip sector fund SMH is also in a downtrend, and Congress has passed a bill requiring licenses for key chipmaking tool sales to China, which was 27% of fiscal 2026 revenue. A short would go against that growth with the price just above repeated lows near 289.50, so neither side has enough support.</p><p><b>What would change it.</b> For a buy: a close above 328.56, the last swing high, with SMH also turning up, or evidence that the China licensing rules cost less than feared. For a short: a close below 283.30 with SMH still falling, or a cut to guidance or estimates because of the bill.</p></details></td><td data-l='Decision'>Hold</td><td data-l='Reviewed'>Dec 28, 2026</td><td class='n' data-l='Price then'>$302.70</td></tr><tr><td><b>AMD</b> <span class='side'>Advanced Micro Devices, Inc.</span><details><summary>Why</summary><p>The reports disagree. Fundamentals are strong: Q3 revenue rose 44.7% and Q4 guidance implies about 66% growth. But the chart is sideways, with the price at 477.73 between its 200-day average (459.48) and 50-day average (483.75), and the news is mildly negative on tighter China chip export limits. The semiconductor fund SMH is in a downtrend, down 27.2% over 60 days, which argues against a buy, while strong growth and a rising SPY argue against a short.</p><p><b>What would change it.</b> For a buy: a pullback into 448-463 that holds above 429 while SMH stops falling, or a close above 530. For a short: a close below 429 with SMH still falling, or a cut to the Q4 or 2027 growth outlook.</p></details></td><td data-l='Decision'>Hold</td><td data-l='Reviewed'>Dec 28, 2026</td><td class='n' data-l='Price then'>$477.94</td></tr></tbody></table><p class='sub'>41 more stocks are waiting for a first review.</p></section>
 <section><h2>How calls are scored</h2><ul class="rules">
 <li>A team of AI agents reads each stock's financial statements, chart and news. A main agent then calls it a buy, a short or nothing.</li>
 <li>Every call has a target, a stop and a time limit. None of them can change after the call is issued.</li>
@@ -62,7 +63,7 @@ main,header,footer{padding-left:18px;padding-right:18px}h1{margin-top:28px}
 <li>A call is won if its return is above zero. Returns leave out dividends, fees and the cost of borrowing shares to short.</li>
 </ul></section>
 </main>
-<footer><p>Prices are checked every hour while the US market is open. <a href="data/calls.json">Raw data</a> and <a href="https://github.com/neogaurav/ai-stock-agent-scorecard-site/commits/main">dated history of every update</a>.</p>
+<footer><p>Prices are checked every hour while the US market is open. Raw data: <a href="data/calls.json">calls</a>, <a href="data/watching.json">watching</a> and the <a href="https://github.com/neogaurav/ai-stock-agent-scorecard-site/commits/main">dated history of every update</a>.</p>
 <p>An experiment in AI research, not investment advice. No real money is traded here.</p></footer>
 <script>
 document.querySelectorAll('.chart').forEach(function(box){
