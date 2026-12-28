@@ -151,5 +151,23 @@
   "at": "2026-12-28T15:55:17-05:00",
   "reason": "The evidence does not line up in either direction. Corning is in a downtrend, below its 50-day (113.59) and 200-day (152.29) averages, and the technology sector fund is falling too, which argues against a buy. The business argues against a short: Q3 revenue rose 18.4%, Q4 core sales are guided to about 19% growth, and the shares cost a fair 23.4 times expected 2027 core earnings. There is no new company event, and at 106.61 the price is midway between support near 98.56 and resistance at 112-116.",
   "would_change": "For a buy: a pullback to 98.50-101.60 that holds above 97.50, or a close above 116, in either case with the technology sector no longer falling. For a short: a close below 97.50, or a failed rally at 112-116, with company news that weakens the growth outlook. Q4 results on January 27 could also settle it."
+ },
+ {
+  "ticker": "GOOG",
+  "name": "Alphabet Inc.",
+  "decision": "Hold",
+  "price": 285.73,
+  "at": "2026-12-28T15:58:24-05:00",
+  "reason": "The reports do not agree on a direction. GOOG is in a downtrend, below its 50-day (288.22) and 200-day (330.80) averages, but at 285.49 it sits between the buy zone (271.60-279.55) and the sell zone (292.00-300.55). Revenue growth has accelerated to 24.7% and the valuation looks fair, while capex has pushed free cash flow negative for two quarters (-$9.1B in Q3). There is no material news, and with SPY in an uptrend and the communications sector fund up 9.1% in 20 days, a short would go against the market.",
+  "would_change": "For a buy: a pullback that holds 271.60-279.55, or a close above 301.40 that breaks the run of lower highs. For a short: a rejection in 292.00-300.55 while the sector fund turns down, or a close below 266.90. The next earnings report, expected 2027-02-03, could change the view through 2027 capex guidance and free cash flow."
+ },
+ {
+  "ticker": "HPE",
+  "name": "Hewlett Packard Enterprise Company",
+  "decision": "Hold",
+  "price": 49.92,
+  "at": "2026-12-28T16:02:20-05:00",
+  "reason": "Only one of the three reports supports a call. Fundamentals favour the long side: revenue grew 50% last quarter and the shares trade at about 9.5 times expected FY27 earnings, though margins are under pressure. The chart is sideways at 49.96, between its buy zone (46.30-48.70) and nearby resistance at 51.30-53.70, and there is no new company news. The technology sector fund is still in a downtrend, which argues against buying just below resistance.",
+  "would_change": "A pullback into 46.30-48.70 that holds above 45.30 while the technology sector stops falling, or a close above 55.44, would make a buy worth considering. A close below 45.30 or a cut to margin guidance would weaken the case for owning it."
  }
 ]
