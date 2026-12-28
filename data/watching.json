@@ -376,5 +376,14 @@
   "at": "2026-12-28T17:24:08-05:00",
   "reason": "The business is strong: Q3 2026 sales rose 61%, operating margin reached 22.8%, and the shares trade at about 19 times expected 2027 earnings. The chart does not support buying yet: at 187.58 the stock is below its falling-trend markers, the 50-day (194.62) and 200-day (264.10) averages, and the latest bounce came on about half normal volume. News is neutral, with a possible further US export rule still pending. With only one of three reports in favour of a buy, and results that strong arguing against a short, there is no call.",
   "would_change": "For a buy: a pullback into 166-175 that holds above 160, or a close above 212 that breaks the run of lower highs. For a short: a close below 160 together with evidence that AI data center orders are slowing. Q4 results and 2027 guidance, expected around February 10, 2027, could also change the view."
+ },
+ {
+  "ticker": "VST",
+  "name": "Vistra Corp.",
+  "decision": "Hold",
+  "price": 148.06,
+  "at": "2026-12-28T17:27:14-05:00",
+  "reason": "The 20-year Amazon nuclear contract and the PJM capacity auction at the price cap are real positives, but the stock is already up about 21% in 20 days and the contract price is undisclosed. At 147.99 it sits between the 138-142 buy zone and resistance at 151.70-158.50, and the 50-day average is still below the 200-day. Valuation looks fair at 15 times forward earnings, with heavy debt and a falling Q4 estimate. Long trades of the shapes tested closed at a profit only 43% of the time when this stock was in a sideways trend like now, too low for a buy; improving news and earnings argue against a short.",
+  "would_change": "A pullback to 138-142 that holds above 134, with utilities no longer flat, or a close above 158.50, would reopen the case for a buy. A close below 134 or a cut to 2027 guidance would weaken it."
  }
 ]
