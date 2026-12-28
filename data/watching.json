@@ -25,5 +25,32 @@
   "at": "2026-12-28T15:07:48-05:00",
   "reason": "The reports disagree. Fundamentals are strong: Q3 revenue rose 44.7% and Q4 guidance implies about 66% growth. But the chart is sideways, with the price at 477.73 between its 200-day average (459.48) and 50-day average (483.75), and the news is mildly negative on tighter China chip export limits. The semiconductor fund SMH is in a downtrend, down 27.2% over 60 days, which argues against a buy, while strong growth and a rising SPY argue against a short.",
   "would_change": "For a buy: a pullback into 448-463 that holds above 429 while SMH stops falling, or a close above 530. For a short: a close below 429 with SMH still falling, or a cut to the Q4 or 2027 growth outlook."
+ },
+ {
+  "ticker": "APP",
+  "name": "AppLovin Corporation",
+  "decision": "Hold",
+  "price": 499.03,
+  "at": "2026-12-28T15:10:49-05:00",
+  "reason": "The business is strong (Q3 revenue up 55%, operating margin 78%), but at about 24 times expected 2027 earnings the shares look fairly priced while growth is slowing. The trend is up but stretched: RSI is 71 and the price sits about 2.3 ATR above its 20-day average, just under resistance at 509-522. News is neutral, with the Criteo offer small and probably priced in. Only one of three reports leans positive, so there is no call at this price.",
+  "would_change": "A pullback into 447-463 that holds above 426 would make a buy worth testing, as would a close above 525. A close below 426, or evidence supporting the short seller's claims about e-commerce stores, would weaken the case for buying."
+ },
+ {
+  "ticker": "AVGO",
+  "name": "Broadcom Inc.",
+  "decision": "Hold",
+  "price": 401.39,
+  "at": "2026-12-28T15:14:12-05:00",
+  "reason": "Only one of three reports supports a buy. Fundamentals are strong (fiscal Q4 revenue up 97%, Q1 guided to about +100%), but the news is neutral and the price near 401 sits just under resistance at 403-420 after a 28.7% gain in 20 days. The semiconductor fund SMH is in a downtrend, down 27% over 60 days, so a buy here would go against the sector. Accelerating growth and a rising chart also rule out a short.",
+  "would_change": "Toward a buy: a pullback into 364-380 that holds above 351, or a close above 421 on solid volume, in either case with SMH no longer falling. Toward a short: a close below 351, or evidence that AI orders are slipping or the customer rack guarantees are turning into losses."
+ },
+ {
+  "ticker": "BB",
+  "name": "BlackBerry Limited",
+  "decision": "Hold",
+  "price": 13.03,
+  "at": "2026-12-28T15:17:34-05:00",
+  "reason": "BB is in an uptrend and beat on fiscal Q3 with revenue up 15% and QNX up 35%, but at 13.01 it is up about 44% in 20 days, with RSI near 72 and resistance close above at 13.62. The other reports do not support buying here: news is neutral, and the stock trades at about 51 times next fiscal year's estimated EPS while Q4 guidance implies only about 2% revenue growth. A short would go against rising trends in the stock, the software sector and the market.",
+  "would_change": "For a buy: a pullback to 11.40-11.85 that holds above 11.20, or new evidence that growth is faster than the Q4 guidance implies. For a short: a close below 11.20 with the software sector also turning down."
  }
 ]
