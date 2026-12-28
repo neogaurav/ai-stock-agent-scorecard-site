@@ -268,5 +268,59 @@
   "at": "2026-12-28T16:40:58-05:00",
   "reason": "The trend is up and both the market and software stocks are rising, which rules out a short. But the stock is up 36% in 20 days, its RSI is 72 and it sits just under its 506.91 high, so buying here means a poor entry. The news is neutral, and the valuation is expensive at about 117 times guided fiscal 2027 adjusted earnings, with much of the 39% revenue growth coming from acquisitions. Only the trend argues for a buy, and that is not enough.",
   "would_change": "A pullback into 458-481 that holds above 451 while software stocks stay in an uptrend would make a buy worth considering. A close below 451 would break the current setup and prompt a fresh look."
+ },
+ {
+  "ticker": "RBRK",
+  "name": "Rubrik, Inc.",
+  "decision": "Hold",
+  "price": 143.73,
+  "at": "2026-12-28T16:46:51-05:00",
+  "reason": "The trend is up and the software sector is rising with it, but the other evidence does not back a new buy at $143.73. The stock has beaten the software fund by 20.5 points in 20 days, volume has faded on the latest highs, and no company news was found behind the move. It trades at about 17.7 times trailing sales while revenue growth slowed to 32% and guidance implies about 21% next quarter. A short would go against a rising stock, sector and market, so there is no call either way.",
+  "would_change": "For a buy: a pullback to $131.40-135.00 that holds above $127.90, together with company evidence that growth is steadying. For a short: a close below $127.90 with the software sector also turning down. Results expected around March 11, 2027 could change the view either way."
+ },
+ {
+  "ticker": "SKHY",
+  "name": "SK hynix Inc.",
+  "decision": "Hold",
+  "price": 121.7,
+  "at": "2026-12-28T16:50:11-05:00",
+  "reason": "The reports disagree. Fundamentals are strong and the shares look cheap at about 3.1 times 2027 estimated earnings with a large net cash position, which argues against a short. But the stock is in a downtrend below its 20-day and 50-day averages, the chip sector fund SMH (0.92 correlation) is also in a downtrend, and the news leans mildly negative on possible new DRAM competition and China tool licenses that expire Dec 31. At 121.48 the price is also between the buy zone (116-119) and the sell zone (131-137.50), so neither side has a good entry.",
+  "would_change": "Toward a buy: a close above 139.40, or a hold of the 116-119 zone while SMH turns up. Toward a short: a close below 115.50 with SMH still falling and further cuts to 2027 earnings estimates. Q4 results, expected around Jan 27, could move it either way."
+ },
+ {
+  "ticker": "SNPS",
+  "name": "Synopsys, Inc.",
+  "decision": "Hold",
+  "price": 420.62,
+  "at": "2026-12-28T16:55:10-05:00",
+  "reason": "The three reports do not line up behind either direction. The business is sound and fairly valued at about 22 times guided fiscal 2027 adjusted earnings, but the stock sits below its 20, 50 and 200-day averages with weakening momentum after the 10.7% fall on December 22. The China chip export bill is an open risk, since China is reported at about 10% of revenue and guidance assumes no new export limits. A short would go against a rising market and software sector, and at 420 the price is in the middle of its range, not near support or resistance.",
+  "would_change": "For a buy: a pullback to 389-400 that holds above 386, or a close back above about 443, without new export limits on chip-design software. For a short: a close below 386, or export rules that clearly cover design software and lead to a guidance cut."
+ },
+ {
+  "ticker": "SPCX",
+  "name": "Space Exploration Technologies Corp.",
+  "decision": "Hold",
+  "price": 154.43,
+  "at": "2026-12-28T16:58:40-05:00",
+  "reason": "No two reports support a call in either direction. The trend is up, but at 154.47 the price sits just under resistance at 158 to 166 and well above the 141.70 to 146.95 buy zone, so a buy here has little room before the next obstacle. Revenue grew 161% in Q3, but free cash flow was about -$39B over twelve months and the stock trades near 11 times expected 2027 sales. News was neutral: the first full Starship recovery looks largely priced in, and the reported $250B Nvidia chip plan is unconfirmed.",
+  "would_change": "For a buy: a pullback into 141.70 to 146.95 that holds, or a close above 166.18 on strong volume. For a short: a close below 136.60, or confirmed heavy new debt or share sales to fund chip purchases."
+ },
+ {
+  "ticker": "STX",
+  "name": "Seagate Technology Holdings plc",
+  "decision": "Hold",
+  "price": 606.28,
+  "at": "2026-12-28T17:01:55-05:00",
+  "reason": "Only one of the three reports supports a buy. The business is strong, with revenue up 61% on the year and a 48.8% operating margin, but the latest growth came mostly from price, not volume. The chart is sideways at 606.51, between the 560-575 buy zone and resistance at 630-650, and the news is neutral. The broad market is rising but the technology sector fund is still in a downtrend.",
+  "would_change": "A pullback to 560-575 that holds above 537 while the technology sector steadies, or a close above 660, would reopen the case for a buy. Falling hard drive prices or weak guidance at the results due around January 26 would count against it."
+ },
+ {
+  "ticker": "TER",
+  "name": "Teradyne, Inc.",
+  "decision": "Hold",
+  "price": 228.19,
+  "at": "2026-12-28T17:06:17-05:00",
+  "reason": "The evidence conflicts. The stock and the chip sector fund (SMH) are both in downtrends, growth is slowing, and new US limits on chip equipment sales to China are about to become law while China was about 21% of Q3 revenue. Against a short, the company has no borrowings, trades at a fair 18.8 times expected 2027 earnings, has made a higher low at 209, and the broad market is rising. A short with a 13% target and 10% stop closed profitably only 36% of the time on this stock in similar downtrends, and at 228 the price is between the buy zone (209-217) and the sell zone (250-260.50).",
+  "would_change": "For a buy: a pullback to 209-217 that holds above 207, with SMH no longer falling, or a close above 260.50. For a short: a rally into 250-260.50 that fails while SMH is still falling, or a close below 207. Clear word on whether the export law covers test equipment, or the results expected January 27, could also decide it."
  }
 ]
