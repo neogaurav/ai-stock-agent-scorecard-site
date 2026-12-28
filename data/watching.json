@@ -214,5 +214,32 @@
   "at": "2026-12-28T16:19:25-05:00",
   "reason": "The reports disagree. Growth is accelerating (revenue up 52% last quarter, guidance implying about 76% next), but the stock at 161.91 is below its 50-day (170.19) and 200-day (197.15) averages, and the semiconductor fund SMH, which it tracks closely, is also in a downtrend. The chip export bill due to become law on Jan 1 and the US and China reviews of the Lumentum merger add risk. A short would go against the accelerating business and a recovery from 117.80, and the price sits between the buy and sell zones.",
   "would_change": "For a buy: a pullback to 149-157 that holds above 147, or a close above 177.50, with SMH no longer in a downtrend. For a short: a close below 147, or a rejection at 170-177 while SMH is falling, together with concrete bad news such as Chinese countermeasures that hit Marvell or a blocked Lumentum deal."
+ },
+ {
+  "ticker": "MU",
+  "name": "Micron Technology, Inc.",
+  "decision": "Hold",
+  "price": 745.63,
+  "at": "2026-12-28T16:22:44-05:00",
+  "reason": "The evidence conflicts. Micron is cheap at about 4 times expected fiscal 2027 earnings with $114B of net cash as of December 3, but growth is slowing and margins look close to a ceiling. The stock is below its 50-day and 200-day averages, the chip sector is in a downtrend, and the December 28 news on CXMT and export controls is mildly negative. At $746 the price is also between the buy zone ($655-705) and the sell zone ($811-877), so neither side has a good entry.",
+  "would_change": "For a buy: a pullback into $655-705 that holds above $648, or a close above the 200-day average near $812, with the chip sector no longer falling. For a short: a rally into $811-877 that fails, or a break below $648, with evidence that memory prices are weakening."
+ },
+ {
+  "ticker": "MXL",
+  "name": "MaxLinear, Inc.",
+  "decision": "Hold",
+  "price": 46.41,
+  "at": "2026-12-28T16:26:05-05:00",
+  "reason": "The reports disagree. Revenue grew 72% in Q3 and the shares cost about 11 times 2027 earnings estimates, which argues against a short. But the stock is in a downtrend below its 50-day and 200-day averages, and the semiconductor fund it tracks closely (0.91 correlation) is falling too, which argues against a buy. News is neutral, and at 46.41 the price sits between the buy zone (41.00-43.50) and the sell zone (52.20-55.10).",
+  "would_change": "For a buy: a pullback to 41.00-43.50 that holds above 39.60, or a close above 56.00, in either case with the semiconductor fund no longer falling. For a short: a close below 39.60 with the sector still falling, or evidence that AI optical demand is weakening. Q4 earnings, expected around January 28, could settle it either way."
+ },
+ {
+  "ticker": "NBIS",
+  "name": "Nebius Group N.V.",
+  "decision": "Hold",
+  "price": 93.86,
+  "at": "2026-12-28T16:29:39-05:00",
+  "reason": "The chart is in a downtrend, but at 93.86 the price sits between the 81.50-86.00 buy zone and the 105.00-112.00 sell zone, so neither side has a good entry. Fundamentals pull both ways: a $38.7B contracted backlog against a Q3 free cash outflow of $7.6B, data center delays and 2026 revenue guided to the low end. News is only mildly negative. A short from here with a 22% target and 18% stop worked on just 39% of past days, and SPY is in an uptrend.",
+  "would_change": "For a short: a rally into 105-112 that stalls below the 50-day average at 119.46, or a close below 75.60. For a buy: a pullback to 81.50-86.00 that holds, or a close above 119.46, together with evidence that the delayed data center capacity is arriving on schedule. Next earnings are on February 11, 2027."
  }
 ]
