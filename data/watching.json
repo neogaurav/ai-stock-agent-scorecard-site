@@ -124,5 +124,32 @@
   "at": "2026-12-28T15:45:45-05:00",
   "reason": "None of the three reports supports a trade now. The trend is up, but at 79.73 the price sits between the buy zone (75.30-77.00) and resistance at 82.10-84.50. Q3 2026 revenue grew 42%, but operating margin fell to 8.9% from 9.8%, EPS missed estimates, and the shares cost about 37 times 2027 estimated earnings. News was neutral, though one news source was unavailable, and shorting would go against uptrends in the stock, SPY and the consumer sector fund.",
   "would_change": "For a buy: a pullback to 75.30-77.00 that holds above 73.60, or a close above 85.00 on strong volume, with evidence that margins or earnings estimates are improving. For a short: a break below 70.96, the 50-day average, together with company news showing weaker loan income or unit growth."
+ },
+ {
+  "ticker": "DELL",
+  "name": "Dell Technologies Inc.",
+  "decision": "Hold",
+  "price": 355.26,
+  "at": "2026-12-28T15:49:14-05:00",
+  "reason": "The reports disagree. Fundamentals are strong: revenue rose 103% last quarter, AI server backlog is a record $132.3B, and the shares cost about 11.6 times fiscal 2028 consensus earnings. But the stock is in a downtrend below its 50 and 200-day averages, the technology sector fund is also in a downtrend, and new export controls on AI servers are a risk that could not be sized. At about $355 the price sits between the buy zone (298-315) and the sell zone (367-387), so neither side offers a good entry.",
+  "would_change": "For a buy: a close above 387.50, or a pullback to 298-315 that holds above 295, ideally with the technology sector turning up. For a short: a break below 295 together with evidence that AI server orders or margins are weakening."
+ },
+ {
+  "ticker": "GEV",
+  "name": "GE Vernova Inc.",
+  "decision": "Hold",
+  "price": 813.03,
+  "at": "2026-12-28T15:52:44-05:00",
+  "reason": "The reports do not line up behind either direction. The business is strong (Q3 revenue up 26.8%, backlog $197B), but the shares trade at about 31 times 2027 consensus earnings and nine-month free cash flow leaned on customer prepayments. At 813.14 the price sits between the 770-790 buy zone and the 845-870 sell zone, with no confirmed uptrend and the 200-day average well above at 943. The week's news was neutral.",
+  "would_change": "For a buy: a pullback to 770-790 that holds above 737, or a close above 880. For a short: a rally into 845-870 that fails, or a close below 737. Earnings on January 27, especially gas orders and prepayments, could also change the view."
+ },
+ {
+  "ticker": "GLW",
+  "name": "Corning Incorporated",
+  "decision": "Hold",
+  "price": 107.03,
+  "at": "2026-12-28T15:55:17-05:00",
+  "reason": "The evidence does not line up in either direction. Corning is in a downtrend, below its 50-day (113.59) and 200-day (152.29) averages, and the technology sector fund is falling too, which argues against a buy. The business argues against a short: Q3 revenue rose 18.4%, Q4 core sales are guided to about 19% growth, and the shares cost a fair 23.4 times expected 2027 core earnings. There is no new company event, and at 106.61 the price is midway between support near 98.56 and resistance at 112-116.",
+  "would_change": "For a buy: a pullback to 98.50-101.60 that holds above 97.50, or a close above 116, in either case with the technology sector no longer falling. For a short: a close below 97.50, or a failed rally at 112-116, with company news that weakens the growth outlook. Q4 results on January 27 could also settle it."
  }
 ]
