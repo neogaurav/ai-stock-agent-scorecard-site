@@ -97,5 +97,32 @@
   "at": "2026-12-28T15:36:43-05:00",
   "reason": "The reports disagree. The business is strong (fiscal Q2 revenue of $540.2M, up 101.5%, and $872.6M of cash and short-term investments) and trades at about 9.4x fiscal 2028 estimated earnings, but one customer was 51% of revenue and sales to everyone else fell from the prior quarter. The chart is in a clear downtrend, below the 50-day and 200-day averages, and the chip sector fund SMH is in a downtrend too, which argues against buying. At 92.70 the price sits between the buy zone (83.50-88.00) and the sell zone (101.00-107.80), and the news is neutral, so neither a buy nor a short has two reports behind it.",
   "would_change": "For a buy: the price holding 83.50-88.00 while SMH stabilizes, or a close above 107.80, which would break the run of lower highs. For a short: a rally that fails in 101.00-107.80, or a close below 83.50, with SMH still falling. A new large order, a customer cutback or the signing of the chip export bill would also prompt a fresh look."
+ },
+ {
+  "ticker": "CRM",
+  "name": "Salesforce, Inc.",
+  "decision": "Hold",
+  "price": 155.83,
+  "at": "2026-12-28T15:39:51-05:00",
+  "reason": "The reports do not line up behind either direction. The stock looks cheap at 9.7 times forward earnings, but growth is slowing, net debt is about $32 billion, and the price is in a downtrend, down 21% in 20 days while the software fund IGV rose 6.8%. News is neutral, so only valuation supports a buy. A short would go against a rising market and sector in an already oversold stock (RSI 27).",
+  "would_change": "For a buy: the price holding the 145.65 to 149.50 zone, or a close back above the 20-day average near 169, with the sector still rising. For a short: a rebound into 167.40 to 173.00 that fails while the sector turns down, or a close below 141.65."
+ },
+ {
+  "ticker": "CRWD",
+  "name": "CrowdStrike Holdings, Inc.",
+  "decision": "Hold",
+  "price": 258.22,
+  "at": "2026-12-28T15:43:16-05:00",
+  "reason": "The business is strong (fiscal Q3 revenue up 28.3%, net new ARR up 58%) and the stock, SPY and the software fund IGV are all in uptrends, which rules out a short. But at about $258 the price sits between the $239-247 buy zone and the $271-278.50 sell zone, stalled under $262.90. At 156 times forward earnings, with an all-stock Zscaler deal adding about 18% more shares and no new catalyst in the news, only the growth numbers argue for buying here, and that is not enough for a call.",
+  "would_change": "Toward a buy: a pullback into $239-247 that holds above $234.50 while software stocks stay in an uptrend, or a close above $279. Toward a short: a break below $234.50 with software stocks turning down, or a setback to growth or the Zscaler deal."
+ },
+ {
+  "ticker": "CVNA",
+  "name": "Carvana Co.",
+  "decision": "Hold",
+  "price": 79.74,
+  "at": "2026-12-28T15:45:45-05:00",
+  "reason": "None of the three reports supports a trade now. The trend is up, but at 79.73 the price sits between the buy zone (75.30-77.00) and resistance at 82.10-84.50. Q3 2026 revenue grew 42%, but operating margin fell to 8.9% from 9.8%, EPS missed estimates, and the shares cost about 37 times 2027 estimated earnings. News was neutral, though one news source was unavailable, and shorting would go against uptrends in the stock, SPY and the consumer sector fund.",
+  "would_change": "For a buy: a pullback to 75.30-77.00 that holds above 73.60, or a close above 85.00 on strong volume, with evidence that margins or earnings estimates are improving. For a short: a break below 70.96, the 50-day average, together with company news showing weaker loan income or unit growth."
  }
 ]
