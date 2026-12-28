@@ -187,5 +187,32 @@
   "at": "2026-12-28T16:09:21-05:00",
   "reason": "The business is strong: revenue rose 137% last quarter and guidance implies about 140% growth. But the shares are tied to Marvell at a fixed 4.5 Marvell shares each and trade about 13% below that value, because the deal still needs approval in China and the FTC has asked for more information. The price of 633.54 is in the middle of its range, below the 50-day and 200-day averages, and the technology sector fund is in a downtrend. Only one of the three reports supports buying, and strong growth argues against a short.",
   "would_change": "For a buy: a pullback to 575-608 that holds above 539 with the technology sector no longer falling, or clear progress on China's approval. For a short: a rally into 690-736 that fails, or a close below 539, especially if China acts against the deal."
+ },
+ {
+  "ticker": "LRCX",
+  "name": "Lam Research Corporation",
+  "decision": "Hold",
+  "price": 185.93,
+  "at": "2026-12-28T16:12:44-05:00",
+  "reason": "The evidence conflicts. The business is strong (September-quarter revenue up 54%, 40% operating margin), but the stock and the semiconductor fund SMH are both in downtrends, and a new export law puts an unknown part of Lam's China sales (35% of revenue) at risk. At 185.93 the price sits between support near 171 and resistance at 200-211, so neither a buy nor a short has a good entry. A short would also go against a rising SPY and lows that have held twice near 171.",
+  "would_change": "Toward a buy: a close above 214.39 with SMH out of its downtrend, or a published tool list that spares most of Lam's China sales. Toward a short: a close below 169.98, or a rally into 200-211 that fails while estimates are being cut for the export law."
+ },
+ {
+  "ticker": "META",
+  "name": "Meta Platforms, Inc.",
+  "decision": "Hold",
+  "price": 729.09,
+  "at": "2026-12-28T16:16:09-05:00",
+  "reason": "The three reports do not back a call in either direction. The trend is up, but after a 16% gain in 20 days the price of 729 sits between the 685-712 buy zone and the 752-779 sell zone. The valuation looks fair, while growth is slowing and free cash flow was -$2.1B in Q3 as AI spending rose. The news is neutral. A short would go against an uptrend in both the stock and the S&P 500.",
+  "would_change": "For a buy: a pullback into 685-712 that holds above 676, with the communications sector still firm. For a short: a rejection at 752-779 or a close below 676, with the market also turning down. Q4 earnings, expected in late January, and the 2027 capex guidance could change the view either way."
+ },
+ {
+  "ticker": "MRVL",
+  "name": "Marvell Technology, Inc.",
+  "decision": "Hold",
+  "price": 162.04,
+  "at": "2026-12-28T16:19:25-05:00",
+  "reason": "The reports disagree. Growth is accelerating (revenue up 52% last quarter, guidance implying about 76% next), but the stock at 161.91 is below its 50-day (170.19) and 200-day (197.15) averages, and the semiconductor fund SMH, which it tracks closely, is also in a downtrend. The chip export bill due to become law on Jan 1 and the US and China reviews of the Lumentum merger add risk. A short would go against the accelerating business and a recovery from 117.80, and the price sits between the buy and sell zones.",
+  "would_change": "For a buy: a pullback to 149-157 that holds above 147, or a close above 177.50, with SMH no longer in a downtrend. For a short: a close below 147, or a rejection at 170-177 while SMH is falling, together with concrete bad news such as Chinese countermeasures that hit Marvell or a blocked Lumentum deal."
  }
 ]
