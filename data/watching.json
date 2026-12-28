@@ -45,6 +45,15 @@
   "would_change": "Toward a buy: a pullback into 364-380 that holds above 351, or a close above 421 on solid volume, in either case with SMH no longer falling. Toward a short: a close below 351, or evidence that AI orders are slipping or the customer rack guarantees are turning into losses."
  },
  {
+  "ticker": "BATRK",
+  "name": "Atlanta Braves Holdings, Inc.",
+  "decision": "Hold",
+  "price": 59.13,
+  "at": "2026-12-28T18:06:28-05:00",
+  "reason": "The reports disagree. The chart is in a clean uptrend, with the price above its rising 50-day and 200-day averages. The business is weaker: Q3 operating income fell to $8.7M from $38.9M a year earlier, $333M of debt is due within a year against $121.5M of cash, and loss estimates for 2026 and 2027 have widened. Baseball's lockout could go either way in the next 60 trading days, and there was no new company news to settle it.",
+  "would_change": "Toward a buy: a labor deal that protects the 2027 season, above all one with a salary cap, or a pullback to $56.50-57.50 that holds. Toward a short: a close below $55.10, or cancelled 2027 games."
+ },
+ {
   "ticker": "BB",
   "name": "BlackBerry Limited",
   "decision": "Hold",
@@ -367,6 +376,15 @@
   "at": "2026-12-28T17:20:54-05:00",
   "reason": "The evidence does not line up on either side. Profit is recovering, with 2027 adjusted EPS guided above $23.50, but revenue fell 0.4% last quarter and about 15 times 2027 earnings looks fair rather than cheap. At 355.21 the stock is in a sideways range, below its 50-day and 200-day averages near 372-374, and the health care sector fund is sideways too. The news is neutral: the Surgery Partners bid is unsigned and small for UnitedHealth.",
   "would_change": "For a buy: a pullback into 338-346 that holds above 335, or a close above 379. For a short: a rally into 365-374 that fails while the sector weakens, or a close below 335. The January 15 results and the 2027 medical cost outlook could also change the view."
+ },
+ {
+  "ticker": "VRDN",
+  "name": "Viridian Therapeutics, Inc.",
+  "decision": "Hold",
+  "price": 40.49,
+  "at": "2026-12-28T18:05:55-05:00",
+  "reason": "Only one of the three reports favors a buy, and none favors a short. The chart is in an uptrend and has beaten the biotech fund by 6.3 points over 20 days, but the price sits about a dollar below highs near $41.44 that have stopped it twice, after a 113% gain in 60 days. Lumvoa's first quarter of sales, $24.7M, was far above forecasts, but analysts already expect total revenue to about double in Q4 and the company has given no guidance. There was no new company news.",
+  "would_change": "Toward a buy: evidence before the February 25 earnings that Lumvoa sales are running ahead of the $50.5M Q4 revenue forecast, or a close above $43. Toward a short: a close below $37.30, or signs that the launch is slowing."
  },
  {
   "ticker": "VRT",
