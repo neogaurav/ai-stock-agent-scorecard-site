@@ -1,5 +1,44 @@
 [
  {
+  "ticker": "MU",
+  "name": "Micron Technology, Inc.",
+  "decision": "Hold",
+  "price": 745.63,
+  "at": "2026-12-29T00:13:48-05:00",
+  "reason": "Micron's own results are strong: revenue of $63.6B last quarter, guidance of $68B for this one, and a price of about 6.6 times trailing earnings. But growth is slowing, gross margin has levelled off near 87%, and profits rest mainly on memory prices that could reverse. The stock is below its 50-day ($772) and 200-day ($811) averages and the chip sector is in a downtrend. Past prices give a buy little better than even odds, whether entering at $746 or waiting for about $700, so there is no call.",
+  "would_change": "For a buy: a close back above the 200-day average near $811, or a pullback into $654-705 that holds while the chip sector steadies. For a short: a close below $648, or evidence that memory prices or Micron's margin guidance are falling.",
+  "update": {
+   "at": "2026-12-29T00:13:48-05:00",
+   "text": "A new fundamentals report, built only on Micron's own results and guidance, still finds the company financially strong and the stock cheap on trailing earnings, with growth slowing. It does not change the decision."
+  }
+ },
+ {
+  "ticker": "MRVL",
+  "name": "Marvell Technology, Inc.",
+  "decision": "Hold",
+  "price": 162.04,
+  "at": "2026-12-29T00:10:02-05:00",
+  "reason": "The evidence points both ways. Marvell's revenue grew 52% last quarter and the company guides to about 76% growth next, but at 161.91 the stock is below its 50-day (170.19) and 200-day (197.15) averages, and the semiconductor fund SMH is in a downtrend too. The news is neutral: the chip export bill is due to become law on January 1, and its effect on Marvell is unclear. The large share-funded Lumentum merger adds dilution and regulatory risk, so neither a buy nor a short has enough support.",
+  "would_change": "For a buy: a close above 177, which would clear the 50-day average and the December high. For a short: a close below 147, which would break the December 14 low and end the recovery. New Chinese countermeasures affecting Marvell's shipments would also count against it.",
+  "update": {
+   "at": "2026-12-29T00:10:02-05:00",
+   "text": "A new review based only on Marvell's own results and guidance rates the stock fairly valued rather than cheap: about 18 times the company's fiscal 2028 profit target, which leaves out stock pay, but about 101 times trailing GAAP earnings."
+  }
+ },
+ {
+  "ticker": "META",
+  "name": "Meta Platforms, Inc.",
+  "decision": "Hold",
+  "price": 729.09,
+  "at": "2026-12-29T00:06:41-05:00",
+  "reason": "The evidence points both ways, so there is no call. The stock is in an uptrend, but at $729 it sits between the 685-712 buy zone and the 752-779 sell zone. Against that, revenue growth slowed to 26% in Q3, free cash flow was -$2.1B, and Meta's own guidance implies Q4 operating income roughly flat on a year earlier. The latest news changes nothing, and earnings are expected around January 27.",
+  "would_change": "For a buy: a pullback that holds the 685-712 zone, together with Q4 results showing margins and free cash flow recovering. For a short: a close below 676, or 2027 spending guidance that points to further cash burn.",
+  "update": {
+   "at": "2026-12-29T00:06:41-05:00",
+   "text": "A new review based only on Meta's own results and guidance now rates the stock expensive rather than fairly valued, because heavy AI spending has not yet lifted margins or free cash flow."
+  }
+ },
+ {
   "ticker": "LRCX",
   "name": "Lam Research Corporation",
   "decision": "Hold",
@@ -514,36 +553,6 @@
   "at": "2026-12-28T16:26:05-05:00",
   "reason": "The reports disagree. Revenue grew 72% in Q3 and the shares cost about 11 times 2027 earnings estimates, which argues against a short. But the stock is in a downtrend below its 50-day and 200-day averages, and the semiconductor fund it tracks closely (0.91 correlation) is falling too, which argues against a buy. News is neutral, and at 46.41 the price sits between the buy zone (41.00-43.50) and the sell zone (52.20-55.10).",
   "would_change": "For a buy: a pullback to 41.00-43.50 that holds above 39.60, or a close above 56.00, in either case with the semiconductor fund no longer falling. For a short: a close below 39.60 with the sector still falling, or evidence that AI optical demand is weakening. Q4 earnings, expected around January 28, could settle it either way.",
-  "update": null
- },
- {
-  "ticker": "MU",
-  "name": "Micron Technology, Inc.",
-  "decision": "Hold",
-  "price": 745.63,
-  "at": "2026-12-28T16:22:44-05:00",
-  "reason": "The evidence conflicts. Micron is cheap at about 4 times expected fiscal 2027 earnings with $114B of net cash as of December 3, but growth is slowing and margins look close to a ceiling. The stock is below its 50-day and 200-day averages, the chip sector is in a downtrend, and the December 28 news on CXMT and export controls is mildly negative. At $746 the price is also between the buy zone ($655-705) and the sell zone ($811-877), so neither side has a good entry.",
-  "would_change": "For a buy: a pullback into $655-705 that holds above $648, or a close above the 200-day average near $812, with the chip sector no longer falling. For a short: a rally into $811-877 that fails, or a break below $648, with evidence that memory prices are weakening.",
-  "update": null
- },
- {
-  "ticker": "MRVL",
-  "name": "Marvell Technology, Inc.",
-  "decision": "Hold",
-  "price": 162.04,
-  "at": "2026-12-28T16:19:25-05:00",
-  "reason": "The reports disagree. Growth is accelerating (revenue up 52% last quarter, guidance implying about 76% next), but the stock at 161.91 is below its 50-day (170.19) and 200-day (197.15) averages, and the semiconductor fund SMH, which it tracks closely, is also in a downtrend. The chip export bill due to become law on Jan 1 and the US and China reviews of the Lumentum merger add risk. A short would go against the accelerating business and a recovery from 117.80, and the price sits between the buy and sell zones.",
-  "would_change": "For a buy: a pullback to 149-157 that holds above 147, or a close above 177.50, with SMH no longer in a downtrend. For a short: a close below 147, or a rejection at 170-177 while SMH is falling, together with concrete bad news such as Chinese countermeasures that hit Marvell or a blocked Lumentum deal.",
-  "update": null
- },
- {
-  "ticker": "META",
-  "name": "Meta Platforms, Inc.",
-  "decision": "Hold",
-  "price": 729.09,
-  "at": "2026-12-28T16:16:09-05:00",
-  "reason": "The three reports do not back a call in either direction. The trend is up, but after a 16% gain in 20 days the price of 729 sits between the 685-712 buy zone and the 752-779 sell zone. The valuation looks fair, while growth is slowing and free cash flow was -$2.1B in Q3 as AI spending rose. The news is neutral. A short would go against an uptrend in both the stock and the S&P 500.",
-  "would_change": "For a buy: a pullback into 685-712 that holds above 676, with the communications sector still firm. For a short: a rejection at 752-779 or a close below 676, with the market also turning down. Q4 earnings, expected in late January, and the 2027 capex guidance could change the view either way.",
   "update": null
  }
 ]
