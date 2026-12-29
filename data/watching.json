@@ -1,5 +1,31 @@
 [
  {
+  "ticker": "SPCX",
+  "name": "Space Exploration Technologies Corp.",
+  "decision": "Hold",
+  "price": 154.43,
+  "at": "2026-12-29T00:49:37-05:00",
+  "reason": "The evidence points in different directions, so there is no call. The chart is in a young uptrend, but at 154.47 the price sits just under resistance at 158 to 166. Q3 revenue grew 161%, yet free cash flow was about -$35B over nine months, Q4 capital spending is guided to $35-40B, and the stock costs about 65 times trailing sales. The latest news held no new company event.",
+  "would_change": "For a buy: a close above 166.18, or a pullback to 142-147 that holds, with news or results that support it. For a short: a close below 136.60. The February 9 earnings report could shift the view either way, especially on gross margin, capital spending and the Q1 revenue guide of $33-37B.",
+  "update": {
+   "at": "2026-12-29T00:49:37-05:00",
+   "text": "A new fundamentals report, built only on the company's own results and guidance, is mildly negative: growth is very fast, but the price already assumes much more than has been reported and cash burn is heavy. The decision stays HOLD."
+  }
+ },
+ {
+  "ticker": "SNPS",
+  "name": "Synopsys, Inc.",
+  "decision": "Hold",
+  "price": 420.62,
+  "at": "2026-12-29T00:46:09-05:00",
+  "reason": "Only one of the three reports points anywhere: the chart is mildly negative, with the stock below its 20, 50 and 200-day averages and trailing software stocks, while the news and the company's results are neutral. Revenue rose 15.8% last quarter and the company guides to about 14% growth in fiscal 2027, but at 22 times its own adjusted earnings guidance, and about 50 times its GAAP guidance, the price already reflects much of that. That is too little for a buy or a short, and at 420 the price sits between support near 390 and resistance around 437-443.",
+  "would_change": "For a buy: a hold of the 389-400 area, or a close back above about 443. For a short: a close below 386, or export rules or Chinese retaliation that directly hit chip design software.",
+  "update": {
+   "at": "2026-12-29T00:46:09-05:00",
+   "text": "On December 27 Trump said he will let the chip export control bill become law on January 1 without signing it, and China has warned of retaliation. Whether the law covers chip design software is unconfirmed, and Synopsys's fiscal 2027 guidance assumes no further export limits."
+  }
+ },
+ {
   "ticker": "SKHY",
   "name": "SK hynix Inc.",
   "decision": "Hold",
@@ -551,26 +577,6 @@
   "at": "2026-12-28T17:01:55-05:00",
   "reason": "Only one of the three reports supports a buy. The business is strong, with revenue up 61% on the year and a 48.8% operating margin, but the latest growth came mostly from price, not volume. The chart is sideways at 606.51, between the 560-575 buy zone and resistance at 630-650, and the news is neutral. The broad market is rising but the technology sector fund is still in a downtrend.",
   "would_change": "A pullback to 560-575 that holds above 537 while the technology sector steadies, or a close above 660, would reopen the case for a buy. Falling hard drive prices or weak guidance at the results due around January 26 would count against it.",
-  "update": null
- },
- {
-  "ticker": "SPCX",
-  "name": "Space Exploration Technologies Corp.",
-  "decision": "Hold",
-  "price": 154.43,
-  "at": "2026-12-28T16:58:40-05:00",
-  "reason": "No two reports support a call in either direction. The trend is up, but at 154.47 the price sits just under resistance at 158 to 166 and well above the 141.70 to 146.95 buy zone, so a buy here has little room before the next obstacle. Revenue grew 161% in Q3, but free cash flow was about -$39B over twelve months and the stock trades near 11 times expected 2027 sales. News was neutral: the first full Starship recovery looks largely priced in, and the reported $250B Nvidia chip plan is unconfirmed.",
-  "would_change": "For a buy: a pullback into 141.70 to 146.95 that holds, or a close above 166.18 on strong volume. For a short: a close below 136.60, or confirmed heavy new debt or share sales to fund chip purchases.",
-  "update": null
- },
- {
-  "ticker": "SNPS",
-  "name": "Synopsys, Inc.",
-  "decision": "Hold",
-  "price": 420.62,
-  "at": "2026-12-28T16:55:10-05:00",
-  "reason": "The three reports do not line up behind either direction. The business is sound and fairly valued at about 22 times guided fiscal 2027 adjusted earnings, but the stock sits below its 20, 50 and 200-day averages with weakening momentum after the 10.7% fall on December 22. The China chip export bill is an open risk, since China is reported at about 10% of revenue and guidance assumes no new export limits. A short would go against a rising market and software sector, and at 420 the price is in the middle of its range, not near support or resistance.",
-  "would_change": "For a buy: a pullback to 389-400 that holds above 386, or a close back above about 443, without new export limits on chip-design software. For a short: a close below 386, or export rules that clearly cover design software and lead to a guidance cut.",
   "update": null
  }
 ]
