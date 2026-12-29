@@ -50,5 +50,31 @@
   "entry": 43.2,
   "target": 46.6,
   "stop": 40.7
+ },
+ {
+  "id": "AGCO-20261228-203401",
+  "ticker": "AGCO",
+  "direction": "short",
+  "issued_at": "2026-12-28T20:34:01-05:00",
+  "horizon_days": 60,
+  "confidence": 0.56,
+  "reason": "The chart and the business both point down: AGCO is 11.8 points behind industrials over 20 days, below falling averages, and Q3 sales fell 8.6% with European operating income down 46%. A cyberattack on its precision-farming unit was flagged as reasonably likely to be material to Q4, yet Q4 profit estimates have barely moved. The call waits for 102, just above the December 8 price gap, because at today's 99.46 the stop would be further away than the target. It runs through results due February 4, and the idea partly depends on them.",
+  "status": "WAITING",
+  "fill_price": null,
+  "fill_at": null,
+  "exit_price": null,
+  "exit_at": null,
+  "last_price": 99.46,
+  "last_at": "2026-12-28T15:55:00-05:00",
+  "sessions_held": 0,
+  "return_pct": null,
+  "vs_sector_pct": null,
+  "r": null,
+  "sector_fund": "XLI",
+  "note": null,
+  "price_at_issue": 99.46,
+  "entry": 102.0,
+  "target": 93.0,
+  "stop": 106.7
  }
 ]
