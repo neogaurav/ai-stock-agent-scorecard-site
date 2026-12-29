@@ -1,5 +1,31 @@
 [
  {
+  "ticker": "AMD",
+  "name": "Advanced Micro Devices, Inc.",
+  "decision": "Hold",
+  "price": 484.4,
+  "at": "2026-12-28T22:57:51-05:00",
+  "reason": "The business supports a buy, but the price does not offer one. Q3 revenue rose 45%, AMD guides Q4 to about $17 billion (+66%), and the stock has beaten the semiconductor fund SMH by 11 points over 20 days. But at 484.13 it sits mid-range: the last swing high at 515.64 is about 31 points away, while a stop below support near 430 would risk about 57. Waiting for a dip to 460 improves that balance, but past prices give that plan slightly too little support for a call, and SMH is still in a downtrend.",
+  "would_change": "A close above 530, clearing the recent highs, or a dip into 448-463 that holds while SMH stops falling, would reopen the case for a buy. A close below 429, or a cut to the 2027 growth outlook at the results expected on February 2, would weaken it.",
+  "update": {
+   "at": "2026-12-28T22:57:51-05:00",
+   "text": "A new review based only on AMD's own results and guidance still finds strong health and accelerating growth. It names reliance on OpenAI and Meta as a bigger risk than China export limits."
+  }
+ },
+ {
+  "ticker": "AMAT",
+  "name": "Applied Materials, Inc.",
+  "decision": "Hold",
+  "price": 303.98,
+  "at": "2026-12-28T22:53:19-05:00",
+  "reason": "The evidence points both ways. The business is growing fast: October-quarter revenue rose 53%, the company guides the January quarter to about $11.1 billion, and backlog is up 72% to $25.8 billion. But the stock is in a downtrend below its 20, 50 and 200-day averages and has trailed the chip sector fund by 8.6 points over 20 days. A new export law aimed at chipmaking tool sales to China, 27% of fiscal 2026 revenue, is expected to take effect on January 1 with its cost to the company unknown. Neither a buy nor a short has enough support.",
+  "would_change": "For a buy: a close above 328.56, the December 18 high, or a company statement that the export law costs it little. For a short: a close below 283.50, under the repeated lows near 289.50, or a company estimate of a large loss of China revenue.",
+  "update": {
+   "at": "2026-12-28T22:53:19-05:00",
+   "text": "President Trump reportedly said he will let the chip export bill become law without his signature, with effect expected on January 1. A fresh look at the company's own filings still shows strong growth, though the January quarter has an extra week that flatters its guidance."
+  }
+ },
+ {
   "ticker": "ALAB",
   "name": "Astera Labs, Inc.",
   "decision": "Hold",
@@ -470,26 +496,6 @@
   "at": "2026-12-28T15:10:49-05:00",
   "reason": "The business is strong (Q3 revenue up 55%, operating margin 78%), but at about 24 times expected 2027 earnings the shares look fairly priced while growth is slowing. The trend is up but stretched: RSI is 71 and the price sits about 2.3 ATR above its 20-day average, just under resistance at 509-522. News is neutral, with the Criteo offer small and probably priced in. Only one of three reports leans positive, so there is no call at this price.",
   "would_change": "A pullback into 447-463 that holds above 426 would make a buy worth testing, as would a close above 525. A close below 426, or evidence supporting the short seller's claims about e-commerce stores, would weaken the case for buying.",
-  "update": null
- },
- {
-  "ticker": "AMD",
-  "name": "Advanced Micro Devices, Inc.",
-  "decision": "Hold",
-  "price": 477.94,
-  "at": "2026-12-28T15:07:48-05:00",
-  "reason": "The reports disagree. Fundamentals are strong: Q3 revenue rose 44.7% and Q4 guidance implies about 66% growth. But the chart is sideways, with the price at 477.73 between its 200-day average (459.48) and 50-day average (483.75), and the news is mildly negative on tighter China chip export limits. The semiconductor fund SMH is in a downtrend, down 27.2% over 60 days, which argues against a buy, while strong growth and a rising SPY argue against a short.",
-  "would_change": "For a buy: a pullback into 448-463 that holds above 429 while SMH stops falling, or a close above 530. For a short: a close below 429 with SMH still falling, or a cut to the Q4 or 2027 growth outlook.",
-  "update": null
- },
- {
-  "ticker": "AMAT",
-  "name": "Applied Materials, Inc.",
-  "decision": "Hold",
-  "price": 302.7,
-  "at": "2026-12-28T15:03:54-05:00",
-  "reason": "The reports disagree. Fundamentals are strong: revenue grew 53% in the latest quarter, guidance implies about 58% growth, and the shares cost about 15.6 times fiscal 2027 consensus earnings. But the stock is in a downtrend below its 20, 50 and 200-day averages, the chip sector fund SMH is also in a downtrend, and Congress has passed a bill requiring licenses for key chipmaking tool sales to China, which was 27% of fiscal 2026 revenue. A short would go against that growth with the price just above repeated lows near 289.50, so neither side has enough support.",
-  "would_change": "For a buy: a close above 328.56, the last swing high, with SMH also turning up, or evidence that the China licensing rules cost less than feared. For a short: a close below 283.30 with SMH still falling, or a cut to guidance or estimates because of the bill.",
   "update": null
  }
 ]
