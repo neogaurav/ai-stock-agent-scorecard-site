@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "GOOG",
+  "name": "Alphabet Inc.",
+  "decision": "Hold",
+  "price": 281.76,
+  "at": "2026-12-29T18:50:35-05:00",
+  "reason": "The chart, the company's results and the news all point mildly down, but none strongly. GOOG is in a downtrend at 281.75, below its 50-day (287.13) and 200-day (330.71) averages, and free cash flow was -$9.1 billion in the third quarter while operating income has been flat for three quarters. Against that, revenue grew 24.7%, the market is in an uptrend, and support at 271.60 and 266.91 is close below. Short plans tested from today's price and from 287 and 291 did not reach the confidence a call needs.",
+  "would_change": "For a short: a rebound into 292-299 that fails, a close below 266.90, or evidence that the Gemini breach went further than disclosed. For a buy: a close above 301.40, or 2027 capital spending guidance on the February 3 earnings call that lets free cash flow recover.",
+  "update": {
+   "at": "2026-12-29T18:50:35-05:00",
+   "text": "Alphabet disclosed on December 29 that an intruder copied code from versions of two released Gemini 4 models on December 24-25. It reports no sign of access to customer, user or training data and says operations are normal, so we count it as a small negative."
+  }
+ },
+ {
   "ticker": "VST",
   "name": "Vistra Corp.",
   "decision": "Hold",
@@ -114,6 +127,55 @@
   "update": {
    "at": "2026-12-29T07:34:04-05:00",
    "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "LITE",
+  "name": "Lumentum Holdings Inc.",
+  "decision": "Hold",
+  "price": 626.99,
+  "at": "2026-12-29T18:55:15-05:00",
+  "reason": "The evidence points in different directions. Lumentum's own results are strong, with revenue up 137% last quarter and guidance implying about 140% growth, but the pending Marvell deal still needs clearance from the FTC and China, and its fixed 4.5-share ratio ties the stock to Marvell's price. The chart does not settle it: at 626.93 the stock is below its 50-day and 200-day averages, momentum is fading, and it sits between its buy and sell zones.",
+  "would_change": "For a buy: a pullback into 575-611 that holds, or a close back above the 50-day average near 638 with momentum improving, without new trouble for the deal. For a short: a close below 539, or China or the FTC moving to block the deal.",
+  "update": null
+ },
+ {
+  "ticker": "INTC",
+  "name": "Intel Corporation",
+  "decision": "Hold",
+  "price": 57.53,
+  "at": "2026-12-29T18:53:41-05:00",
+  "reason": "The evidence tilts negative, but no short offers good enough odds. Intel guided Q4 GAAP gross margin down to 37.1% from 43.0% and revenue to $15.0-16.0B from $16.5B, and the stock is in a downtrend below its 50-day and 200-day averages. At 57.50 it sits mid-range: a stop above the 63.92 swing high risks more than a fall to support near 51 would earn. Waiting to short a rebound to 62.50 pays better, but the base rate gives it about a 50% chance, short of the 55% a call needs, and earnings on January 28 fall inside the window.",
+  "would_change": "A close below 49.16 would break the two-month base and favor a short. A close above 66.00 would clear the 50-day average and the December high and end the case for one. Q4 results and 2027 spending guidance on January 28 could settle it either way.",
+  "update": {
+   "at": "2026-12-28T23:56:22-05:00",
+   "text": "A new review built on Intel's own results and guidance is negative: margins are guided down, and management said on the call that 2027 capital spending will rise strongly, according to third-party transcripts. The US bill limiting AI chip exports to China is also set to become law at the start of January, though its effect on Intel cannot be sized yet."
+  }
+ },
+ {
+  "ticker": "HPE",
+  "name": "Hewlett Packard Enterprise Company",
+  "decision": "Hold",
+  "price": 49.11,
+  "at": "2026-12-29T18:51:47-05:00",
+  "reason": "The company's results and the chart are both modestly positive, but the levels do not offer good enough odds. Revenue grew 50% last quarter and the shares cost about 13 times the midpoint of HPE's own GAAP earnings guidance for fiscal 2027, though it guides to lower server margins. At 49.10, resistance starts at 51.34, about 2 dollars up, while a sensible stop belongs below the 200-day average at 45.48, about 4 dollars down. Waiting for a small dip to 48.60 would leave that stop too close for ordinary daily swings, and the technology sector fund is still in a downtrend.",
+  "would_change": "A close above 51.59, the November high, especially with the technology sector fund turning up, would favour a buy. A close below 45.40, under the 200-day average, or a cut to HPE's fiscal 2027 guidance would end the positive view.",
+  "update": {
+   "at": "2026-12-28T23:52:26-05:00",
+   "text": "A new review of HPE's own results and guidance is modestly positive, and the chart now leans slightly positive too. That is enough evidence to consider a buy, but the available entry, target and stop levels do not justify one."
+  }
+ },
+ {
+  "ticker": "GLW",
+  "name": "Corning Incorporated",
+  "decision": "Hold",
+  "price": 105.91,
+  "at": "2026-12-29T18:48:30-05:00",
+  "reason": "Only the chart takes a side, and one mild signal is not enough for a call. Corning is in a downtrend at 105.91, below its 50-day (113.08) and 200-day (152.18) averages, and has lagged the technology sector fund by 5.4 points over 20 days. The business is growing steadily, with Q3 sales up 18.4% and the company guiding Q4 core sales up about 19%, but at 43 times trailing reported earnings the price already assumes much of that. No material company news was found.",
+  "would_change": "A close below 97.40 would break the December low and strengthen the case for a short; a close above 122.20 would end the run of lower highs and argue for a buy. Q4 results and new guidance, expected January 27, could also decide it.",
+  "update": {
+   "at": "2026-12-28T23:44:20-05:00",
+   "text": "The fundamentals were redone using only Corning's own results and guidance. On that basis the shares look expensive rather than fairly priced, which weakens the case for a buy."
   }
  },
  {
@@ -574,58 +636,6 @@
   }
  },
  {
-  "ticker": "INTC",
-  "name": "Intel Corporation",
-  "decision": "Hold",
-  "price": 58.44,
-  "at": "2026-12-28T23:56:22-05:00",
-  "reason": "The evidence tilts negative but does not support a short at a sensible price. Intel's own Q4 guidance is a step down from Q3 (GAAP gross margin of 37.1% against 43.0%, non-GAAP EPS of $0.25 against $0.52), and the stock is in a downtrend below its 50-day and 200-day averages, while news is balanced. At 58.44 the price sits mid-range: a stop above resistance near 66 risks more than the drop to support near 51 would earn. Waiting to short a rebound to 62.50 improves the payoff, but its base rate gives only about a 51% chance, short of the 55% a call needs, and earnings on January 28 fall inside the window.",
-  "would_change": "A close below 49.16 would break the base and strengthen the case for a short, as would a rebound into 62.50-65.00 that fails. A close above 66.00, or January 28 results with gross margin guided back up, would weaken it.",
-  "update": {
-   "at": "2026-12-28T23:56:22-05:00",
-   "text": "A new review built on Intel's own results and guidance is negative: margins are guided down, and management said on the call that 2027 capital spending will rise strongly, according to third-party transcripts. The US bill limiting AI chip exports to China is also set to become law at the start of January, though its effect on Intel cannot be sized yet."
-  }
- },
- {
-  "ticker": "HPE",
-  "name": "Hewlett Packard Enterprise Company",
-  "decision": "Hold",
-  "price": 49.92,
-  "at": "2026-12-28T23:52:26-05:00",
-  "reason": "The chart and the company's results are both modestly positive, but no entry offers good enough odds. Revenue grew 50% last quarter and the shares cost about 13 times the midpoint of HPE's own GAAP earnings guidance for fiscal 2027, though the company guides to lower server margins. At 49.92 the price sits just under resistance at 51.30-53.70, while a sensible stop belongs below the 200-day average at 45.34, so the nearby reward is smaller than the risk. Waiting for a dip to the 50-day average near 48.70 improves the balance, but past prices do not support enough confidence in it, and the technology sector fund is still in a downtrend.",
-  "would_change": "A close above 53.72 on strong volume, which would clear the nearby resistance, or a pullback to 46.30-48.70 that holds while the technology sector fund turns up. A close below 45.30, or a cut to margin guidance, would weaken the case for buying. Next results are due March 2, 2027.",
-  "update": {
-   "at": "2026-12-28T23:52:26-05:00",
-   "text": "A new review of HPE's own results and guidance is modestly positive, and the chart now leans slightly positive too. That is enough evidence to consider a buy, but the available entry, target and stop levels do not justify one."
-  }
- },
- {
-  "ticker": "GOOG",
-  "name": "Alphabet Inc.",
-  "decision": "Hold",
-  "price": 285.76,
-  "at": "2026-12-28T23:48:45-05:00",
-  "reason": "The evidence leans mildly negative but is not strong enough for a short. GOOG is in a downtrend, below its 50-day (288.23) and 200-day (330.81) averages, and operating income has been flat for three quarters at about $40 billion while free cash flow fell to -$9.1 billion in the third quarter. Against that, revenue grew 24.7%, short-term momentum has improved, and there is no material news. Short plans tested from today's price and from 292 did not reach the confidence a call needs.",
-  "would_change": "A rally into 292-301 that fails and turns down, or a close below 266.90, would strengthen the case for a short. A close above 301.40 would break the pattern of falling highs. The next earnings report, on February 3, should give details of 2027 capital spending.",
-  "update": {
-   "at": "2026-12-28T23:48:45-05:00",
-   "text": "A new fundamental report based only on Alphabet's own results and guidance is mildly negative: the operating margin fell from 36.1% to 31.8% in two quarters, and management expects significantly higher capital spending in 2027."
-  }
- },
- {
-  "ticker": "GLW",
-  "name": "Corning Incorporated",
-  "decision": "Hold",
-  "price": 107.08,
-  "at": "2026-12-28T23:44:20-05:00",
-  "reason": "Only the chart takes a side, and one mild signal is not enough for a call. Corning is in a downtrend at 107.07, below its 50-day (113.60) and 200-day (152.29) averages, and has lagged the technology sector fund over 20 and 60 days. The business is growing steadily, with Q3 sales up 18.4% and the company guiding Q4 core sales up about 19%, but at 43 times trailing reported earnings the price already assumes much of that. No material company news was found.",
-  "would_change": "For a buy, a close above 122.20, which would break the pattern of falling highs. For a short, a close below 97.50, or signs in the January 27 earnings report that Optical Communications growth is slowing.",
-  "update": {
-   "at": "2026-12-28T23:44:20-05:00",
-   "text": "The fundamentals were redone using only Corning's own results and guidance. On that basis the shares look expensive rather than fairly priced, which weakens the case for a buy."
-  }
- },
- {
   "ticker": "ENPH",
   "name": "Enphase Energy, Inc.",
   "decision": "Hold",
@@ -643,16 +653,6 @@
   "at": "2026-12-29T00:37:42-05:00",
   "reason": "The evidence is split, so there is no call. The chart is in an uptrend, but at $143.73 the price is stretched above its $131-135 buy zone and volume has faded on the latest highs. Against that, the shares cost about 18 times trailing sales while revenue growth slowed to 32% and the company's own guidance implies about 21% next quarter. The latest news, two insider share gifts, does not matter either way.",
   "would_change": "For a buy: a pullback to $131-135 that holds above $127.90, along with company news or results showing growth holding up better than guided. For a short: a close below $127.90 together with weaker results or guidance. The next earnings report is expected around March 11, 2027.",
-  "update": null
- },
- {
-  "ticker": "LITE",
-  "name": "Lumentum Holdings Inc.",
-  "decision": "Hold",
-  "price": 633.56,
-  "at": "2026-12-28T23:59:56-05:00",
-  "reason": "Lumentum's own results are strong: revenue rose 137% last quarter and the company guides to about 140% growth this quarter. But each share is due to become 4.5 Marvell shares, so Marvell's price can outweigh those results, and the stock trades about 13% below the offer's value while the FTC and China reviews are open. The chart gives no direction, with the price below its 50-day and 200-day averages but recovering from its low, and there is no fresh company news. Only the fundamentals lean towards a buy, and not strongly enough for a call.",
-  "would_change": "For a buy: a close above the 705 swing high, or clear progress on the FTC or China approval. For a short: a close below 539, or a concrete move by China against the deal.",
   "update": null
  }
 ]
