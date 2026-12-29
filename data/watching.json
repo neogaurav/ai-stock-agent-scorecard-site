@@ -117,6 +117,19 @@
   }
  },
  {
+  "ticker": "AMD",
+  "name": "Advanced Micro Devices, Inc.",
+  "decision": "Hold",
+  "price": 477.06,
+  "at": "2026-12-29T18:32:00-05:00",
+  "reason": "The business is strong: Q3 revenue rose 45% and AMD guides Q4 to about $17 billion, up about 66%. The price does not offer a good entry, though. At 476.95 it sits mid-range, with the last swing high at 515.64 about 39 points away and a stop below support at 429 risking about 49. Buying now or waiting for 460 both start just under even odds on past prices, and the semiconductor fund SMH is down 29% over 60 days, so there is not enough evidence for a call.",
+  "would_change": "A close above 516 on strong volume, SMH turning up, or a pullback to 448-463 that holds would favor a buy. A close below 429, or AMD reporting reduced or delayed orders from a major AI customer, would count against it. Next earnings are on February 2, 2027.",
+  "update": {
+   "at": "2026-12-28T22:57:51-05:00",
+   "text": "A new review based only on AMD's own results and guidance still finds strong health and accelerating growth. It names reliance on OpenAI and Meta as a bigger risk than China export limits."
+  }
+ },
+ {
   "ticker": "ECO",
   "name": "Okeanis Eco Tankers Corp.",
   "decision": "Hold",
@@ -590,19 +603,6 @@
   "update": {
    "at": "2026-12-28T23:01:33-05:00",
    "text": "The fundamentals were redone using only AppLovin's own results and guidance, and they now read as mildly positive: trailing free cash flow is about $4.9 billion, and the shares trade at about 34 times trailing earnings. That makes two mildly positive reports instead of one, but still not a strong enough case to buy."
-  }
- },
- {
-  "ticker": "AMD",
-  "name": "Advanced Micro Devices, Inc.",
-  "decision": "Hold",
-  "price": 484.4,
-  "at": "2026-12-28T22:57:51-05:00",
-  "reason": "The business supports a buy, but the price does not offer one. Q3 revenue rose 45%, AMD guides Q4 to about $17 billion (+66%), and the stock has beaten the semiconductor fund SMH by 11 points over 20 days. But at 484.13 it sits mid-range: the last swing high at 515.64 is about 31 points away, while a stop below support near 430 would risk about 57. Waiting for a dip to 460 improves that balance, but past prices give that plan slightly too little support for a call, and SMH is still in a downtrend.",
-  "would_change": "A close above 530, clearing the recent highs, or a dip into 448-463 that holds while SMH stops falling, would reopen the case for a buy. A close below 429, or a cut to the 2027 growth outlook at the results expected on February 2, would weaken it.",
-  "update": {
-   "at": "2026-12-28T22:57:51-05:00",
-   "text": "A new review based only on AMD's own results and guidance still finds strong health and accelerating growth. It names reliance on OpenAI and Meta as a bigger risk than China export limits."
   }
  },
  {
