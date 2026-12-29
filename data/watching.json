@@ -117,6 +117,16 @@
   }
  },
  {
+  "ticker": "TSLA",
+  "name": "Tesla, Inc.",
+  "decision": "Hold",
+  "price": 386.3,
+  "at": "2026-12-29T09:36:37-05:00",
+  "reason": "All three reports lean mildly negative, but no short has good enough odds. Q3 operating income fell 56% while revenue was flat, the shares cost 425 times trailing earnings, and US regulators widened a door-handle safety probe to about 3.7 million vehicles. But the stock is above its 50-day and 200-day averages and has held support at $338-354 since September, and at about $387 it is in the middle of its range. A short now or after a rise to $404 started at even odds on past prices, short of the 55% a call needs, and fourth-quarter deliveries, not yet published, could move the price either way.",
+  "would_change": "For a short: a rise into $404-416 that fails, a close below $337, or a recall that needs new hardware. For a buy: a close above $431, or January 27 results showing operating profit growing again.",
+  "update": null
+ },
+ {
   "ticker": "NTAP",
   "name": "NetApp, Inc.",
   "decision": "Hold",
