@@ -1,5 +1,44 @@
 [
  {
+  "ticker": "UBER",
+  "name": "Uber Technologies, Inc.",
+  "decision": "Hold",
+  "price": 60.87,
+  "at": "2026-12-29T01:07:15-05:00",
+  "reason": "The evidence conflicts. Q3 gross bookings rose 20%, operating income rose 30%, and the shares cost about 12 times trailing free cash flow, which looks low. But the stock is in a downtrend below its 50-day and 200-day averages and has trailed the S&P 500 fund by 10 points over 20 days, and there is no fresh company news to settle it. At 60.86 the price also sits between the zones where a buy or a short would make sense.",
+  "would_change": "For a buy: a close back above the 50-day average near 65.34, or a dip to 56.13-57.60 that holds above 56.00. For a short: a failed rally into 63.30-65.35 or a close below 56.00, together with worse company news. Q4 results, expected around February 3, could also settle it.",
+  "update": {
+   "at": "2026-12-29T01:07:15-05:00",
+   "text": "A new review of Uber's own results and guidance is mildly positive: cash flow is strong and Q4 bookings growth is guided to 18-22% before currency effects. It also notes that Mobility came in below management's own expectations in Q3, so it does not outweigh the downtrend."
+  }
+ },
+ {
+  "ticker": "TXG",
+  "name": "10x Genomics, Inc.",
+  "decision": "Hold",
+  "price": 70.8,
+  "at": "2026-12-29T01:04:10-05:00",
+  "reason": "The evidence points in opposite directions, so there is no call. The chart is in an uptrend, with the price of 70.79 above its 50-day (64.57) and 200-day (48.66) averages. Against that, the shares cost about 14 times trailing sales while Q3 revenue grew 1.1%, and growth excluding patent settlements slowed through 2026. No new company news was found, though Google News and the company's investor page could not be read in full.",
+  "would_change": "For a buy: early Q4 sales above the $172-182M implied by guidance, or strong orders for the new Atera platform, possibly around the January 11 conference. For a short: a close below 61, which would break the uptrend, or Q4 sales short of that range.",
+  "update": {
+   "at": "2026-12-29T01:04:10-05:00",
+   "text": "A new fundamentals report, built only on the company's own results and guidance, now counts against the stock: growth excluding settlements slowed from about 9% in Q1 to 1% in Q3, and the company expects gross margin to fall in Q4 from 75%."
+  }
+ },
+ {
+  "ticker": "TTWO",
+  "name": "Take-Two Interactive Software, Inc.",
+  "decision": "Hold",
+  "price": 210.26,
+  "at": "2026-12-29T01:01:38-05:00",
+  "reason": "The evidence points both ways, so there is no call. The chart is in a downtrend: at 210.20 the price is below its 20, 50 and 200-day averages and has trailed its sector fund by 17.9 points over 20 days. Against that, Take-Two set its guidance on November 9, before GTA VI launched with $3.79B of day-one retail sales, so a raise with the results expected around February 9 is plausible. But the shares already cost nearly 5 times the bookings guided for this fiscal year, and the news has no fresh driver.",
+  "would_change": "For a buy: a close above 225, or a guidance raise backed by GTA VI bookings. For a short: a close below 194, or company figures showing GTA VI sales fading after launch.",
+  "update": {
+   "at": "2026-12-29T01:01:38-05:00",
+   "text": "The company review was redone using only Take-Two's own results and guidance. It is mildly positive on a possible guidance raise, but rates the shares expensive rather than fair."
+  }
+ },
+ {
   "ticker": "TSM",
   "name": "Taiwan Semiconductor Manufacturing Company Limited",
   "decision": "Hold",
@@ -556,36 +595,6 @@
   "at": "2026-12-28T17:20:54-05:00",
   "reason": "The evidence does not line up on either side. Profit is recovering, with 2027 adjusted EPS guided above $23.50, but revenue fell 0.4% last quarter and about 15 times 2027 earnings looks fair rather than cheap. At 355.21 the stock is in a sideways range, below its 50-day and 200-day averages near 372-374, and the health care sector fund is sideways too. The news is neutral: the Surgery Partners bid is unsigned and small for UnitedHealth.",
   "would_change": "For a buy: a pullback into 338-346 that holds above 335, or a close above 379. For a short: a rally into 365-374 that fails while the sector weakens, or a close below 335. The January 15 results and the 2027 medical cost outlook could also change the view.",
-  "update": null
- },
- {
-  "ticker": "UBER",
-  "name": "Uber Technologies, Inc.",
-  "decision": "Hold",
-  "price": 60.87,
-  "at": "2026-12-28T17:18:00-05:00",
-  "reason": "The reports disagree. The business looks cheap at about 14 times 2027 consensus earnings, with Q3 gross bookings up 20% and operating income up 30%, but the stock is in a downtrend below its 50-day and 200-day averages and has trailed SPY by 10 points over 20 days. News is neutral. A short would go against a rising market and software fund as well as the low valuation, and at 60.86 the price is between the buy and sell zones.",
-  "would_change": "For a buy: a pullback into 56.13-57.60 that holds above 56.00, or a close above the 50-day average near 65.34. For a short: a close below 56.00 with SPY and the software fund also turning down. Q4 results, expected around February 3, could change the view either way.",
-  "update": null
- },
- {
-  "ticker": "TXG",
-  "name": "10x Genomics, Inc.",
-  "decision": "Hold",
-  "price": 70.8,
-  "at": "2026-12-28T17:14:36-05:00",
-  "reason": "The reports do not line up behind either direction. The chart is in an uptrend, but at 70.79 the price sits between the buy zone (64.0-67.3) and the sell zone (75.4-77.7) after a 25% gain in 20 days. The shares cost about 14 times trailing sales while Q3 revenue grew 1.1%, which argues against buying; the uptrend, about $500M of net cash and narrowing losses argue against a short. The news is neutral and the health care sector is sideways, so neither tips the balance.",
-  "would_change": "For a buy: a pullback into 64.0-67.3 that holds above 61.0, together with evidence that the new Atera platform is lifting sales, such as Q4 revenue at or above the top of the implied $172-182M range. For a short: a failed rally at 75.4-77.7 or a close below 61.0, with weak Q4 sales or guidance. Management presents on January 11 and earnings are due February 11.",
-  "update": null
- },
- {
-  "ticker": "TTWO",
-  "name": "Take-Two Interactive Software, Inc.",
-  "decision": "Hold",
-  "price": 210.26,
-  "at": "2026-12-28T17:12:07-05:00",
-  "reason": "The reports do not line up behind either direction. The chart is in a downtrend, with the price of 210.20 below its 20, 50 and 200-day averages, but it sits between the buy zone (196-201) and the sell zone (214.80-222). The GTA VI launch was very strong, yet analysts already expect about $4.44B of December-quarter revenue, well above the top of company guidance at $3.42B, so good results may already be priced in. A short would go against a rising market and a sector fund up 9.2% in 20 days, and the news has no fresh driver.",
-  "would_change": "For a buy: a pullback to 196-201 that holds above 194, or a close above 225. For a short: a close below 194 with the sector fund also turning down. December-quarter results in early February, or a confirmed date for GTA VI Online, would also reopen the question.",
   "update": null
  }
 ]
