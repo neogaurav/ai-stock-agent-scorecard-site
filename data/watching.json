@@ -104,19 +104,6 @@
   }
  },
  {
-  "ticker": "CCL",
-  "name": "Carnival Corporation Ltd.",
-  "decision": "Hold",
-  "price": 29.92,
-  "at": "2026-12-29T07:34:13-05:00",
-  "reason": "Results and news lean mildly negative: fourth-quarter operating income fell 32% on higher fuel costs, and the US strike on Havana adds risk in the Caribbean, though no cancelled sailings have been reported. But the stock is in an uptrend above its 50-day and 200-day averages, so a short would go against the chart. Shorting a rise to 31.20 started at even odds on past prices, short of the 55% a call needs.",
-  "would_change": "For a buy: a pullback that holds 28.80-29.55 with momentum turning up, plus lower fuel costs or a raised company outlook. For a short: a close below 28.00, or the Havana conflict spreading enough to hurt Caribbean bookings.",
-  "update": {
-   "at": "2026-12-29T07:34:13-05:00",
-   "text": "The December 28 US strike on Havana now counts against the stock for two weeks; our previous review treated the news as neutral. One Carnival ship changed its route, and no cancelled sailings have been reported. The decision is still to hold."
-  }
- },
- {
   "ticker": "AMAT",
   "name": "Applied Materials, Inc.",
   "decision": "Hold",
