@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "SKHY",
+  "name": "SK hynix Inc.",
+  "decision": "Hold",
+  "price": 121.7,
+  "at": "2026-12-29T00:41:53-05:00",
+  "reason": "The evidence points both ways. SK hynix reported a 79.7% operating margin in Q3 and holds about $74 billion of net cash, and the US shares cost only about 7 times trailing operating profit after tax. But the stock is in a downtrend below its 20-day and 50-day averages, has lagged the chip sector fund SMH over 20 and 60 days, and the US shares cost about 41% more than the same stock in Seoul. The latest news is neutral, so neither a buy nor a short has enough support.",
+  "would_change": "A close above 139.40 would end the run of lower highs and favor a buy. A close below 115.50 would break the December low and favor a short. A decision on the US equipment licenses for its China plants, which expire December 31, or Q4 results in late January could also change the view.",
+  "update": {
+   "at": "2026-12-29T00:41:53-05:00",
+   "text": "A new review of the company's own Q3 results and guidance finds the business very strong, but sales growth is slowing from quarter to quarter (60%, 51%, then 32%). It also puts the US shares about 41% above the price of the same stock in Seoul."
+  }
+ },
+ {
   "ticker": "PANW",
   "name": "Palo Alto Networks, Inc.",
   "decision": "Hold",
@@ -351,6 +364,16 @@
   }
  },
  {
+  "ticker": "RBRK",
+  "name": "Rubrik, Inc.",
+  "decision": "Hold",
+  "price": 143.73,
+  "at": "2026-12-29T00:37:42-05:00",
+  "reason": "The evidence is split, so there is no call. The chart is in an uptrend, but at $143.73 the price is stretched above its $131-135 buy zone and volume has faded on the latest highs. Against that, the shares cost about 18 times trailing sales while revenue growth slowed to 32% and the company's own guidance implies about 21% next quarter. The latest news, two insider share gifts, does not matter either way.",
+  "would_change": "For a buy: a pullback to $131-135 that holds above $127.90, along with company news or results showing growth holding up better than guided. For a short: a close below $127.90 together with weaker results or guidance. The next earnings report is expected around March 11, 2027.",
+  "update": null
+ },
+ {
   "ticker": "LITE",
   "name": "Lumentum Holdings Inc.",
   "decision": "Hold",
@@ -548,26 +571,6 @@
   "at": "2026-12-28T16:55:10-05:00",
   "reason": "The three reports do not line up behind either direction. The business is sound and fairly valued at about 22 times guided fiscal 2027 adjusted earnings, but the stock sits below its 20, 50 and 200-day averages with weakening momentum after the 10.7% fall on December 22. The China chip export bill is an open risk, since China is reported at about 10% of revenue and guidance assumes no new export limits. A short would go against a rising market and software sector, and at 420 the price is in the middle of its range, not near support or resistance.",
   "would_change": "For a buy: a pullback to 389-400 that holds above 386, or a close back above about 443, without new export limits on chip-design software. For a short: a close below 386, or export rules that clearly cover design software and lead to a guidance cut.",
-  "update": null
- },
- {
-  "ticker": "SKHY",
-  "name": "SK hynix Inc.",
-  "decision": "Hold",
-  "price": 121.7,
-  "at": "2026-12-28T16:50:11-05:00",
-  "reason": "The reports disagree. Fundamentals are strong and the shares look cheap at about 3.1 times 2027 estimated earnings with a large net cash position, which argues against a short. But the stock is in a downtrend below its 20-day and 50-day averages, the chip sector fund SMH (0.92 correlation) is also in a downtrend, and the news leans mildly negative on possible new DRAM competition and China tool licenses that expire Dec 31. At 121.48 the price is also between the buy zone (116-119) and the sell zone (131-137.50), so neither side has a good entry.",
-  "would_change": "Toward a buy: a close above 139.40, or a hold of the 116-119 zone while SMH turns up. Toward a short: a close below 115.50 with SMH still falling and further cuts to 2027 earnings estimates. Q4 results, expected around Jan 27, could move it either way.",
-  "update": null
- },
- {
-  "ticker": "RBRK",
-  "name": "Rubrik, Inc.",
-  "decision": "Hold",
-  "price": 143.73,
-  "at": "2026-12-28T16:46:51-05:00",
-  "reason": "The trend is up and the software sector is rising with it, but the other evidence does not back a new buy at $143.73. The stock has beaten the software fund by 20.5 points in 20 days, volume has faded on the latest highs, and no company news was found behind the move. It trades at about 17.7 times trailing sales while revenue growth slowed to 32% and guidance implies about 21% next quarter. A short would go against a rising stock, sector and market, so there is no call either way.",
-  "would_change": "For a buy: a pullback to $131.40-135.00 that holds above $127.90, together with company evidence that growth is steadying. For a short: a close below $127.90 with the software sector also turning down. Results expected around March 11, 2027 could change the view either way.",
   "update": null
  }
 ]
