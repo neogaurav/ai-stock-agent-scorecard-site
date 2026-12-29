@@ -1,5 +1,44 @@
 [
  {
+  "ticker": "DELL",
+  "name": "Dell Technologies Inc.",
+  "decision": "Hold",
+  "price": 357.59,
+  "at": "2026-12-28T23:37:29-05:00",
+  "reason": "The evidence points both ways. October-quarter revenue rose 103%, the AI server backlog is $132.3B and Dell raised its full-year guidance, but it also guides to lower earnings per share in the January quarter, and much of the growth came from pricier traditional servers while units fell. The stock is in a downtrend below its 50 and 200-day averages, and the news is neutral. At $357.63 it sits between the buy zone (298-315) and the sell zone (367-387), so neither side has enough behind it for a call.",
+  "would_change": "For a buy: a close above 387.50, which would clear both long-term averages and the December high, or a pullback to 298-315 that holds above 295. For a short: a close below 295, or a cut to Dell's guidance.",
+  "update": {
+   "at": "2026-12-28T23:37:29-05:00",
+   "text": "President Trump said on December 27 that he would let the bill tightening AI chip exports to China become law, and Dell fell 3.3% on December 28. The effect on Dell's sales is not known. A new review of Dell's own results and guidance rates the shares fair rather than cheap, because margins may be near a peak."
+  }
+ },
+ {
+  "ticker": "CVNA",
+  "name": "Carvana Co.",
+  "decision": "Hold",
+  "price": 79.9,
+  "at": "2026-12-28T23:34:26-05:00",
+  "reason": "The evidence is split, so there is no call in either direction. The chart is in an uptrend, with the price at 79.92 above its 50-day and 200-day averages and well ahead of the consumer sector fund over 20 days, but it sits just under resistance at 82.10-84.50. Against that, Q3 2026 operating margin fell to 8.9% from 9.8% and gross profit per retail unit fell 5%, at a price of about 52 times trailing net income once a large non-cash benefit is left out. Retail units still grew 39%, and there was no new company news that matters.",
+  "would_change": "For a buy: a close above 85.00 on strong volume, or a pullback that holds 75.30-77.00, together with evidence that profit per car has stopped falling. For a short: a close below 73.60 with a break of the uptrend, or Q4 results on February 17 showing margins falling further.",
+  "update": {
+   "at": "2026-12-28T23:34:26-05:00",
+   "text": "The fundamentals were redone from the company's own results and guidance. They now count against the stock: profit per car is falling, and the trailing P/E of 37.5 is flattered by a non-cash benefit of about $618M in Q4 2025."
+  }
+ },
+ {
+  "ticker": "CRWD",
+  "name": "CrowdStrike Holdings, Inc.",
+  "decision": "Hold",
+  "price": 259.26,
+  "at": "2026-12-28T23:31:15-05:00",
+  "reason": "The evidence points both ways. The stock is in an uptrend and 12.6 points ahead of the software fund IGV over 20 days, and fiscal Q3 revenue grew 28.3% with net new recurring revenue up 58%. Against that, the price is 46.5 times trailing sales, operating income is about zero, and the pending Zscaler deal would add about 19% more shares. With no new catalyst in the news and the price stalled under $262.90, between the $239-247 buy zone and the $271-278.50 sell zone, neither a buy nor a short has enough behind it.",
+  "would_change": "For a buy: a close above $262.90 on strong volume, or a pullback to $239-247 that holds, together with new evidence from the company such as a raised outlook. For a short: a close below $234.50, or fiscal Q4 results (expected around March 2, 2027) showing growth slowing more than guided.",
+  "update": {
+   "at": "2026-12-28T23:31:15-05:00",
+   "text": "The fundamentals were reviewed again using only the company's own results and guidance. The business still looks strong and growth is speeding up, but the price already assumes years of it, which counts slightly against buying here."
+  }
+ },
+ {
   "ticker": "CRM",
   "name": "Salesforce, Inc.",
   "decision": "Hold",
@@ -487,36 +526,6 @@
   "at": "2026-12-28T15:52:44-05:00",
   "reason": "The reports do not line up behind either direction. The business is strong (Q3 revenue up 26.8%, backlog $197B), but the shares trade at about 31 times 2027 consensus earnings and nine-month free cash flow leaned on customer prepayments. At 813.14 the price sits between the 770-790 buy zone and the 845-870 sell zone, with no confirmed uptrend and the 200-day average well above at 943. The week's news was neutral.",
   "would_change": "For a buy: a pullback to 770-790 that holds above 737, or a close above 880. For a short: a rally into 845-870 that fails, or a close below 737. Earnings on January 27, especially gas orders and prepayments, could also change the view.",
-  "update": null
- },
- {
-  "ticker": "DELL",
-  "name": "Dell Technologies Inc.",
-  "decision": "Hold",
-  "price": 355.26,
-  "at": "2026-12-28T15:49:14-05:00",
-  "reason": "The reports disagree. Fundamentals are strong: revenue rose 103% last quarter, AI server backlog is a record $132.3B, and the shares cost about 11.6 times fiscal 2028 consensus earnings. But the stock is in a downtrend below its 50 and 200-day averages, the technology sector fund is also in a downtrend, and new export controls on AI servers are a risk that could not be sized. At about $355 the price sits between the buy zone (298-315) and the sell zone (367-387), so neither side offers a good entry.",
-  "would_change": "For a buy: a close above 387.50, or a pullback to 298-315 that holds above 295, ideally with the technology sector turning up. For a short: a break below 295 together with evidence that AI server orders or margins are weakening.",
-  "update": null
- },
- {
-  "ticker": "CVNA",
-  "name": "Carvana Co.",
-  "decision": "Hold",
-  "price": 79.74,
-  "at": "2026-12-28T15:45:45-05:00",
-  "reason": "None of the three reports supports a trade now. The trend is up, but at 79.73 the price sits between the buy zone (75.30-77.00) and resistance at 82.10-84.50. Q3 2026 revenue grew 42%, but operating margin fell to 8.9% from 9.8%, EPS missed estimates, and the shares cost about 37 times 2027 estimated earnings. News was neutral, though one news source was unavailable, and shorting would go against uptrends in the stock, SPY and the consumer sector fund.",
-  "would_change": "For a buy: a pullback to 75.30-77.00 that holds above 73.60, or a close above 85.00 on strong volume, with evidence that margins or earnings estimates are improving. For a short: a break below 70.96, the 50-day average, together with company news showing weaker loan income or unit growth.",
-  "update": null
- },
- {
-  "ticker": "CRWD",
-  "name": "CrowdStrike Holdings, Inc.",
-  "decision": "Hold",
-  "price": 258.22,
-  "at": "2026-12-28T15:43:16-05:00",
-  "reason": "The business is strong (fiscal Q3 revenue up 28.3%, net new ARR up 58%) and the stock, SPY and the software fund IGV are all in uptrends, which rules out a short. But at about $258 the price sits between the $239-247 buy zone and the $271-278.50 sell zone, stalled under $262.90. At 156 times forward earnings, with an all-stock Zscaler deal adding about 18% more shares and no new catalyst in the news, only the growth numbers argue for buying here, and that is not enough for a call.",
-  "would_change": "Toward a buy: a pullback into $239-247 that holds above $234.50 while software stocks stay in an uptrend, or a close above $279. Toward a short: a break below $234.50 with software stocks turning down, or a setback to growth or the Zscaler deal.",
   "update": null
  }
 ]
