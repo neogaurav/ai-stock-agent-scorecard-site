@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "ALAB",
+  "name": "Astera Labs, Inc.",
+  "decision": "Hold",
+  "price": 208.85,
+  "at": "2026-12-28T22:49:23-05:00",
+  "reason": "The evidence points both ways. Q3 revenue rose 154% and the company guided Q4 to $730-750M with a higher operating margin, but one customer was 53% of Q3 revenue and the shares cost about 79 times trailing earnings. The chart is mildly negative: at 208.85 the price is below its 50-day and 200-day averages, has trailed the semiconductor fund SMH over 20 and 60 days, and sits mid-range with no good entry either way. There was no new company news to settle it.",
+  "would_change": "A close above 246 would break the range upward and favor a buy; a close below 167 would break the base and favor a short. Q4 results, expected February 9, could also settle it, especially guidance and how much revenue comes from the largest customer.",
+  "update": {
+   "at": "2026-12-28T22:49:23-05:00",
+   "text": "The fundamentals were redone using only the company's own filings and guidance. They are mildly positive, but the chart is mildly negative, so the decision is still to hold."
+  }
+ },
+ {
   "ticker": "CHYM",
   "name": "Chime Financial, Inc.",
   "decision": "Hold",
@@ -477,16 +490,6 @@
   "at": "2026-12-28T15:03:54-05:00",
   "reason": "The reports disagree. Fundamentals are strong: revenue grew 53% in the latest quarter, guidance implies about 58% growth, and the shares cost about 15.6 times fiscal 2027 consensus earnings. But the stock is in a downtrend below its 20, 50 and 200-day averages, the chip sector fund SMH is also in a downtrend, and Congress has passed a bill requiring licenses for key chipmaking tool sales to China, which was 27% of fiscal 2026 revenue. A short would go against that growth with the price just above repeated lows near 289.50, so neither side has enough support.",
   "would_change": "For a buy: a close above 328.56, the last swing high, with SMH also turning up, or evidence that the China licensing rules cost less than feared. For a short: a close below 283.30 with SMH still falling, or a cut to guidance or estimates because of the bill.",
-  "update": null
- },
- {
-  "ticker": "ALAB",
-  "name": "Astera Labs, Inc.",
-  "decision": "Hold",
-  "price": 206.14,
-  "at": "2026-12-28T15:00:46-05:00",
-  "reason": "The reports do not line up. The business is strong (Q3 revenue up 154%, no borrowings), but the valuation is only fair and one customer was 53% of Q3 revenue. The stock is in a downtrend, near the middle of its 167-244 range, and the semiconductor fund SMH, which it tracks closely, is falling too. News is slightly negative, with a China AI chip export bill awaiting signature, so neither a buy nor a short has two reports behind it.",
-  "would_change": "For a buy: a pullback to 170-182 that holds above 167, or a close above 246, with SMH no longer falling. For a short: a close below 167, or a failed rally into 230-244 with SMH still in a downtrend.",
   "update": null
  }
 ]
