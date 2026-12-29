@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "LRCX",
+  "name": "Lam Research Corporation",
+  "decision": "Hold",
+  "price": 185.93,
+  "at": "2026-12-29T00:03:37-05:00",
+  "reason": "The evidence points in different directions. September-quarter revenue rose 54% and the company guides to about 61% growth in the December quarter, but the stock is in a downtrend below its 50-day and 200-day averages and has lagged the semiconductor fund SMH by 18.5 points over 60 days. A new export law puts an unknown part of Lam's China sales (35% of revenue) at risk. At 185.93 the price sits between support near 171 and resistance at 200-211, and there is not enough agreement for a buy or a short.",
+  "would_change": "A close above 214.39 would confirm a double bottom and favour a buy; a close below 169.98 would break the 52-week low and favour a short. The export rules, Chinese retaliation or the January 27 earnings report could also change the view.",
+  "update": {
+   "at": "2026-12-29T00:03:37-05:00",
+   "text": "A new review based only on Lam's own results and guidance finds the business modestly positive: net income rose 75% and the shares cost about 20 times the company's December-quarter earnings guidance, annualised. That is not enough to outweigh the downtrend and the export law."
+  }
+ },
+ {
   "ticker": "INTC",
   "name": "Intel Corporation",
   "decision": "Hold",
@@ -232,6 +245,16 @@
    "at": "2026-12-28T22:49:23-05:00",
    "text": "The fundamentals were redone using only the company's own filings and guidance. They are mildly positive, but the chart is mildly negative, so the decision is still to hold."
   }
+ },
+ {
+  "ticker": "LITE",
+  "name": "Lumentum Holdings Inc.",
+  "decision": "Hold",
+  "price": 633.56,
+  "at": "2026-12-28T23:59:56-05:00",
+  "reason": "Lumentum's own results are strong: revenue rose 137% last quarter and the company guides to about 140% growth this quarter. But each share is due to become 4.5 Marvell shares, so Marvell's price can outweigh those results, and the stock trades about 13% below the offer's value while the FTC and China reviews are open. The chart gives no direction, with the price below its 50-day and 200-day averages but recovering from its low, and there is no fresh company news. Only the fundamentals lean towards a buy, and not strongly enough for a call.",
+  "would_change": "For a buy: a close above the 705 swing high, or clear progress on the FTC or China approval. For a short: a close below 539, or a concrete move by China against the deal.",
+  "update": null
  },
  {
   "ticker": "CLS",
@@ -521,26 +544,6 @@
   "at": "2026-12-28T16:16:09-05:00",
   "reason": "The three reports do not back a call in either direction. The trend is up, but after a 16% gain in 20 days the price of 729 sits between the 685-712 buy zone and the 752-779 sell zone. The valuation looks fair, while growth is slowing and free cash flow was -$2.1B in Q3 as AI spending rose. The news is neutral. A short would go against an uptrend in both the stock and the S&P 500.",
   "would_change": "For a buy: a pullback into 685-712 that holds above 676, with the communications sector still firm. For a short: a rejection at 752-779 or a close below 676, with the market also turning down. Q4 earnings, expected in late January, and the 2027 capex guidance could change the view either way.",
-  "update": null
- },
- {
-  "ticker": "LRCX",
-  "name": "Lam Research Corporation",
-  "decision": "Hold",
-  "price": 185.93,
-  "at": "2026-12-28T16:12:44-05:00",
-  "reason": "The evidence conflicts. The business is strong (September-quarter revenue up 54%, 40% operating margin), but the stock and the semiconductor fund SMH are both in downtrends, and a new export law puts an unknown part of Lam's China sales (35% of revenue) at risk. At 185.93 the price sits between support near 171 and resistance at 200-211, so neither a buy nor a short has a good entry. A short would also go against a rising SPY and lows that have held twice near 171.",
-  "would_change": "Toward a buy: a close above 214.39 with SMH out of its downtrend, or a published tool list that spares most of Lam's China sales. Toward a short: a close below 169.98, or a rally into 200-211 that fails while estimates are being cut for the export law.",
-  "update": null
- },
- {
-  "ticker": "LITE",
-  "name": "Lumentum Holdings Inc.",
-  "decision": "Hold",
-  "price": 633.56,
-  "at": "2026-12-28T16:09:21-05:00",
-  "reason": "The business is strong: revenue rose 137% last quarter and guidance implies about 140% growth. But the shares are tied to Marvell at a fixed 4.5 Marvell shares each and trade about 13% below that value, because the deal still needs approval in China and the FTC has asked for more information. The price of 633.54 is in the middle of its range, below the 50-day and 200-day averages, and the technology sector fund is in a downtrend. Only one of the three reports supports buying, and strong growth argues against a short.",
-  "would_change": "For a buy: a pullback to 575-608 that holds above 539 with the technology sector no longer falling, or clear progress on China's approval. For a short: a rally into 690-736 that fails, or a close below 539, especially if China acts against the deal.",
   "update": null
  }
 ]
