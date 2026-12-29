@@ -1,5 +1,31 @@
 [
  {
+  "ticker": "INTC",
+  "name": "Intel Corporation",
+  "decision": "Hold",
+  "price": 58.44,
+  "at": "2026-12-28T23:56:22-05:00",
+  "reason": "The evidence tilts negative but does not support a short at a sensible price. Intel's own Q4 guidance is a step down from Q3 (GAAP gross margin of 37.1% against 43.0%, non-GAAP EPS of $0.25 against $0.52), and the stock is in a downtrend below its 50-day and 200-day averages, while news is balanced. At 58.44 the price sits mid-range: a stop above resistance near 66 risks more than the drop to support near 51 would earn. Waiting to short a rebound to 62.50 improves the payoff, but its base rate gives only about a 51% chance, short of the 55% a call needs, and earnings on January 28 fall inside the window.",
+  "would_change": "A close below 49.16 would break the base and strengthen the case for a short, as would a rebound into 62.50-65.00 that fails. A close above 66.00, or January 28 results with gross margin guided back up, would weaken it.",
+  "update": {
+   "at": "2026-12-28T23:56:22-05:00",
+   "text": "A new review built on Intel's own results and guidance is negative: margins are guided down, and management said on the call that 2027 capital spending will rise strongly, according to third-party transcripts. The US bill limiting AI chip exports to China is also set to become law at the start of January, though its effect on Intel cannot be sized yet."
+  }
+ },
+ {
+  "ticker": "HPE",
+  "name": "Hewlett Packard Enterprise Company",
+  "decision": "Hold",
+  "price": 49.92,
+  "at": "2026-12-28T23:52:26-05:00",
+  "reason": "The chart and the company's results are both modestly positive, but no entry offers good enough odds. Revenue grew 50% last quarter and the shares cost about 13 times the midpoint of HPE's own GAAP earnings guidance for fiscal 2027, though the company guides to lower server margins. At 49.92 the price sits just under resistance at 51.30-53.70, while a sensible stop belongs below the 200-day average at 45.34, so the nearby reward is smaller than the risk. Waiting for a dip to the 50-day average near 48.70 improves the balance, but past prices do not support enough confidence in it, and the technology sector fund is still in a downtrend.",
+  "would_change": "A close above 53.72 on strong volume, which would clear the nearby resistance, or a pullback to 46.30-48.70 that holds while the technology sector fund turns up. A close below 45.30, or a cut to margin guidance, would weaken the case for buying. Next results are due March 2, 2027.",
+  "update": {
+   "at": "2026-12-28T23:52:26-05:00",
+   "text": "A new review of HPE's own results and guidance is modestly positive, and the chart now leans slightly positive too. That is enough evidence to consider a buy, but the available entry, target and stop levels do not justify one."
+  }
+ },
+ {
   "ticker": "GOOG",
   "name": "Alphabet Inc.",
   "decision": "Hold",
@@ -515,26 +541,6 @@
   "at": "2026-12-28T16:09:21-05:00",
   "reason": "The business is strong: revenue rose 137% last quarter and guidance implies about 140% growth. But the shares are tied to Marvell at a fixed 4.5 Marvell shares each and trade about 13% below that value, because the deal still needs approval in China and the FTC has asked for more information. The price of 633.54 is in the middle of its range, below the 50-day and 200-day averages, and the technology sector fund is in a downtrend. Only one of the three reports supports buying, and strong growth argues against a short.",
   "would_change": "For a buy: a pullback to 575-608 that holds above 539 with the technology sector no longer falling, or clear progress on China's approval. For a short: a rally into 690-736 that fails, or a close below 539, especially if China acts against the deal.",
-  "update": null
- },
- {
-  "ticker": "INTC",
-  "name": "Intel Corporation",
-  "decision": "Hold",
-  "price": 58.44,
-  "at": "2026-12-28T16:05:45-05:00",
-  "reason": "The evidence does not line up in one direction. Fundamentals lean negative: Q4 guidance has non-GAAP gross margin falling to 38.0% from 44.1%, 2027 EPS estimates were cut from $2.12 to $1.79 in 60 days, and the stock still trades at 32.6x forward earnings. But the price has been basing between about 49 and 64 since early November, momentum is neutral, and news is balanced ahead of a chip export law due January 1 whose effect on Intel is unclear. At 58.44 the stock is between the buy zone (51.00-53.50) and the sell zone (62.50-65.00), and SPY is in an uptrend while the chip sector fund SMH is in a downtrend.",
-  "would_change": "For a short: a rally into 62.50-65.00 that stalls while SMH stays in a downtrend, or a close below 49.16. For a buy: a close above 66.00, or a hold of 51.00-53.50 with SMH turning up. Clarity on whether the export law covers Crescent Island, or the next earnings report, expected in late January, could also shift the view.",
-  "update": null
- },
- {
-  "ticker": "HPE",
-  "name": "Hewlett Packard Enterprise Company",
-  "decision": "Hold",
-  "price": 49.92,
-  "at": "2026-12-28T16:02:20-05:00",
-  "reason": "Only one of the three reports supports a call. Fundamentals favour the long side: revenue grew 50% last quarter and the shares trade at about 9.5 times expected FY27 earnings, though margins are under pressure. The chart is sideways at 49.96, between its buy zone (46.30-48.70) and nearby resistance at 51.30-53.70, and there is no new company news. The technology sector fund is still in a downtrend, which argues against buying just below resistance.",
-  "would_change": "A pullback into 46.30-48.70 that holds above 45.30 while the technology sector stops falling, or a close above 55.44, would make a buy worth considering. A close below 45.30 or a cut to margin guidance would weaken the case for owning it.",
   "update": null
  }
 ]
