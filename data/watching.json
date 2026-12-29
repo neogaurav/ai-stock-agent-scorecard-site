@@ -1,5 +1,148 @@
 [
  {
+  "ticker": "VST",
+  "name": "Vistra Corp.",
+  "decision": "Hold",
+  "price": 148.06,
+  "at": "2026-12-29T07:34:46-05:00",
+  "reason": "The chart and the news both lean mildly positive: the stock has held its December 21 jump, helped by a 20-year power contract with Amazon and a capacity auction that cleared at the price cap. But the contract price is not disclosed, the stock already rose about 14% in a week, and the company's guidance midpoints imply about 11% growth in 2027. Buying a dip to 142 started at 52% on past prices, a little better than buying now, and the evidence does not lift that to the 55% a call needs.",
+  "would_change": "For a buy: a pullback that holds the 138-142 zone, or a close above 158.50, together with company guidance that shows what the Amazon contract adds. For a short: a close below 134, under the 50-day average, together with weaker guidance at the February 25 earnings report.",
+  "update": {
+   "at": "2026-12-29T07:34:46-05:00",
+   "text": "Vistra's December 21 Amazon power contract and its capacity auction result now count in the stock's favor for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "TER",
+  "name": "Teradyne, Inc.",
+  "decision": "Hold",
+  "price": 228.19,
+  "at": "2026-12-29T07:34:42-05:00",
+  "reason": "The chart and the news both lean mildly negative: the stock is below its falling 50-day and 200-day averages, and the new US export law limits sales of chipmaking equipment to China. The company's results are neutral, with growth slowing. But it is unclear how far the law reaches Teradyne's test equipment, and the stock already fell 8% on December 22. Shorting a bounce to 248 started at even odds on past prices, short of the 55% a call needs.",
+  "would_change": "For a short, a close below 207, which would break the December low of 209, or a rally into 250-260 that stalls. For a buy, a close above 260.50, or Q4 results on January 27 with guidance that shows earnings growing again.",
+  "update": {
+   "at": "2026-12-29T07:34:42-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "SNPS",
+  "name": "Synopsys, Inc.",
+  "decision": "Hold",
+  "price": 420.62,
+  "at": "2026-12-29T07:34:38-05:00",
+  "reason": "The chart and the news both lean mildly negative: the stock is below its 20, 50 and 200-day averages and trails software stocks, and the new US export law could reach chip design software, with China about 10% of revenue. The company's results are neutral. But it is not confirmed that the law covers Synopsys, and the stock already fell 10.7% on December 22. Shorting a rise to 437 started at 51% on past prices, and that evidence is too thin to lift it to the 55% a call needs.",
+  "would_change": "For a buy: a hold of the 389-400 area, or a close back above about 443. For a short: a close below 386, or export rules or Chinese retaliation that directly hit chip design software.",
+  "update": {
+   "at": "2026-12-29T07:34:38-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "SKHY",
+  "name": "SK hynix Inc.",
+  "decision": "Hold",
+  "price": 121.7,
+  "at": "2026-12-29T07:34:34-05:00",
+  "reason": "The chart and the news both lean mildly negative: the stock is below its 20-day and 50-day averages, a Chinese memory rival is coming off a Pentagon list, and US licences for its China plants expire on December 31 with no confirmed renewal. Against a short, Q3 operating margin was 79.7%, and the shares cost about 7 times trailing operating profit after tax. Shorting a bounce to 133 started at even odds on past prices, short of the 55% a call needs.",
+  "would_change": "A close above 139.40 would end the run of lower highs and favor a buy. A close below 115.50 would break the December low and favor a short. A decision on the US equipment licenses for its China plants, which expire December 31, or Q4 results in late January could also change the view.",
+  "update": {
+   "at": "2026-12-29T07:34:34-05:00",
+   "text": "News from December 28 now counts against the stock for two weeks: a Chinese memory rival is coming off a Pentagon list, and US licences for its China plants expire on December 31. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "NVDA",
+  "name": "NVIDIA Corporation",
+  "decision": "Hold",
+  "price": 141.87,
+  "at": "2026-12-29T07:34:30-05:00",
+  "reason": "The chart and the news both lean mildly negative: the stock is below its 50-day and 200-day averages and has lagged the chip fund SMH, and a new US law bans sales of its Blackwell chips to China. But the company's guidance already assumes no China data center compute revenue, last quarter's revenue rose 103%, and the shares cost about 15 times trailing earnings. A short would need a bounce to about 157.50, 11% above the price, and that plan started at 52% on past prices, short of the 55% a call needs.",
+  "would_change": "For a buy: a close above 145.93 that holds, followed by a move back over the 50-day average near 165.52. For a short: a rally into 157.50-165.50 that fails, a close below 116.40, or a material fine or restatement from the open investigations.",
+  "update": {
+   "at": "2026-12-29T07:34:30-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "MRVL",
+  "name": "Marvell Technology, Inc.",
+  "decision": "Hold",
+  "price": 162.04,
+  "at": "2026-12-29T07:34:26-05:00",
+  "reason": "The evidence points both ways. The stock is below its 50-day and 200-day averages, and the new US export law brings a risk that China retaliates, including against the pending Lumentum deal. Against a short, revenue grew 52% last quarter, the company guides to about 76% growth, and the stock has beaten the chip fund SMH by 12 points over 20 days. Shorting a bounce to 173 started at 51% on past prices, short of the 55% a call needs.",
+  "would_change": "For a buy: a close above 177, which would clear the 50-day average and the December high. For a short: a close below 147, which would break the December 14 low and end the recovery. New Chinese countermeasures affecting Marvell's shipments would also count against it.",
+  "update": {
+   "at": "2026-12-29T07:34:26-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "LRCX",
+  "name": "Lam Research Corporation",
+  "decision": "Hold",
+  "price": 185.93,
+  "at": "2026-12-29T07:34:22-05:00",
+  "reason": "The chart and the news both lean negative: the stock is below its 50-day and 200-day averages and has lagged the chip fund SMH by 18.5 points over 60 days, and the new US export law puts an unknown part of Lam's China sales, 35% of revenue, at risk. Against a short, the company guides to about 61% revenue growth this quarter. At 185.93 the price is too close to support near 171, and waiting for 202 started at even odds on past prices, short of the 55% a call needs.",
+  "would_change": "A close above 214.39 would confirm a double bottom and favour a buy; a close below 169.98 would break the 52-week low and favour a short. The export rules, Chinese retaliation or the January 27 earnings report could also change the view.",
+  "update": {
+   "at": "2026-12-29T07:34:22-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "DELL",
+  "name": "Dell Technologies Inc.",
+  "decision": "Hold",
+  "price": 357.59,
+  "at": "2026-12-29T07:34:17-05:00",
+  "reason": "The evidence points both ways. The stock is below its 50-day and 200-day averages, and the new US export law also covers servers that contain advanced AI chips. Against a short, October-quarter revenue rose 103%, the AI server backlog is $132.3B, and Dell raised its full-year guidance. Shorting a rise to 375 started at even odds on past prices, short of the 55% a call needs.",
+  "would_change": "For a buy: a close above 387.50, which would clear both long-term averages and the December high, or a pullback to 298-315 that holds above 295. For a short: a close below 295, or a cut to Dell's guidance.",
+  "update": {
+   "at": "2026-12-29T07:34:17-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "CCL",
+  "name": "Carnival Corporation Ltd.",
+  "decision": "Hold",
+  "price": 29.92,
+  "at": "2026-12-29T07:34:13-05:00",
+  "reason": "Results and news lean mildly negative: fourth-quarter operating income fell 32% on higher fuel costs, and the US strike on Havana adds risk in the Caribbean, though no cancelled sailings have been reported. But the stock is in an uptrend above its 50-day and 200-day averages, so a short would go against the chart. Shorting a rise to 31.20 started at even odds on past prices, short of the 55% a call needs.",
+  "would_change": "For a buy: a pullback that holds 28.80-29.55 with momentum turning up, plus lower fuel costs or a raised company outlook. For a short: a close below 28.00, or the Havana conflict spreading enough to hurt Caribbean bookings.",
+  "update": {
+   "at": "2026-12-29T07:34:13-05:00",
+   "text": "The December 28 US strike on Havana now counts against the stock for two weeks; our previous review treated the news as neutral. One Carnival ship changed its route, and no cancelled sailings have been reported. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "AMAT",
+  "name": "Applied Materials, Inc.",
+  "decision": "Hold",
+  "price": 303.98,
+  "at": "2026-12-29T07:34:09-05:00",
+  "reason": "The chart and the news both lean negative: the stock is below its 20, 50 and 200-day averages, and a new US law will require licences for key chipmaking tools sold to China, which was 27% of fiscal 2026 revenue. Against a short, October-quarter revenue rose 53% and backlog is up 72%. From 303.99 there is support near 290, too close for a short now, and waiting for 322 started at only 49% on past prices, short of the 55% a call needs.",
+  "would_change": "For a buy: a close above 328.56, the December 18 high, or a company statement that the export law costs it little. For a short: a close below 283.50, under the repeated lows near 289.50, or a company estimate of a large loss of China revenue.",
+  "update": {
+   "at": "2026-12-29T07:34:09-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "ALAB",
+  "name": "Astera Labs, Inc.",
+  "decision": "Hold",
+  "price": 208.85,
+  "at": "2026-12-29T07:34:04-05:00",
+  "reason": "The chart and the news both lean mildly negative: the stock is below its 50-day and 200-day averages, and a US law limiting AI chip exports to China could mean fewer systems using Astera's chips. But Q3 revenue rose 154%, and the company guides Q4 to $730-750M. At 208.85 the price is mid-range. Waiting to short a bounce to 230 started at about even odds on past prices, and nothing in the evidence lifts that to the 55% a call needs.",
+  "would_change": "A close above 246 would break the range upward and favor a buy; a close below 167 would break the base and favor a short. Q4 results, expected February 9, could also settle it, especially guidance and how much revenue comes from the largest customer.",
+  "update": {
+   "at": "2026-12-29T07:34:04-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
   "ticker": "CHYM",
   "name": "Chime Financial, Inc.",
   "decision": "Hold",
@@ -62,19 +205,6 @@
   "update": {
    "at": "2026-12-29T01:19:25-05:00",
    "text": "A new fundamentals report, built from the company's own filings, is neutral. It adds one caution: receivables of $29.8M exceed Lumvoa's whole first quarter of sales, so some of those sales may be distributors stocking up rather than patient demand."
-  }
- },
- {
-  "ticker": "VST",
-  "name": "Vistra Corp.",
-  "decision": "Hold",
-  "price": 148.06,
-  "at": "2026-12-29T01:16:51-05:00",
-  "reason": "Only the chart leans positive, and only modestly: the stock has held its December 21 gap near 148, but the 50-day average (134.26) is still below the 200-day (146.95). Fundamentals are balanced: Q3 adjusted EBITDA rose 51%, but the company's guidance midpoints imply about 11% growth in 2027 and only about 4% more adjusted free cash flow before growth spending, while debt has risen with the Cogentrix purchase. There is no fresh news, and Vistra has not disclosed the price of its Amazon contract. That is not enough evidence for a buy or a short.",
-  "would_change": "For a buy: a pullback that holds the 138-142 zone, or a close above 158.50, together with company guidance that shows what the Amazon contract adds. For a short: a close below 134, under the 50-day average, together with weaker guidance at the February 25 earnings report.",
-  "update": {
-   "at": "2026-12-29T01:16:51-05:00",
-   "text": "A new review of Vistra's own results and guidance now describes growth as slowing after a very strong 2026, where the previous one called it accelerating. The decision is still to hold."
   }
  },
  {
@@ -156,19 +286,6 @@
   }
  },
  {
-  "ticker": "TER",
-  "name": "Teradyne, Inc.",
-  "decision": "Hold",
-  "price": 228.19,
-  "at": "2026-12-29T00:55:31-05:00",
-  "reason": "Only the chart points one way: the stock is below its falling 50-day and 200-day averages and has dropped 45% in 60 trading days against 27% for the chip fund SMH. The company's results are balanced. Q3 revenue rose 70% from a year earlier and it holds more cash than debt, but diluted EPS has slipped from $2.53 in Q1 to $2.17 in Q3 and the Q4 guide implies revenue growth of only about 20%. There is no material news, and one mild signal is not enough for a call in either direction.",
-  "would_change": "For a short, a close below 207, which would break the December low of 209, or a rally into 250-260 that stalls. For a buy, a close above 260.50, or Q4 results on January 27 with guidance that shows earnings growing again.",
-  "update": {
-   "at": "2026-12-29T00:55:31-05:00",
-   "text": "A new review of Teradyne's own results and guidance finds strong finances but slowing growth and slipping margins: gross margin fell from 60.9% in Q1 to 59.1% in Q3, and 57.5-58.5% is guided for Q4. At $228 the shares cost about 26 times trailing earnings, which looks fair rather than cheap."
-  }
- },
- {
   "ticker": "STX",
   "name": "Seagate Technology Holdings plc",
   "decision": "Hold",
@@ -195,32 +312,6 @@
   }
  },
  {
-  "ticker": "SNPS",
-  "name": "Synopsys, Inc.",
-  "decision": "Hold",
-  "price": 420.62,
-  "at": "2026-12-29T00:46:09-05:00",
-  "reason": "Only one of the three reports points anywhere: the chart is mildly negative, with the stock below its 20, 50 and 200-day averages and trailing software stocks, while the news and the company's results are neutral. Revenue rose 15.8% last quarter and the company guides to about 14% growth in fiscal 2027, but at 22 times its own adjusted earnings guidance, and about 50 times its GAAP guidance, the price already reflects much of that. That is too little for a buy or a short, and at 420 the price sits between support near 390 and resistance around 437-443.",
-  "would_change": "For a buy: a hold of the 389-400 area, or a close back above about 443. For a short: a close below 386, or export rules or Chinese retaliation that directly hit chip design software.",
-  "update": {
-   "at": "2026-12-29T00:46:09-05:00",
-   "text": "On December 27 Trump said he will let the chip export control bill become law on January 1 without signing it, and China has warned of retaliation. Whether the law covers chip design software is unconfirmed, and Synopsys's fiscal 2027 guidance assumes no further export limits."
-  }
- },
- {
-  "ticker": "SKHY",
-  "name": "SK hynix Inc.",
-  "decision": "Hold",
-  "price": 121.7,
-  "at": "2026-12-29T00:41:53-05:00",
-  "reason": "The evidence points both ways. SK hynix reported a 79.7% operating margin in Q3 and holds about $74 billion of net cash, and the US shares cost only about 7 times trailing operating profit after tax. But the stock is in a downtrend below its 20-day and 50-day averages, has lagged the chip sector fund SMH over 20 and 60 days, and the US shares cost about 41% more than the same stock in Seoul. The latest news is neutral, so neither a buy nor a short has enough support.",
-  "would_change": "A close above 139.40 would end the run of lower highs and favor a buy. A close below 115.50 would break the December low and favor a short. A decision on the US equipment licenses for its China plants, which expire December 31, or Q4 results in late January could also change the view.",
-  "update": {
-   "at": "2026-12-29T00:41:53-05:00",
-   "text": "A new review of the company's own Q3 results and guidance finds the business very strong, but sales growth is slowing from quarter to quarter (60%, 51%, then 32%). It also puts the US shares about 41% above the price of the same stock in Seoul."
-  }
- },
- {
   "ticker": "PANW",
   "name": "Palo Alto Networks, Inc.",
   "decision": "Hold",
@@ -231,19 +322,6 @@
   "update": {
    "at": "2026-12-29T00:32:54-05:00",
    "text": "The fundamentals were reworked using only the company's own results and guidance, and they now count modestly against the stock. The decision is still HOLD."
-  }
- },
- {
-  "ticker": "NVDA",
-  "name": "NVIDIA Corporation",
-  "decision": "Hold",
-  "price": 141.87,
-  "at": "2026-12-29T00:29:28-05:00",
-  "reason": "The evidence points both ways. The trend is down: at 141.85 the price is below its 50-day (165.52) and 200-day (197.36) averages, and the stock has lagged the semiconductor fund SMH by 8.6 points over 20 days. Against a short, revenue grew 103% last quarter, the company guides to $130.0B for this one, and the shares cost about 15 times trailing earnings. Recent news is neutral overall, because the company's guidance already assumes no China data center compute revenue.",
-  "would_change": "For a buy: a close above 145.93 that holds, followed by a move back over the 50-day average near 165.52. For a short: a rally into 157.50-165.50 that fails, a close below 116.40, or a material fine or restatement from the open investigations.",
-  "update": {
-   "at": "2026-12-29T00:29:28-05:00",
-   "text": "The fundamentals were redone using only Nvidia's own results and guidance. They show strong finances and slowing growth, with gross margin guided down to 71-72% from 74.8%, and the company reports material weaknesses in its financial controls. The view is still HOLD."
   }
  },
  {
@@ -299,19 +377,6 @@
   }
  },
  {
-  "ticker": "MRVL",
-  "name": "Marvell Technology, Inc.",
-  "decision": "Hold",
-  "price": 162.04,
-  "at": "2026-12-29T00:10:02-05:00",
-  "reason": "The evidence points both ways. Marvell's revenue grew 52% last quarter and the company guides to about 76% growth next, but at 161.91 the stock is below its 50-day (170.19) and 200-day (197.15) averages, and the semiconductor fund SMH is in a downtrend too. The news is neutral: the chip export bill is due to become law on January 1, and its effect on Marvell is unclear. The large share-funded Lumentum merger adds dilution and regulatory risk, so neither a buy nor a short has enough support.",
-  "would_change": "For a buy: a close above 177, which would clear the 50-day average and the December high. For a short: a close below 147, which would break the December 14 low and end the recovery. New Chinese countermeasures affecting Marvell's shipments would also count against it.",
-  "update": {
-   "at": "2026-12-29T00:10:02-05:00",
-   "text": "A new review based only on Marvell's own results and guidance rates the stock fairly valued rather than cheap: about 18 times the company's fiscal 2028 profit target, which leaves out stock pay, but about 101 times trailing GAAP earnings."
-  }
- },
- {
   "ticker": "META",
   "name": "Meta Platforms, Inc.",
   "decision": "Hold",
@@ -322,19 +387,6 @@
   "update": {
    "at": "2026-12-29T00:06:41-05:00",
    "text": "A new review based only on Meta's own results and guidance now rates the stock expensive rather than fairly valued, because heavy AI spending has not yet lifted margins or free cash flow."
-  }
- },
- {
-  "ticker": "LRCX",
-  "name": "Lam Research Corporation",
-  "decision": "Hold",
-  "price": 185.93,
-  "at": "2026-12-29T00:03:37-05:00",
-  "reason": "The evidence points in different directions. September-quarter revenue rose 54% and the company guides to about 61% growth in the December quarter, but the stock is in a downtrend below its 50-day and 200-day averages and has lagged the semiconductor fund SMH by 18.5 points over 60 days. A new export law puts an unknown part of Lam's China sales (35% of revenue) at risk. At 185.93 the price sits between support near 171 and resistance at 200-211, and there is not enough agreement for a buy or a short.",
-  "would_change": "A close above 214.39 would confirm a double bottom and favour a buy; a close below 169.98 would break the 52-week low and favour a short. The export rules, Chinese retaliation or the January 27 earnings report could also change the view.",
-  "update": {
-   "at": "2026-12-29T00:03:37-05:00",
-   "text": "A new review based only on Lam's own results and guidance finds the business modestly positive: net income rose 75% and the shares cost about 20 times the company's December-quarter earnings guidance, annualised. That is not enough to outweigh the downtrend and the export law."
   }
  },
  {
@@ -403,19 +455,6 @@
   }
  },
  {
-  "ticker": "DELL",
-  "name": "Dell Technologies Inc.",
-  "decision": "Hold",
-  "price": 357.59,
-  "at": "2026-12-28T23:37:29-05:00",
-  "reason": "The evidence points both ways. October-quarter revenue rose 103%, the AI server backlog is $132.3B and Dell raised its full-year guidance, but it also guides to lower earnings per share in the January quarter, and much of the growth came from pricier traditional servers while units fell. The stock is in a downtrend below its 50 and 200-day averages, and the news is neutral. At $357.63 it sits between the buy zone (298-315) and the sell zone (367-387), so neither side has enough behind it for a call.",
-  "would_change": "For a buy: a close above 387.50, which would clear both long-term averages and the December high, or a pullback to 298-315 that holds above 295. For a short: a close below 295, or a cut to Dell's guidance.",
-  "update": {
-   "at": "2026-12-28T23:37:29-05:00",
-   "text": "President Trump said on December 27 that he would let the bill tightening AI chip exports to China become law, and Dell fell 3.3% on December 28. The effect on Dell's sales is not known. A new review of Dell's own results and guidance rates the shares fair rather than cheap, because margins may be near a peak."
-  }
- },
- {
   "ticker": "CVNA",
   "name": "Carvana Co.",
   "decision": "Hold",
@@ -481,19 +520,6 @@
   }
  },
  {
-  "ticker": "CCL",
-  "name": "Carnival Corporation Ltd.",
-  "decision": "Hold",
-  "price": 29.92,
-  "at": "2026-12-28T23:15:14-05:00",
-  "reason": "The evidence points in different directions. The stock is in an uptrend above its 50-day and 200-day averages and has outrun its sector, but momentum is fading and at 29.92 it sits between the buy zone (28.80-29.55) and the sell zone (31.20-31.80). Carnival's own results show revenue growth slowing to 2.1% and fourth-quarter operating income down 32% on higher fuel costs, and it guides first-quarter adjusted EPS to about $0.07 against $0.20 a year earlier. Strong free cash flow and falling debt argue against a short.",
-  "would_change": "For a buy: a pullback that holds 28.80-29.55 with momentum turning up, plus lower fuel costs or a raised company outlook. For a short: a close below 28.00, or the Havana conflict spreading enough to hurt Caribbean bookings.",
-  "update": {
-   "at": "2026-12-28T23:15:14-05:00",
-   "text": "The fundamentals were redone using only Carnival's own results and guidance. They now weigh against the stock because operating profit is falling and the first-quarter guide is weak, which offsets the uptrend."
-  }
- },
- {
   "ticker": "BE",
   "name": "Bloom Energy Corporation",
   "decision": "Hold",
@@ -543,32 +569,6 @@
   "update": {
    "at": "2026-12-28T22:57:51-05:00",
    "text": "A new review based only on AMD's own results and guidance still finds strong health and accelerating growth. It names reliance on OpenAI and Meta as a bigger risk than China export limits."
-  }
- },
- {
-  "ticker": "AMAT",
-  "name": "Applied Materials, Inc.",
-  "decision": "Hold",
-  "price": 303.98,
-  "at": "2026-12-28T22:53:19-05:00",
-  "reason": "The evidence points both ways. The business is growing fast: October-quarter revenue rose 53%, the company guides the January quarter to about $11.1 billion, and backlog is up 72% to $25.8 billion. But the stock is in a downtrend below its 20, 50 and 200-day averages and has trailed the chip sector fund by 8.6 points over 20 days. A new export law aimed at chipmaking tool sales to China, 27% of fiscal 2026 revenue, is expected to take effect on January 1 with its cost to the company unknown. Neither a buy nor a short has enough support.",
-  "would_change": "For a buy: a close above 328.56, the December 18 high, or a company statement that the export law costs it little. For a short: a close below 283.50, under the repeated lows near 289.50, or a company estimate of a large loss of China revenue.",
-  "update": {
-   "at": "2026-12-28T22:53:19-05:00",
-   "text": "President Trump reportedly said he will let the chip export bill become law without his signature, with effect expected on January 1. A fresh look at the company's own filings still shows strong growth, though the January quarter has an extra week that flatters its guidance."
-  }
- },
- {
-  "ticker": "ALAB",
-  "name": "Astera Labs, Inc.",
-  "decision": "Hold",
-  "price": 208.85,
-  "at": "2026-12-28T22:49:23-05:00",
-  "reason": "The evidence points both ways. Q3 revenue rose 154% and the company guided Q4 to $730-750M with a higher operating margin, but one customer was 53% of Q3 revenue and the shares cost about 79 times trailing earnings. The chart is mildly negative: at 208.85 the price is below its 50-day and 200-day averages, has trailed the semiconductor fund SMH over 20 and 60 days, and sits mid-range with no good entry either way. There was no new company news to settle it.",
-  "would_change": "A close above 246 would break the range upward and favor a buy; a close below 167 would break the base and favor a short. Q4 results, expected February 9, could also settle it, especially guidance and how much revenue comes from the largest customer.",
-  "update": {
-   "at": "2026-12-28T22:49:23-05:00",
-   "text": "The fundamentals were redone using only the company's own filings and guidance. They are mildly positive, but the chart is mildly negative, so the decision is still to hold."
   }
  },
  {
