@@ -1,5 +1,44 @@
 [
  {
+  "ticker": "NOW",
+  "name": "ServiceNow, Inc.",
+  "decision": "Hold",
+  "price": 79.6,
+  "at": "2026-12-29T00:24:38-05:00",
+  "reason": "The evidence leans against the stock but not strongly enough for a short. It is in a clear downtrend, 21 points behind the software fund IGV over 20 days, while the company guides growth in contracts due within 12 months down to 18.5% from 21% and its Q3 operating margin fell to 9.4% from 16.8%. Against that, most of the fall has already happened, selling momentum is easing, the software sector is rising, and free cash flow of about $4.75B gives some support. Similar short setups in past markets like this one had no edge, whether entered now or after a bounce to 83.50, and earnings on January 27 could move the price sharply either way.",
+  "would_change": "For a short: a bounce into 81.70-86.20 that fails, or a close below 72.33. For a buy: a close above 87.42, or January 27 results that show contract growth holding above the guided 18.5% with firm 2027 guidance.",
+  "update": {
+   "at": "2026-12-29T00:24:38-05:00",
+   "text": "A new fundamentals report built only on the company's own results and guidance is mildly negative: profit is falling and contract growth is guided to slow. The CFO also said on the October call that early renewals made up about half of the Q3 contract growth above guidance."
+  }
+ },
+ {
+  "ticker": "NBIS",
+  "name": "Nebius Group N.V.",
+  "decision": "Hold",
+  "price": 93.86,
+  "at": "2026-12-29T00:20:17-05:00",
+  "reason": "The evidence leans against the stock but not by enough for a short. The price is below its 20, 50 and 200-day averages, and the business spent $7.6B more cash than it brought in last quarter, with $7.4B of cash against $14.2B of debt. But the stock has already fallen about 60% in 60 trading days, its December low held above November's, and there is no new company news. Short plans from today's price and from a bounce to 105 both started at about 52% on past prices, below the 55% a call needs, and nothing new justifies raising that. Q4 results, expected around February 11, would also land inside a 60-day call.",
+  "would_change": "A bounce into 105-112 that stalls, or a close below 75.60, would strengthen the case for a short. A close above the 50-day average near 119, or 2027 funding secured without heavy share sales, would weaken it.",
+  "update": {
+   "at": "2026-12-29T00:20:17-05:00",
+   "text": "A new review of the company's own Q3 results is more negative: $325M of the $981M in revenue was income the company calls non-recurring, and its guidance implies Q4 revenue only about 6% above Q3."
+  }
+ },
+ {
+  "ticker": "MXL",
+  "name": "MaxLinear, Inc.",
+  "decision": "Hold",
+  "price": 46.41,
+  "at": "2026-12-29T00:16:14-05:00",
+  "reason": "The evidence points both ways. Q3 revenue grew 72% and the company guides Q4 to $240-260M, which argues against a short. But the stock is in a downtrend below its 50-day (54.16) and 200-day (66.05) averages, and the semiconductor fund it tracks closely is falling too, which argues against a buy. There is no fresh news to break the tie, and at 46.41 the price sits between the buy zone (41.00-43.50) and the sell zone (52.20-55.10).",
+  "would_change": "For a buy: a close above 56.00, or a hold of the 41.00-43.50 zone with the chart turning up. For a short: a close below 39.60, or Q4 results on January 28 that miss the company's guidance or show another quarter of negative cash flow.",
+  "update": {
+   "at": "2026-12-29T00:16:14-05:00",
+   "text": "A new review of the company's own results shows profit is not yet turning into cash: Q3 operating cash flow was -$13.6M despite $28.9M of net income. Growth is also narrow, with infrastructure sales up 210% and everything else up only about 8%."
+  }
+ },
+ {
   "ticker": "MU",
   "name": "Micron Technology, Inc.",
   "decision": "Hold",
@@ -523,36 +562,6 @@
   "at": "2026-12-28T16:37:44-05:00",
   "reason": "The reports disagree. The trend is down, with the price at 141.85 below both the 50-day (165.52) and 200-day (197.36) averages, and the semiconductor fund SMH is also in a downtrend, which argues against buying. But revenue grew 103% last quarter, the shares trade at about 8.5 times next year's expected earnings, SPY is rising and short-term momentum is recovering, which argues against a short. The price is also about 2 ATR from both the buy zone and the sell zone, so neither side offers a good entry.",
   "would_change": "For a short: a rally into 157.50-165.50 that stalls while SMH stays in a downtrend. For a buy: a pullback to 118.25-124.50 that holds, or a close above 171.23 with SMH turning up. A restatement, a large export fine or a cut to guidance would weaken the case that the shares are cheap.",
-  "update": null
- },
- {
-  "ticker": "NOW",
-  "name": "ServiceNow, Inc.",
-  "decision": "Hold",
-  "price": 79.6,
-  "at": "2026-12-28T16:32:52-05:00",
-  "reason": "None of the three reports supports a trade in either direction. The stock is in a clear downtrend, at 79.62 against a 50-day average of 101.72, and has lagged the software fund IGV by 21 points in 20 days, which argues against buying before a base is proven. A short would go against a rising market and software sector after most of the fall has happened, with selling momentum easing. Valuation looks fair at about 17 times 2027 adjusted earnings while growth slows, and the news contains nothing that changes the company's value.",
-  "would_change": "For a buy: a pullback that holds the 74.24 low, or a close above 87.42, with software stocks still rising. For a short: a rally into 81.70-86.20 that fails while the software sector turns down, or a close below 72.33. Results on January 27, 2027 could also change the view, especially contracted revenue growth against the 18.5% guide.",
-  "update": null
- },
- {
-  "ticker": "NBIS",
-  "name": "Nebius Group N.V.",
-  "decision": "Hold",
-  "price": 93.86,
-  "at": "2026-12-28T16:29:39-05:00",
-  "reason": "The chart is in a downtrend, but at 93.86 the price sits between the 81.50-86.00 buy zone and the 105.00-112.00 sell zone, so neither side has a good entry. Fundamentals pull both ways: a $38.7B contracted backlog against a Q3 free cash outflow of $7.6B, data center delays and 2026 revenue guided to the low end. News is only mildly negative. A short from here with a 22% target and 18% stop worked on just 39% of past days, and SPY is in an uptrend.",
-  "would_change": "For a short: a rally into 105-112 that stalls below the 50-day average at 119.46, or a close below 75.60. For a buy: a pullback to 81.50-86.00 that holds, or a close above 119.46, together with evidence that the delayed data center capacity is arriving on schedule. Next earnings are on February 11, 2027.",
-  "update": null
- },
- {
-  "ticker": "MXL",
-  "name": "MaxLinear, Inc.",
-  "decision": "Hold",
-  "price": 46.41,
-  "at": "2026-12-28T16:26:05-05:00",
-  "reason": "The reports disagree. Revenue grew 72% in Q3 and the shares cost about 11 times 2027 earnings estimates, which argues against a short. But the stock is in a downtrend below its 50-day and 200-day averages, and the semiconductor fund it tracks closely (0.91 correlation) is falling too, which argues against a buy. News is neutral, and at 46.41 the price sits between the buy zone (41.00-43.50) and the sell zone (52.20-55.10).",
-  "would_change": "For a buy: a pullback to 41.00-43.50 that holds above 39.60, or a close above 56.00, in either case with the semiconductor fund no longer falling. For a short: a close below 39.60 with the sector still falling, or evidence that AI optical demand is weakening. Q4 earnings, expected around January 28, could settle it either way.",
   "update": null
  }
 ]
