@@ -13,19 +13,6 @@
   }
  },
  {
-  "ticker": "TER",
-  "name": "Teradyne, Inc.",
-  "decision": "Hold",
-  "price": 228.19,
-  "at": "2026-12-29T07:34:42-05:00",
-  "reason": "The chart and the news both lean mildly negative: the stock is below its falling 50-day and 200-day averages, and the new US export law limits sales of chipmaking equipment to China. The company's results are neutral, with growth slowing. But it is unclear how far the law reaches Teradyne's test equipment, and the stock already fell 8% on December 22. Shorting a bounce to 248 started at even odds on past prices, short of the 55% a call needs.",
-  "would_change": "For a short, a close below 207, which would break the December low of 209, or a rally into 250-260 that stalls. For a buy, a close above 260.50, or Q4 results on January 27 with guidance that shows earnings growing again.",
-  "update": {
-   "at": "2026-12-29T07:34:42-05:00",
-   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
   "ticker": "SNPS",
   "name": "Synopsys, Inc.",
   "decision": "Hold",
