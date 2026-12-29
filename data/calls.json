@@ -102,5 +102,31 @@
   "entry": 58.0,
   "target": 53.5,
   "stop": 60.9
+ },
+ {
+  "id": "TW-20261228-230025",
+  "ticker": "TW",
+  "direction": "long",
+  "issued_at": "2026-12-28T23:00:25-05:00",
+  "horizon_days": 60,
+  "confidence": 0.55,
+  "reason": "The chart and the business both point up, and the week's news is neutral. Tradeweb's Q3 revenue rose 14.9%, and management said October average daily revenue was up 26%, with November trading volume up 29.5%, so results due February 4 should show faster growth; the idea partly depends on them. The stock is above its 50 and 200-day averages, with the stop below the December low of 121.76 and the target under the December highs near 134. The edge is small: fees per trade are falling, the $1.97B Trumid purchase will use most of the cash, and a drop below 121 would break the trend.",
+  "status": "WAITING",
+  "fill_price": null,
+  "fill_at": null,
+  "exit_price": null,
+  "exit_at": null,
+  "last_price": 126.12,
+  "last_at": "2026-12-28T15:55:00-05:00",
+  "sessions_held": 0,
+  "return_pct": null,
+  "vs_sector_pct": null,
+  "r": null,
+  "sector_fund": "XLF",
+  "note": null,
+  "price_at_issue": 126.12,
+  "entry": null,
+  "target": 132.2,
+  "stop": 121.2
  }
 ]
