@@ -117,6 +117,16 @@
   }
  },
  {
+  "ticker": "NTAP",
+  "name": "NetApp, Inc.",
+  "decision": "Hold",
+  "price": 200.72,
+  "at": "2026-12-29T08:44:58-05:00",
+  "reason": "The chart and the business are both mildly positive, but no price plan has good enough odds. October-quarter revenue rose 35%, NetApp raised the midpoint of its fiscal 2027 revenue guidance by $950 million, and the stock broke out on heavy volume in mid-December. At $200.73 it sits just under resistance at $206-212, too close for a buy now. Waiting for a dip to $189 started at 51% on past prices, and the strong guidance does not lift that to the 55% a call needs: gross margin fell to 66% from 72%, and part of the growth comes from higher memory prices that could reverse.",
+  "would_change": "For a buy: a dip to $183.50-190 that holds, or a close above $212. Against one: a close below $179, or falling memory prices. Results for the January quarter, expected around March 4, could also change the view.",
+  "update": null
+ },
+ {
   "ticker": "PSX",
   "name": "Phillips 66",
   "decision": "Hold",
