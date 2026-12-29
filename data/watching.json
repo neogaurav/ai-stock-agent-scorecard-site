@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "SFM",
+  "name": "Sprouts Farmers Market, Inc.",
+  "decision": "Hold",
+  "price": 49.36,
+  "at": "2026-12-29T01:30:27-05:00",
+  "reason": "The business and the chart both point down: sales at existing stores fell 0.9% last quarter, the company cut its 2026 profit outlook to about $605M from $675-685M, and the stock is below its 50-day and 200-day averages. But at $49.36 it sits in the middle of a $45-54 range, so a short from here has support at $45-47 in the way before it earns as much as it risks. Shorting a bounce to about $51.80 offers better levels, but past trades of that shape start at 48-50% odds, and nothing new in the evidence lifts that to the 55% a call needs. At about 10 times the company's own 2026 earnings guidance, some of the bad news is already in the price.",
+  "would_change": "Toward a short: a rally into $51.70-53.90 that fails, or a close below $45.00. Toward a buy: a close above $54.00, or 2027 guidance on February 17 that shows store traffic recovering and margins holding after the January price cuts.",
+  "update": {
+   "at": "2026-12-29T01:30:27-05:00",
+   "text": "The review of the business was redone using only Sprouts' own results and guidance. It still points down: the outlook implies fourth-quarter operating profit of about half last year's."
+  }
+ },
+ {
   "ticker": "REPL",
   "name": "Replimune Group, Inc.",
   "decision": "Hold",
@@ -546,6 +559,16 @@
   }
  },
  {
+  "ticker": "ENPH",
+  "name": "Enphase Energy, Inc.",
+  "decision": "Hold",
+  "price": 22.46,
+  "at": "2026-12-29T01:27:40-05:00",
+  "reason": "The company's results and the chart both lean toward a short: revenue fell 28.5% last quarter, guidance for this quarter points to a drop of about 30%, and the price is below its 50-day and 200-day averages. But shorting at $22.45 with a stop at $25.40 and a target of $19.60 risks slightly more than it could gain, and waiting to short at $24.00 started at only 51-52% odds on past prices, short of the 55% a call needs. Nothing in the evidence justifies adding the difference: short-term momentum is improving, cost cuts start next quarter, and about a quarter of the tradable shares are already sold short, so good news at the February 2 earnings could push the price up sharply.",
+  "would_change": "Toward a short: a rally into $22.90-24.70 that fails, or a close below $19.00. Toward a buy: a close above $25.30, or February 2 earnings showing US demand has stopped falling.",
+  "update": null
+ },
+ {
   "ticker": "RBRK",
   "name": "Rubrik, Inc.",
   "decision": "Hold",
@@ -593,26 +616,6 @@
   "at": "2026-12-28T22:17:33-05:00",
   "reason": "The chart and the business both favor a buy: the uptrend has held twice near 32.70, revenue growth sped up for three quarters to 32%, and nearly every analyst raised 2027 estimates in the past month. Buying at 33.66 for 36.30 with a stop at 31.70 would be a workable plan, but trades of that shape start at even odds. The stock has trailed software stocks by 7 points in 20 days, momentum has not turned up, and the first 2027 guidance, expected with results around February 24, falls inside the window. That comes to about 54%, just under the 55% a call needs.",
   "would_change": "A close above 34.91, the latest lower high, or another hold near 32.70 would make the buy worth taking. A close below 31.40 would end the idea.",
-  "update": null
- },
- {
-  "ticker": "SFM",
-  "name": "Sprouts Farmers Market, Inc.",
-  "decision": "Hold",
-  "price": 49.36,
-  "at": "2026-12-28T19:09:11-05:00",
-  "reason": "Two of the three reports favor a short, so one was considered: entry near $52.00, target $47.20, stop $55.00. Sales at existing stores are falling, profit margins are shrinking, and analysts are still cutting forecasts ahead of a national price reset in January. But trades of this shape have been a coin flip, and at about 12 times 2027 earnings after a 40% fall in six months, much of the bad news may already be in the price. That is not enough to put the odds of a profit at the 55% a call needs.",
-  "would_change": "Toward a short: a rally into $51.70-53.90 that fails, or a close below $45.00. Toward a buy: a close above $54.00, or February 17 guidance that points to store traffic recovering.",
-  "update": null
- },
- {
-  "ticker": "ENPH",
-  "name": "Enphase Energy, Inc.",
-  "decision": "Hold",
-  "price": 22.46,
-  "at": "2026-12-28T19:09:09-05:00",
-  "reason": "Two of the three reports favor a short, so one was considered: entry near $24.00, target $20.00, stop $26.40. Revenue fell 29% last quarter and is guided to fall about 30% this quarter, and most of the profit comes from US manufacturing tax credits. But trades of this shape have been no better than a coin flip, the stock has already lost about half its value in six months, short-term momentum is improving, and cost cuts plus a $108M tax refund could help the next report. That is not enough to put the odds of a profit at the 55% a call needs.",
-  "would_change": "Toward a short: a rally into $22.90-24.70 that fails, or a close below $19.00. Toward a buy: a close above $25.30, or February 2 earnings showing US demand has stopped falling.",
   "update": null
  }
 ]
