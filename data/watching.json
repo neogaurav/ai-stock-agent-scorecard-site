@@ -1,5 +1,31 @@
 [
  {
+  "ticker": "CCL",
+  "name": "Carnival Corporation Ltd.",
+  "decision": "Hold",
+  "price": 29.92,
+  "at": "2026-12-28T23:15:14-05:00",
+  "reason": "The evidence points in different directions. The stock is in an uptrend above its 50-day and 200-day averages and has outrun its sector, but momentum is fading and at 29.92 it sits between the buy zone (28.80-29.55) and the sell zone (31.20-31.80). Carnival's own results show revenue growth slowing to 2.1% and fourth-quarter operating income down 32% on higher fuel costs, and it guides first-quarter adjusted EPS to about $0.07 against $0.20 a year earlier. Strong free cash flow and falling debt argue against a short.",
+  "would_change": "For a buy: a pullback that holds 28.80-29.55 with momentum turning up, plus lower fuel costs or a raised company outlook. For a short: a close below 28.00, or the Havana conflict spreading enough to hurt Caribbean bookings.",
+  "update": {
+   "at": "2026-12-28T23:15:14-05:00",
+   "text": "The fundamentals were redone using only Carnival's own results and guidance. They now weigh against the stock because operating profit is falling and the first-quarter guide is weak, which offsets the uptrend."
+  }
+ },
+ {
+  "ticker": "BE",
+  "name": "Bloom Energy Corporation",
+  "decision": "Hold",
+  "price": 214.18,
+  "at": "2026-12-28T23:11:56-05:00",
+  "reason": "The evidence points in different directions, so there is no call. The chart is mildly positive: at 214.14 the price is above its 20 and 50-day averages after a higher high and a higher low, but it is still below the 200-day at 228.79 and sits between the 195-203 buy zone and the 228-236.50 sell zone. The company's results are mildly negative for the stock at this price: Q3 revenue grew 138% and operating margin reached 18.2%, but free cash flow was about -$181M and the shares cost about 66 times the midpoint of the company's own 2026 adjusted earnings guidance. News is neutral, and fourth-quarter results are expected in early February.",
+  "would_change": "For a buy: a close above 241.37, or a pullback to 195-203 that holds, together with better evidence from the company such as a larger backlog or new binding orders. For a short: a close below 189, or word that year-end deliveries slipped.",
+  "update": {
+   "at": "2026-12-28T23:11:56-05:00",
+   "text": "A new review of the company's own filings and guidance rates the fundamentals mildly negative: guidance implies fourth-quarter revenue growth of roughly 73-99%, down from 138% in the third quarter. The decision is unchanged."
+  }
+ },
+ {
   "ticker": "AVGO",
   "name": "Broadcom Inc.",
   "decision": "Hold",
@@ -63,6 +89,16 @@
    "at": "2026-12-28T22:49:23-05:00",
    "text": "The fundamentals were redone using only the company's own filings and guidance. They are mildly positive, but the chart is mildly negative, so the decision is still to hold."
   }
+ },
+ {
+  "ticker": "CLS",
+  "name": "Celestica Inc.",
+  "decision": "Hold",
+  "price": 228.36,
+  "at": "2026-12-28T23:17:31-05:00",
+  "reason": "The evidence is split, so there is no call. Q3 revenue rose 83% and the shares cost about 10.6 times the company's own 2027 adjusted EPS target, but three customers supply 66% of revenue and the 2026 free cash flow outlook was cut to $460M from $600M. The chart leans the other way: at $228.17 the stock is below its 50-day ($235.77) and 200-day ($319.06) averages. News is neutral, and earnings are due on January 27.",
+  "would_change": "For a buy, a close back above the 50-day average and then the December high of $248.55, or January results that show the 2027 target is on track and cash flow improving. For a short, a close below $200 together with weaker guidance or a lost customer.",
+  "update": null
  },
  {
   "ticker": "BB",
@@ -472,36 +508,6 @@
   "at": "2026-12-28T15:32:27-05:00",
   "reason": "The reports do not agree on a direction. Revenue grew 49.9% last quarter and about 24 times expected fiscal 2027 earnings is reasonable for that growth, but free cash flow was -$868M and the company depends on indium phosphide substrates made mostly in China while Beijing is promising countermeasures to the new US export bill. The price of 252.51 sits between the buy zone (219-233) and the sell zone (280-297), momentum has just turned down, and the technology sector fund is in a downtrend while the S&P 500 is rising. That is not enough support for a buy or a short.",
   "would_change": "For a buy: a pullback to 219-233 that holds above 218 with the technology sector no longer falling, or a close above 298. For a short: China restricting indium phosphide exports, or a close below 218. The next earnings report, listed for February 3, could also change the view.",
-  "update": null
- },
- {
-  "ticker": "CLS",
-  "name": "Celestica Inc.",
-  "decision": "Hold",
-  "price": 228.04,
-  "at": "2026-12-28T15:28:06-05:00",
-  "reason": "Only one of the three reports supports a buy. Fundamentals are strong: Q3 revenue rose 83% and the shares cost about 10.6 times guided 2027 adjusted EPS, though that depends on a few large customers and management expects to use cash in 2027. The chart does not confirm it: at about 228 the stock is below its 50-day (235.76) and 200-day (319.05) averages, and the technology sector fund is also in a downtrend. News is neutral, and a short would go against strong growth and a possible base.",
-  "would_change": "Toward a buy: a close above 255, which would clear the 50-day average and the December highs, or a pullback to 208-219 that holds while the technology sector improves. Toward a short: a close below 200, or confirmed delays or cuts to a major 2027 customer program. Q4 results, expected January 27, could also settle it.",
-  "update": null
- },
- {
-  "ticker": "CCL",
-  "name": "Carnival Corporation Ltd.",
-  "decision": "Hold",
-  "price": 29.92,
-  "at": "2026-12-28T15:24:18-05:00",
-  "reason": "The reports do not line up behind a call. The stock is in an uptrend above its 50-day and 200-day averages, but at 29.94 it sits between the buy zone (28.80-29.55) and the sell zone (31.20-31.80) with momentum fading. Growth is slowing, 2027 EPS guidance of about $2.50 is below consensus and leans on the second half, and the valuation looks fair. The Dec 28 US strikes in Havana add a risk that is only hours old, while the uptrends in the stock, SPY and the consumer discretionary fund argue against a short.",
-  "would_change": "For a buy: a pullback into 28.80-29.55 that holds above 28.00, with no cruise sailings cancelled or rerouted over Cuba. For a short: a close below 28.00, especially with rerouted sailings or a cut to 2027 guidance.",
-  "update": null
- },
- {
-  "ticker": "BE",
-  "name": "Bloom Energy Corporation",
-  "decision": "Hold",
-  "price": 212.9,
-  "at": "2026-12-28T15:21:12-05:00",
-  "reason": "No two of the three reports support the same direction. The chart is sideways: at 213.17 the price sits between the 195-203 buy zone and the 228-236.50 sell zone, above its 50-day average but below its 200-day at 228.78. Q3 revenue grew 138% and margins improved, but the shares cost about 39.5 times expected 2027 earnings, Q3 free cash flow was about -$181M and guidance implies slower growth in Q4. News is neutral, with no new company announcement, and a rising SPY and strong 20-day gains argue against a short.",
-  "would_change": "For a buy: a pullback to 195-203 that holds above 189, or a close above 241.37, with supportive company news such as a confirmed large order. For a short: a rejection at 228-236.50 with SPY and XLI turning down, or a close below 189. Q4 results in February could change the view either way.",
   "update": null
  }
 ]
