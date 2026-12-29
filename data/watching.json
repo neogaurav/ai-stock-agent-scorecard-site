@@ -1,5 +1,44 @@
 [
  {
+  "ticker": "REPL",
+  "name": "Replimune Group, Inc.",
+  "decision": "Hold",
+  "price": 23.25,
+  "at": "2026-12-29T01:24:32-05:00",
+  "reason": "Only the chart favors a buy, and only mildly: the stock is above its rising 50-day average, but momentum has faded since the December 7 high and rallies have stalled near $24.60. Early ordering for its melanoma therapy is encouraging, but no product sales have been reported yet, and an enterprise value of about $2.4 billion already assumes a large launch. The company used about $245 million of cash in its operations over twelve months, so another share sale is possible. There is no fresh news to tip the balance.",
+  "would_change": "Toward a buy: strong first product sales, possibly with the February 3 earnings, or a close above $24.64 or a pullback to $20.70-22.30 that holds, backed by good news on the launch. Toward a short: a close below $20.00 together with weak first sales or a new share sale.",
+  "update": {
+   "at": "2026-12-29T01:24:32-05:00",
+   "text": "A fresh look at the company's own filings moved the fundamentals to neutral: good early uptake is offset by the price and the chance of another share sale. That leaves the chart as the only support for a buy."
+  }
+ },
+ {
+  "ticker": "BATRK",
+  "name": "Atlanta Braves Holdings, Inc.",
+  "decision": "Hold",
+  "price": 59.13,
+  "at": "2026-12-29T01:22:10-05:00",
+  "reason": "The chart and the business point in opposite directions, and there was no new company news to settle it. The price is in an uptrend near its 52-week high of 59.60, but that high came on lighter volume and the stock is about two average daily ranges above its 20-day average. In Q3, revenue rose 4% while operating income fell 78% to $8.7M, and $333M of debt is classed as current against $122M of cash. Baseball's lockout, which began December 2, puts the March 24 opening day at risk; the current state of the talks could not be confirmed.",
+  "would_change": "For a buy: a labor deal that protects opening day, with the price holding above 55.10. For a short: a close below 55.10, or news that regular-season games will be lost.",
+  "update": {
+   "at": "2026-12-29T01:22:10-05:00",
+   "text": "A new review of the company's own filings shows its operations used $65.5M of cash in the first nine months of 2026, and adjusted operating profit before depreciation fell to $34.8M from $104.3M. Management says part of the cash shortfall is timing. The decision is still HOLD."
+  }
+ },
+ {
+  "ticker": "VRDN",
+  "name": "Viridian Therapeutics, Inc.",
+  "decision": "Hold",
+  "price": 40.49,
+  "at": "2026-12-29T01:19:25-05:00",
+  "reason": "Only the chart favors a buy, and nothing clearly favors a short. The stock is in an uptrend, but at $40.49 it sits about a dollar below the $41.44 area that stopped it twice in December, after a 113% gain in 60 days. Lumvoa brought in $24.7M in its first quarter and the company holds $955.2M of cash and securities, but the price is already about 44 times annualized Q3 product sales. There was no new company news.",
+  "would_change": "A close above $43.00 would show a clean breakout, and Q4 sales, expected around February 25, will show whether Lumvoa demand is real. A close below $37.30 would break the December lows and weaken the case for a buy.",
+  "update": {
+   "at": "2026-12-29T01:19:25-05:00",
+   "text": "A new fundamentals report, built from the company's own filings, is neutral. It adds one caution: receivables of $29.8M exceed Lumvoa's whole first quarter of sales, so some of those sales may be distributors stocking up rather than patient demand."
+  }
+ },
+ {
   "ticker": "VST",
   "name": "Vistra Corp.",
   "decision": "Hold",
@@ -574,36 +613,6 @@
   "at": "2026-12-28T19:09:09-05:00",
   "reason": "Two of the three reports favor a short, so one was considered: entry near $24.00, target $20.00, stop $26.40. Revenue fell 29% last quarter and is guided to fall about 30% this quarter, and most of the profit comes from US manufacturing tax credits. But trades of this shape have been no better than a coin flip, the stock has already lost about half its value in six months, short-term momentum is improving, and cost cuts plus a $108M tax refund could help the next report. That is not enough to put the odds of a profit at the 55% a call needs.",
   "would_change": "Toward a short: a rally into $22.90-24.70 that fails, or a close below $19.00. Toward a buy: a close above $25.30, or February 2 earnings showing US demand has stopped falling.",
-  "update": null
- },
- {
-  "ticker": "REPL",
-  "name": "Replimune Group, Inc.",
-  "decision": "Hold",
-  "price": 23.25,
-  "at": "2026-12-28T19:09:06-05:00",
-  "reason": "Two of the three reports favor a buy, so one was considered: entry near $22.30, target $26.00, stop $19.60. Early ordering for its melanoma therapy looks good, with more than 34 accounts by December 1, up from 17 in October, against a low sales forecast for the first quarter. But trades of this shape have been a coin flip, no sales have been reported yet, the stock has nearly doubled since its August share sale, and another sale is possible. That is not enough to put the odds of a profit at the 55% a call needs.",
-  "would_change": "Toward a buy: first sales figures well above the $7.4M forecast, possibly around the January 11 conference or February 3 earnings, or a pullback to $20.70-22.30 that holds. Toward a short: a close below $20.00, or weak first sales.",
-  "update": null
- },
- {
-  "ticker": "BATRK",
-  "name": "Atlanta Braves Holdings, Inc.",
-  "decision": "Hold",
-  "price": 59.13,
-  "at": "2026-12-28T18:06:28-05:00",
-  "reason": "The reports disagree. The chart is in a clean uptrend, with the price above its rising 50-day and 200-day averages. The business is weaker: Q3 operating income fell to $8.7M from $38.9M a year earlier, $333M of debt is due within a year against $121.5M of cash, and loss estimates for 2026 and 2027 have widened. Baseball's lockout could go either way in the next 60 trading days, and there was no new company news to settle it.",
-  "would_change": "Toward a buy: a labor deal that protects the 2027 season, above all one with a salary cap, or a pullback to $56.50-57.50 that holds. Toward a short: a close below $55.10, or cancelled 2027 games.",
-  "update": null
- },
- {
-  "ticker": "VRDN",
-  "name": "Viridian Therapeutics, Inc.",
-  "decision": "Hold",
-  "price": 40.49,
-  "at": "2026-12-28T18:05:55-05:00",
-  "reason": "Only one of the three reports favors a buy, and none favors a short. The chart is in an uptrend and has beaten the biotech fund by 6.3 points over 20 days, but the price sits about a dollar below highs near $41.44 that have stopped it twice, after a 113% gain in 60 days. Lumvoa's first quarter of sales, $24.7M, was far above forecasts, but analysts already expect total revenue to about double in Q4 and the company has given no guidance. There was no new company news.",
-  "would_change": "Toward a buy: evidence before the February 25 earnings that Lumvoa sales are running ahead of the $50.5M Q4 revenue forecast, or a close above $43. Toward a short: a close below $37.30, or signs that the launch is slowing.",
   "update": null
  }
 ]
