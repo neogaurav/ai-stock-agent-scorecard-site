@@ -117,6 +117,16 @@
   }
  },
  {
+  "ticker": "ECO",
+  "name": "Okeanis Eco Tankers Corp.",
+  "decision": "Hold",
+  "price": 95.28,
+  "at": "2026-12-29T13:14:35-05:00",
+  "reason": "Only the chart points up, and a buy needs a second signal. The stock is at a new 52-week high near $95, above its 50-day and 200-day averages, but it has risen 13% in five days on light volume. The business is balanced: Q3 profit was $7.67 a share against $0.75 a year earlier, and management said 71% of fourth-quarter days were already booked at about $420,000 a day, but tanker rates were falling in mid-December and may have peaked. There was no important company news in the past week. On past prices, buying now or waiting for a dip to $91 both started at 52%, short of the 55% a call needs.",
+  "would_change": "For a buy: a dip to $88-92 that holds, together with signs that tanker rates are rising again. For a short: a close below $83.60 while rates keep falling.",
+  "update": null
+ },
+ {
   "ticker": "MRNA",
   "name": "Moderna, Inc.",
   "decision": "Hold",
