@@ -1,5 +1,44 @@
 [
  {
+  "ticker": "CRM",
+  "name": "Salesforce, Inc.",
+  "decision": "Hold",
+  "price": 156.03,
+  "at": "2026-12-28T23:27:37-05:00",
+  "reason": "The evidence points both ways. Salesforce looks cheap on cash, with trailing free cash flow of about $14.4 billion, or 11.6% of its market value, but growth without Informatica was about 8.8% last quarter and debt has risen to $39.3 billion from $14.4 billion in January. The stock is in a downtrend, down 21% in 20 days while the software fund IGV rose 6.8%, and there is no fresh news to turn it. A short would be chasing an already oversold stock (RSI 27) in a rising sector.",
+  "would_change": "For a buy: a close above $175, or a fall to $145.65-$149.50 that holds and turns up. For a short: a failed bounce into $167.40-$173, or a close below $141.70. First fiscal 2028 guidance, expected with earnings around February 24, could also decide it.",
+  "update": {
+   "at": "2026-12-28T23:27:37-05:00",
+   "text": "The fundamentals were redone using only Salesforce's own results and guidance. The stock still looks cheap on cash flow, but without investment gains it trades at an estimated 20 times earnings, less of a bargain than the 9.7 times cited before."
+  }
+ },
+ {
+  "ticker": "CRDO",
+  "name": "Credo Technology Group Holding Ltd",
+  "decision": "Hold",
+  "price": 93.56,
+  "at": "2026-12-28T23:24:13-05:00",
+  "reason": "The evidence points both ways, so there is no call. The company's own numbers are good: fiscal Q2 revenue rose 101.5% to $540.2M, and guidance of $645-655M for the next quarter means growth of about 20% on the quarter. Against that, one customer supplied 51% of revenue, gross margin is guided flat to lower, and the stock is in a clear downtrend below its 50-day and 200-day averages, trailing the chip fund SMH by 22 points over 20 days. News is neutral, and at 93.34 the price sits between support near 83.50 and resistance at 101.00-107.80.",
+  "would_change": "For a buy: a close above 107.80, which would break the run of lower highs. For a short: a close below 83.50, the 52-week low, or signs that the largest customer is cutting orders. The next earnings report is due March 3, 2027.",
+  "update": {
+   "at": "2026-12-28T23:24:13-05:00",
+   "text": "The fundamental report was rebuilt from the company's own filings and guidance alone. It now rates the shares fairly valued, at 29.4 times trailing GAAP earnings, instead of cheap; the decision is the same."
+  }
+ },
+ {
+  "ticker": "COHR",
+  "name": "Coherent Corp.",
+  "decision": "Hold",
+  "price": 252.08,
+  "at": "2026-12-28T23:20:52-05:00",
+  "reason": "Only the fundamentals lean positive, and not strongly enough for a call on their own. Revenue grew 49.9% last quarter and the company's guidance of $2.55B-$2.75B for the December quarter implies faster growth, but free cash flow was -$868M and Chinese retaliation against the US export bill could threaten its indium phosphide supply. The chart gives no direction: at 252.00 the price sits between the buy zone (219-233) and the sell zone (280-297), and momentum has just turned down.",
+  "would_change": "For a buy: a pullback that holds the 219-233 zone, or a close above 298, with no Chinese curb on indium phosphide. For a short: a close below 218, or a concrete Chinese curb on indium phosphide or optical modules. The next earnings report is due February 3.",
+  "update": {
+   "at": "2026-12-28T23:20:52-05:00",
+   "text": "The fundamentals were redone using only Coherent's own results and guidance, and they come out mildly positive. President Trump said on December 27 he will not sign the export bill, so it becomes law without his signature on January 2."
+  }
+ },
+ {
   "ticker": "CCL",
   "name": "Carnival Corporation Ltd.",
   "decision": "Hold",
@@ -478,36 +517,6 @@
   "at": "2026-12-28T15:43:16-05:00",
   "reason": "The business is strong (fiscal Q3 revenue up 28.3%, net new ARR up 58%) and the stock, SPY and the software fund IGV are all in uptrends, which rules out a short. But at about $258 the price sits between the $239-247 buy zone and the $271-278.50 sell zone, stalled under $262.90. At 156 times forward earnings, with an all-stock Zscaler deal adding about 18% more shares and no new catalyst in the news, only the growth numbers argue for buying here, and that is not enough for a call.",
   "would_change": "Toward a buy: a pullback into $239-247 that holds above $234.50 while software stocks stay in an uptrend, or a close above $279. Toward a short: a break below $234.50 with software stocks turning down, or a setback to growth or the Zscaler deal.",
-  "update": null
- },
- {
-  "ticker": "CRM",
-  "name": "Salesforce, Inc.",
-  "decision": "Hold",
-  "price": 155.83,
-  "at": "2026-12-28T15:39:51-05:00",
-  "reason": "The reports do not line up behind either direction. The stock looks cheap at 9.7 times forward earnings, but growth is slowing, net debt is about $32 billion, and the price is in a downtrend, down 21% in 20 days while the software fund IGV rose 6.8%. News is neutral, so only valuation supports a buy. A short would go against a rising market and sector in an already oversold stock (RSI 27).",
-  "would_change": "For a buy: the price holding the 145.65 to 149.50 zone, or a close back above the 20-day average near 169, with the sector still rising. For a short: a rebound into 167.40 to 173.00 that fails while the sector turns down, or a close below 141.65.",
-  "update": null
- },
- {
-  "ticker": "CRDO",
-  "name": "Credo Technology Group Holding Ltd",
-  "decision": "Hold",
-  "price": 92.77,
-  "at": "2026-12-28T15:36:43-05:00",
-  "reason": "The reports disagree. The business is strong (fiscal Q2 revenue of $540.2M, up 101.5%, and $872.6M of cash and short-term investments) and trades at about 9.4x fiscal 2028 estimated earnings, but one customer was 51% of revenue and sales to everyone else fell from the prior quarter. The chart is in a clear downtrend, below the 50-day and 200-day averages, and the chip sector fund SMH is in a downtrend too, which argues against buying. At 92.70 the price sits between the buy zone (83.50-88.00) and the sell zone (101.00-107.80), and the news is neutral, so neither a buy nor a short has two reports behind it.",
-  "would_change": "For a buy: the price holding 83.50-88.00 while SMH stabilizes, or a close above 107.80, which would break the run of lower highs. For a short: a rally that fails in 101.00-107.80, or a close below 83.50, with SMH still falling. A new large order, a customer cutback or the signing of the chip export bill would also prompt a fresh look.",
-  "update": null
- },
- {
-  "ticker": "COHR",
-  "name": "Coherent Corp.",
-  "decision": "Hold",
-  "price": 252.29,
-  "at": "2026-12-28T15:32:27-05:00",
-  "reason": "The reports do not agree on a direction. Revenue grew 49.9% last quarter and about 24 times expected fiscal 2027 earnings is reasonable for that growth, but free cash flow was -$868M and the company depends on indium phosphide substrates made mostly in China while Beijing is promising countermeasures to the new US export bill. The price of 252.51 sits between the buy zone (219-233) and the sell zone (280-297), momentum has just turned down, and the technology sector fund is in a downtrend while the S&P 500 is rising. That is not enough support for a buy or a short.",
-  "would_change": "For a buy: a pullback to 219-233 that holds above 218 with the technology sector no longer falling, or a close above 298. For a short: China restricting indium phosphide exports, or a close below 218. The next earnings report, listed for February 3, could also change the view.",
   "update": null
  }
 ]
