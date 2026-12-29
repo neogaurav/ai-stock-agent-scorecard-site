@@ -130,6 +130,16 @@
   }
  },
  {
+  "ticker": "PSX",
+  "name": "Phillips 66",
+  "decision": "Hold",
+  "price": 253.95,
+  "at": "2026-12-29T08:27:23-05:00",
+  "reason": "The evidence points both ways. The chart is mildly positive: the stock has recovered from its December 15 low of $226.90 and is well above its 200-day average (215.84), but at $253.96 it sits just under resistance at $256-265. Phillips 66 is in strong financial health, with Q3 net income of $5.6 billion, but refining supplied most of that profit at record margins, and the benchmark US refining margin has since fallen by about half. The company also plans to spend about 50% more in 2027, and there was no important news in the past week.",
+  "would_change": "For a buy: a close above $265.50, which would end the run of lower highs, or February 2 results showing refining margins holding up. For a short: a close below $242, or refining margins falling further.",
+  "update": null
+ },
+ {
   "ticker": "CHYM",
   "name": "Chime Financial, Inc.",
   "decision": "Hold",
