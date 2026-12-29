@@ -1,5 +1,31 @@
 [
  {
+  "ticker": "PANW",
+  "name": "Palo Alto Networks, Inc.",
+  "decision": "Hold",
+  "price": 500.1,
+  "at": "2026-12-29T00:32:54-05:00",
+  "reason": "The evidence is split. The trend is up, with the price above its rising 20, 50 and 200-day averages, but it is stretched: RSI is 72 and the price is about 27% above its 50-day average. Against that, the stock trades at about 117 times the company's own fiscal 2027 adjusted earnings guidance, and its revenue guidance implies growth slowing from 39% last quarter to about 18% in the second half as acquisitions enter the year-ago base. The news is neutral, so neither a buy nor a short has enough support.",
+  "would_change": "For a buy: a pullback into 458-481 that holds above 451, along with company news or results that improve the growth outlook. For a short: a close below 451 that breaks the uptrend. The next earnings report, expected on February 16, could change the view either way.",
+  "update": {
+   "at": "2026-12-29T00:32:54-05:00",
+   "text": "The fundamentals were reworked using only the company's own results and guidance, and they now count modestly against the stock. The decision is still HOLD."
+  }
+ },
+ {
+  "ticker": "NVDA",
+  "name": "NVIDIA Corporation",
+  "decision": "Hold",
+  "price": 141.87,
+  "at": "2026-12-29T00:29:28-05:00",
+  "reason": "The evidence points both ways. The trend is down: at 141.85 the price is below its 50-day (165.52) and 200-day (197.36) averages, and the stock has lagged the semiconductor fund SMH by 8.6 points over 20 days. Against a short, revenue grew 103% last quarter, the company guides to $130.0B for this one, and the shares cost about 15 times trailing earnings. Recent news is neutral overall, because the company's guidance already assumes no China data center compute revenue.",
+  "would_change": "For a buy: a close above 145.93 that holds, followed by a move back over the 50-day average near 165.52. For a short: a rally into 157.50-165.50 that fails, a close below 116.40, or a material fine or restatement from the open investigations.",
+  "update": {
+   "at": "2026-12-29T00:29:28-05:00",
+   "text": "The fundamentals were redone using only Nvidia's own results and guidance. They show strong finances and slowing growth, with gross margin guided down to 71-72% from 74.8%, and the company reports material weaknesses in its financial controls. The view is still HOLD."
+  }
+ },
+ {
   "ticker": "NOW",
   "name": "ServiceNow, Inc.",
   "decision": "Hold",
@@ -542,26 +568,6 @@
   "at": "2026-12-28T16:46:51-05:00",
   "reason": "The trend is up and the software sector is rising with it, but the other evidence does not back a new buy at $143.73. The stock has beaten the software fund by 20.5 points in 20 days, volume has faded on the latest highs, and no company news was found behind the move. It trades at about 17.7 times trailing sales while revenue growth slowed to 32% and guidance implies about 21% next quarter. A short would go against a rising stock, sector and market, so there is no call either way.",
   "would_change": "For a buy: a pullback to $131.40-135.00 that holds above $127.90, together with company evidence that growth is steadying. For a short: a close below $127.90 with the software sector also turning down. Results expected around March 11, 2027 could change the view either way.",
-  "update": null
- },
- {
-  "ticker": "PANW",
-  "name": "Palo Alto Networks, Inc.",
-  "decision": "Hold",
-  "price": 500.1,
-  "at": "2026-12-28T16:40:58-05:00",
-  "reason": "The trend is up and both the market and software stocks are rising, which rules out a short. But the stock is up 36% in 20 days, its RSI is 72 and it sits just under its 506.91 high, so buying here means a poor entry. The news is neutral, and the valuation is expensive at about 117 times guided fiscal 2027 adjusted earnings, with much of the 39% revenue growth coming from acquisitions. Only the trend argues for a buy, and that is not enough.",
-  "would_change": "A pullback into 458-481 that holds above 451 while software stocks stay in an uptrend would make a buy worth considering. A close below 451 would break the current setup and prompt a fresh look.",
-  "update": null
- },
- {
-  "ticker": "NVDA",
-  "name": "NVIDIA Corporation",
-  "decision": "Hold",
-  "price": 141.87,
-  "at": "2026-12-28T16:37:44-05:00",
-  "reason": "The reports disagree. The trend is down, with the price at 141.85 below both the 50-day (165.52) and 200-day (197.36) averages, and the semiconductor fund SMH is also in a downtrend, which argues against buying. But revenue grew 103% last quarter, the shares trade at about 8.5 times next year's expected earnings, SPY is rising and short-term momentum is recovering, which argues against a short. The price is also about 2 ATR from both the buy zone and the sell zone, so neither side offers a good entry.",
-  "would_change": "For a short: a rally into 157.50-165.50 that stalls while SMH stays in a downtrend. For a buy: a pullback to 118.25-124.50 that holds, or a close above 171.23 with SMH turning up. A restatement, a large export fine or a cut to guidance would weaken the case that the shares are cheap.",
   "update": null
  }
 ]
