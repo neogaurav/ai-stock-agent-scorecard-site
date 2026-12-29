@@ -1,5 +1,15 @@
 [
  {
+  "ticker": "CHYM",
+  "name": "Chime Financial, Inc.",
+  "decision": "Hold",
+  "price": 33.65,
+  "at": "2026-12-28T22:17:33-05:00",
+  "reason": "The chart and the business both favor a buy: the uptrend has held twice near 32.70, revenue growth sped up for three quarters to 32%, and nearly every analyst raised 2027 estimates in the past month. Buying at 33.66 for 36.30 with a stop at 31.70 would be a workable plan, but trades of that shape start at even odds. The stock has trailed software stocks by 7 points in 20 days, momentum has not turned up, and the first 2027 guidance, expected with results around February 24, falls inside the window. That comes to about 54%, just under the 55% a call needs.",
+  "would_change": "A close above 34.91, the latest lower high, or another hold near 32.70 would make the buy worth taking. A close below 31.40 would end the idea.",
+  "update": null
+ },
+ {
   "ticker": "SFM",
   "name": "Sprouts Farmers Market, Inc.",
   "decision": "Hold",
