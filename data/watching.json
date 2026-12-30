@@ -39,6 +39,84 @@
   }
  },
  {
+  "ticker": "HPE",
+  "name": "Hewlett Packard Enterprise Company",
+  "decision": "Hold",
+  "price": 49.43,
+  "at": "2026-12-30T18:46:35-05:00",
+  "reason": "The company's results and the chart are both modestly positive, but the levels still do not offer good enough odds. Revenue grew 50% last quarter and the shares cost about 13 times the midpoint of HPE's own GAAP earnings guidance for fiscal 2027, though it guides to lower server margins. At 49.44, resistance starts at 51.34, about 2 dollars up, while a sensible stop belongs below the 200-day average at 45.62, about 4 dollars down. Waiting for a dip to 48.50 would leave that stop too close for ordinary daily swings, and the technology sector fund is still in a downtrend.",
+  "would_change": "A close above 51.59, the November high, on strong volume would clear the nearest resistance and could make a buy worthwhile, as could a pullback that holds above the 200-day average near 45.6. A close below 45.4, or a cut to the company's fiscal 2027 guidance, would end the case for buying.",
+  "update": {
+   "at": "2026-12-28T23:52:26-05:00",
+   "text": "A new review of HPE's own results and guidance is modestly positive, and the chart now leans slightly positive too. That is enough evidence to consider a buy, but the available entry, target and stop levels do not justify one."
+  }
+ },
+ {
+  "ticker": "GLW",
+  "name": "Corning Incorporated",
+  "decision": "Hold",
+  "price": 104.41,
+  "at": "2026-12-30T18:44:52-05:00",
+  "reason": "Only the chart takes a side, and one mild signal is not enough for a call. Corning is in a downtrend at 104.44, below its 50-day (112.52) and 200-day (152.04) averages, and has lagged the technology sector fund by 11.6 points over 20 days. The business is growing steadily, with Q3 sales up 18.4% and the company guiding Q4 core sales up about 19%, but at 43 times trailing reported earnings the price already assumes much of that. No material company news was found.",
+  "would_change": "For a short: a close below 97.40, which would break the December low, together with company news or results that weaken the growth case. For a buy: a close above 122.20, or Q4 results on January 27 that beat the company's own guidance while the price holds above 98.56.",
+  "update": {
+   "at": "2026-12-28T23:44:20-05:00",
+   "text": "The fundamentals were redone using only Corning's own results and guidance. On that basis the shares look expensive rather than fairly priced, which weakens the case for a buy."
+  }
+ },
+ {
+  "ticker": "GEV",
+  "name": "GE Vernova Inc.",
+  "decision": "Hold",
+  "price": 806.67,
+  "at": "2026-12-30T18:43:55-05:00",
+  "reason": "Only the fundamentals point up, and one modest positive is not enough for a call. Q3 revenue rose 27% and the company raised its 2026 guidance, but the business is valued at about 31 times this year's guided adjusted EBITDA. The chart is sideways: at 807.05 the price sits between the 770-790 buy zone and the 845-870 sell zone, well below the 200-day average at 943. The latest news brought nothing that changes the company's value.",
+  "would_change": "A close above 880 would confirm an uptrend and favor a buy, as would a pullback to 770-790 that holds with the chart improving. A close below 737 would break the base. Fourth-quarter results on January 27, including whether gas turbine contracts reached the 130 GW target, could also settle it.",
+  "update": {
+   "at": "2026-12-28T23:41:45-05:00",
+   "text": "The fundamentals report was redone using only the company's own results and guidance. It is a modest positive: growth and margins are improving, but the price already asks a lot. The decision is still HOLD."
+  }
+ },
+ {
+  "ticker": "CVNA",
+  "name": "Carvana Co.",
+  "decision": "Hold",
+  "price": 77.99,
+  "at": "2026-12-30T18:42:37-05:00",
+  "reason": "The evidence is still split, so there is no call in either direction. The chart is in an uptrend, with the price at 78.02 above its 50-day and 200-day averages, but short-term momentum has weakened and the December high of 82.10 is close overhead. Against that, Q3 2026 operating margin fell to 8.9% from 9.8% and gross profit per retail unit fell 5%, at about 52 times trailing net income once a large non-cash benefit is left out. There was no company news that matters.",
+  "would_change": "For a buy: a close above 85.00, or company news showing profit per car recovering while the uptrend holds. For a short: a close below 73.60, which would break the recent lows, especially with further evidence of falling margins. The next earnings report is due February 17, 2027.",
+  "update": {
+   "at": "2026-12-28T23:34:26-05:00",
+   "text": "The fundamentals were redone from the company's own results and guidance. They now count against the stock: profit per car is falling, and the trailing P/E of 37.5 is flattered by a non-cash benefit of about $618M in Q4 2025."
+  }
+ },
+ {
+  "ticker": "CRM",
+  "name": "Salesforce, Inc.",
+  "decision": "Hold",
+  "price": 152.93,
+  "at": "2026-12-30T18:41:44-05:00",
+  "reason": "The evidence still points both ways. Salesforce looks cheap on cash, with trailing free cash flow of about $14.4 billion, or 11.6% of its market value, but the company guides growth down to 8-10% next quarter and debt has risen to $39.3 billion. The stock is in a downtrend, down 21% in 20 days while the software fund IGV rose 5.8%, and no new company news was found to turn it. A short here would be chasing a deeply oversold stock (RSI 25) in a rising sector.",
+  "would_change": "For a buy: the price holding the $145.65-149.50 area and turning up, or a close back above the 20-day average near $165, ideally with company news behind it. For a short: a rebound into $164-170 that fails, or a cut to the company's own guidance. The next earnings report, due February 24, will bring the first fiscal 2028 guidance.",
+  "update": {
+   "at": "2026-12-28T23:27:37-05:00",
+   "text": "The fundamentals were redone using only Salesforce's own results and guidance. The stock still looks cheap on cash flow, but without investment gains it trades at an estimated 20 times earnings, less of a bargain than the 9.7 times cited before."
+  }
+ },
+ {
+  "ticker": "COHR",
+  "name": "Coherent Corp.",
+  "decision": "Hold",
+  "price": 244.6,
+  "at": "2026-12-30T18:40:33-05:00",
+  "reason": "The chart and the news both lean slightly negative: momentum is weakening, the stock trails the technology sector fund by 8 points over 20 days, and China's response to the US export bill is still open. Against that, revenue grew 49.9% last quarter and the company's own guidance implies faster growth, despite a free cash outflow of $868M. A short was tested at today's $244.52 and from a bounce to $278, and neither had good enough odds on past prices. At today's price a stop above resistance near $280 would also need a target below support at $219 to be worth the risk.",
+  "would_change": "For a short: a close below $218, or a Chinese move that restricts indium phosphide supply. For a buy: a close above $298, back over the 200-day average, or a pullback to $219-233 that holds while momentum turns up. The next earnings report, due February 3, could settle it either way.",
+  "update": {
+   "at": "2026-12-28T23:20:52-05:00",
+   "text": "The fundamentals were redone using only Coherent's own results and guidance, and they come out mildly positive. President Trump said on December 27 he will not sign the export bill, so it becomes law without his signature on January 2."
+  }
+ },
+ {
   "ticker": "CLS",
   "name": "Celestica Inc.",
   "decision": "Hold",
@@ -593,84 +671,6 @@
   "update": {
    "at": "2026-12-28T23:56:22-05:00",
    "text": "A new review built on Intel's own results and guidance is negative: margins are guided down, and management said on the call that 2027 capital spending will rise strongly, according to third-party transcripts. The US bill limiting AI chip exports to China is also set to become law at the start of January, though its effect on Intel cannot be sized yet."
-  }
- },
- {
-  "ticker": "HPE",
-  "name": "Hewlett Packard Enterprise Company",
-  "decision": "Hold",
-  "price": 49.11,
-  "at": "2026-12-29T18:51:47-05:00",
-  "reason": "The company's results and the chart are both modestly positive, but the levels do not offer good enough odds. Revenue grew 50% last quarter and the shares cost about 13 times the midpoint of HPE's own GAAP earnings guidance for fiscal 2027, though it guides to lower server margins. At 49.10, resistance starts at 51.34, about 2 dollars up, while a sensible stop belongs below the 200-day average at 45.48, about 4 dollars down. Waiting for a small dip to 48.60 would leave that stop too close for ordinary daily swings, and the technology sector fund is still in a downtrend.",
-  "would_change": "A close above 51.59, the November high, especially with the technology sector fund turning up, would favour a buy. A close below 45.40, under the 200-day average, or a cut to HPE's fiscal 2027 guidance would end the positive view.",
-  "update": {
-   "at": "2026-12-28T23:52:26-05:00",
-   "text": "A new review of HPE's own results and guidance is modestly positive, and the chart now leans slightly positive too. That is enough evidence to consider a buy, but the available entry, target and stop levels do not justify one."
-  }
- },
- {
-  "ticker": "GLW",
-  "name": "Corning Incorporated",
-  "decision": "Hold",
-  "price": 105.91,
-  "at": "2026-12-29T18:48:30-05:00",
-  "reason": "Only the chart takes a side, and one mild signal is not enough for a call. Corning is in a downtrend at 105.91, below its 50-day (113.08) and 200-day (152.18) averages, and has lagged the technology sector fund by 5.4 points over 20 days. The business is growing steadily, with Q3 sales up 18.4% and the company guiding Q4 core sales up about 19%, but at 43 times trailing reported earnings the price already assumes much of that. No material company news was found.",
-  "would_change": "A close below 97.40 would break the December low and strengthen the case for a short; a close above 122.20 would end the run of lower highs and argue for a buy. Q4 results and new guidance, expected January 27, could also decide it.",
-  "update": {
-   "at": "2026-12-28T23:44:20-05:00",
-   "text": "The fundamentals were redone using only Corning's own results and guidance. On that basis the shares look expensive rather than fairly priced, which weakens the case for a buy."
-  }
- },
- {
-  "ticker": "GEV",
-  "name": "GE Vernova Inc.",
-  "decision": "Hold",
-  "price": 809.45,
-  "at": "2026-12-29T18:47:31-05:00",
-  "reason": "Only the fundamentals point up, and one modest positive is not enough for a call. Q3 revenue rose 27% and the company raised its 2026 guidance, but the business is valued at about 31 times this year's guided adjusted EBITDA. The chart is sideways: at 809.29 the price sits between the 770-790 buy zone and the 845-870 sell zone, well below the 200-day average at 943. The latest news brought nothing that changes the company's value.",
-  "would_change": "For a buy: a close above 880, or a pullback to 770-790 that holds along with a better chart or good company news. For a short: a close below 737, or weak orders or 2027 guidance in the results due January 27.",
-  "update": {
-   "at": "2026-12-28T23:41:45-05:00",
-   "text": "The fundamentals report was redone using only the company's own results and guidance. It is a modest positive: growth and margins are improving, but the price already asks a lot. The decision is still HOLD."
-  }
- },
- {
-  "ticker": "CVNA",
-  "name": "Carvana Co.",
-  "decision": "Hold",
-  "price": 79.75,
-  "at": "2026-12-29T18:46:19-05:00",
-  "reason": "The evidence is still split, so there is no call in either direction. The chart is in an uptrend, with the price at 79.76 above its 50-day and 200-day averages, but momentum is fading just under resistance at 82.10-84.50. Against that, Q3 2026 operating margin fell to 8.9% from 9.8% and gross profit per retail unit fell 5%, at about 52 times trailing net income once a large non-cash benefit is left out. There was no company news that matters.",
-  "would_change": "For a buy: company news that improves the profit outlook, together with a pullback that holds 75.30-77.20 or a close above 85.00. For a short: a close below 73.60, or news that profit per car is still falling. The next earnings report is due on February 17, 2027.",
-  "update": {
-   "at": "2026-12-28T23:34:26-05:00",
-   "text": "The fundamentals were redone from the company's own results and guidance. They now count against the stock: profit per car is falling, and the trailing P/E of 37.5 is flattered by a non-cash benefit of about $618M in Q4 2025."
-  }
- },
- {
-  "ticker": "CRM",
-  "name": "Salesforce, Inc.",
-  "decision": "Hold",
-  "price": 156.25,
-  "at": "2026-12-29T18:44:02-05:00",
-  "reason": "The evidence still points both ways. Salesforce looks cheap on cash, with trailing free cash flow of about $14.4 billion, or 11.6% of its market value, but the company guides growth down to 8-10% next quarter and debt has risen to $39.3 billion. The stock is in a downtrend, down 19% in 20 days while the software fund IGV rose 6%, and there is no fresh news to turn it. A short here would be chasing an oversold stock (RSI 27) in a rising sector.",
-  "would_change": "For a buy: a close above $160.80 that carries on through the 20-day average near $167, or good news with the price holding above $145.65. For a short: a failed rebound into $166-172, or a close below $141.60, together with bad news on growth or guidance. The next earnings report is due February 24.",
-  "update": {
-   "at": "2026-12-28T23:27:37-05:00",
-   "text": "The fundamentals were redone using only Salesforce's own results and guidance. The stock still looks cheap on cash flow, but without investment gains it trades at an estimated 20 times earnings, less of a bargain than the 9.7 times cited before."
-  }
- },
- {
-  "ticker": "COHR",
-  "name": "Coherent Corp.",
-  "decision": "Hold",
-  "price": 248.16,
-  "at": "2026-12-29T18:41:39-05:00",
-  "reason": "The evidence is mixed and the price is in the middle of its range. Momentum is fading, the stock has lost its lead over the technology sector fund, and China's response to the US export bill is still open. Against that, revenue grew 49.9% last quarter and the company's own guidance implies faster growth, although heavy spending led to a free cash outflow of $868M. A short was tested both at today's $248.20 and from a bounce to $280, and neither had good enough odds on past prices to justify a call.",
-  "would_change": "For a short: a close below $218, or a rally into $280-297 that stalls. For a buy: a close above $298, or a pullback to $219-233 that holds while the technology sector steadies. A specific Chinese measure on indium phosphide, or the earnings report on February 3, could also change the view.",
-  "update": {
-   "at": "2026-12-28T23:20:52-05:00",
-   "text": "The fundamentals were redone using only Coherent's own results and guidance, and they come out mildly positive. President Trump said on December 27 he will not sign the export bill, so it becomes law without his signature on January 2."
   }
  }
 ]
