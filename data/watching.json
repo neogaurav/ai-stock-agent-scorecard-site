@@ -1,5 +1,31 @@
 [
  {
+  "ticker": "MRNA",
+  "name": "Moderna, Inc.",
+  "decision": "Hold",
+  "price": 250.97,
+  "at": "2026-12-29T19:51:01-05:00",
+  "reason": "The evidence is split. The chart is mildly positive: the stock is above its 50-day and 200-day averages and has beaten its sector fund by 6.5 points over 20 days, but it has stalled three times at $271-283. Against that, the shares cost about 40 times the company's guided 2026 sales, and that guidance implies fourth-quarter revenue below last year's. The December 29 court win removes a possible $1.3 billion payment if it stands, but that is worth only about $3 a share and the stock rose more than that on the day.",
+  "would_change": "For a buy: a close above $283.50, or a pullback to $221-233 that holds, along with positive company news. For a short: a close below $208, or 2027 guidance that points to weaker sales.",
+  "update": {
+   "at": "2026-12-29T19:51:01-05:00",
+   "text": "On December 29 a federal appeals court ruled for Moderna on COVID-19 vaccine doses sold to the U.S. government, so it would not owe Arbutus and Genevant up to $1.3 billion more if the ruling stands. They are considering a further appeal. The stock closed at $251.00, and its chart improved from neutral to mildly positive."
+  }
+ },
+ {
+  "ticker": "PSX",
+  "name": "Phillips 66",
+  "decision": "Hold",
+  "price": 261.89,
+  "at": "2026-12-29T19:44:05-05:00",
+  "reason": "The evidence still points both ways. The chart has improved: at $261.85 the stock is back above its 50-day average ($255.48), but volume was light and it sits just under resistance at $265.17. Against that, refining supplied about 85% of Q3 adjusted pre-tax profit at record margins, and the benchmark US refining margin roughly halved between mid-September and early December. There was no important new company news to settle it.",
+  "would_change": "For a buy: a close above $265.17 on stronger volume, together with evidence that refining margins are holding up. For a short: a close below $246.90 with refining margins still falling. Q4 results on February 2, 2027 could settle it either way.",
+  "update": {
+   "at": "2026-12-29T19:44:05-05:00",
+   "text": "The stock rose 3.1% to $261.85, closing above its 50-day average and its December 2 high of $255.91, which turns the chart from sideways to an uptrend. We found no company news behind the move."
+  }
+ },
+ {
   "ticker": "SKHY",
   "name": "SK hynix Inc.",
   "decision": "Hold",
@@ -89,6 +115,36 @@
    "at": "2026-12-29T18:50:35-05:00",
    "text": "Alphabet disclosed on December 29 that an intruder copied code from versions of two released Gemini 4 models on December 24-25. It reports no sign of access to customer, user or training data and says operations are normal, so we count it as a small negative."
   }
+ },
+ {
+  "ticker": "ULTA",
+  "name": "Ulta Beauty, Inc.",
+  "decision": "Hold",
+  "price": 607.99,
+  "at": "2026-12-29T19:49:23-05:00",
+  "reason": "The business and the chart still point in opposite directions, and there is no important news to settle it. Third-quarter sales rose 7.8% and earnings per share 14.8%, but the company guides to sales growth of only about 5% in the holiday quarter. At $608 the stock is below its 20-day and 50-day averages ($631 and $635) and has trailed its sector fund XLY by 5 points over 20 days, though support at $595 has held on three dips this month.",
+  "would_change": "For a buy: a close above $650, which would clear both averages and the December 18 high, or a dip to $566-589 that holds. For a short: a close below $595 together with company news that weakens the holiday quarter. The next earnings report is due March 11.",
+  "update": null
+ },
+ {
+  "ticker": "TSLA",
+  "name": "Tesla, Inc.",
+  "decision": "Hold",
+  "price": 384.08,
+  "at": "2026-12-29T19:48:22-05:00",
+  "reason": "The evidence leans mildly negative: third-quarter operating income fell 56% on flat revenue, the shares cost about 425 times trailing earnings, US regulators have widened a door-handle safety probe to about 3.7 million vehicles, and the stock has trailed its sector fund by 5.8 points over 20 days. That is not enough for a short. At about $384 the price is in the middle of its range, almost exactly on its 50-day average, and on past prices a short now or after a rise to $404 starts at even odds, short of the 55% a call needs. Fourth-quarter deliveries, not yet published, could move the price either way.",
+  "would_change": "For a short: a close below the 200-day average near $379 with weak fourth-quarter deliveries, or a door-handle recall that needs new hardware. For a buy: a close above $431, or a pullback to $344-358 that holds, with deliveries growing again and operating margin recovering.",
+  "update": null
+ },
+ {
+  "ticker": "NTAP",
+  "name": "NetApp, Inc.",
+  "decision": "Hold",
+  "price": 201.57,
+  "at": "2026-12-29T19:45:20-05:00",
+  "reason": "The chart and the business are both mildly positive, but no price plan has good enough odds. October-quarter revenue rose 35% and NetApp raised its fiscal 2027 revenue guidance, yet at $201.59 the stock sits just under resistance at $206-212, too close for a buy now. Waiting for a dip to $189.50 starts at 51% on past prices, and the evidence does not lift that to the 55% a call needs: gross margin fell to 66% from 72%, and part of the growth comes from higher memory prices that could reverse.",
+  "would_change": "A close above $214 on heavy volume, which would clear the resistance, or a pullback to $183.50-190 that holds, together with new evidence that growth is lasting. A close below $179 would undo the December breakout and end the positive view of the chart.",
+  "update": null
  },
  {
   "ticker": "VST",
@@ -606,56 +662,6 @@
   "at": "2026-12-29T13:14:35-05:00",
   "reason": "Only the chart points up, and a buy needs a second signal. The stock is at a new 52-week high near $95, above its 50-day and 200-day averages, but it has risen 13% in five days on light volume. The business is balanced: Q3 profit was $7.67 a share against $0.75 a year earlier, and management said 71% of fourth-quarter days were already booked at about $420,000 a day, but tanker rates were falling in mid-December and may have peaked. There was no important company news in the past week. On past prices, buying now or waiting for a dip to $91 both started at 52%, short of the 55% a call needs.",
   "would_change": "For a buy: a dip to $88-92 that holds, together with signs that tanker rates are rising again. For a short: a close below $83.60 while rates keep falling.",
-  "update": null
- },
- {
-  "ticker": "MRNA",
-  "name": "Moderna, Inc.",
-  "decision": "Hold",
-  "price": 242.35,
-  "at": "2026-12-29T10:11:46-05:00",
-  "reason": "Only the business report points one way, and only mildly: the shares cost about 40 times the company's guided 2026 sales, that guidance implies fourth-quarter revenue below last year's, and Moderna used about $2.0 billion of cash over the past year. The chart is neutral: the stock is above its 50-day and 200-day averages but has stalled three times at $271-283, and at about $242 it is mid-range. The FDA accepted its melanoma vaccine application on December 22, but the decision is not due until June 28, 2027, so the news is neutral for now. That is not enough evidence for a buy or a short.",
-  "would_change": "For a buy: a close above $282.50, or a dip to $209-221 that holds. For a short: a close below $208, weak 2027 sales guidance at the February 12 results, or losing the pending patent appeal, which would cost another $1.3 billion.",
-  "update": null
- },
- {
-  "ticker": "ULTA",
-  "name": "Ulta Beauty, Inc.",
-  "decision": "Hold",
-  "price": 601.83,
-  "at": "2026-12-29T10:10:07-05:00",
-  "reason": "The business and the chart point in opposite directions. Q3 sales rose 7.8%, earnings per share rose 14.8%, and Ulta raised its full-year earnings guidance to $29.05-29.25 a share. But sales growth is slowing, and the company guides to only about 5% in the holiday quarter. The stock is below its 20-day and 50-day averages and has trailed its sector fund XLY by 6 points over 20 days, and at $601 it sits just above support at $595. There was no important news in the past week.",
-  "would_change": "For a buy: a close above $650, or a dip to $566-588 that holds. For a short: a close below $595, together with weaker sales guidance.",
-  "update": null
- },
- {
-  "ticker": "TSLA",
-  "name": "Tesla, Inc.",
-  "decision": "Hold",
-  "price": 386.3,
-  "at": "2026-12-29T09:36:37-05:00",
-  "reason": "All three reports lean mildly negative, but no short has good enough odds. Q3 operating income fell 56% while revenue was flat, the shares cost 425 times trailing earnings, and US regulators widened a door-handle safety probe to about 3.7 million vehicles. But the stock is above its 50-day and 200-day averages and has held support at $338-354 since September, and at about $387 it is in the middle of its range. A short now or after a rise to $404 started at even odds on past prices, short of the 55% a call needs, and fourth-quarter deliveries, not yet published, could move the price either way.",
-  "would_change": "For a short: a rise into $404-416 that fails, a close below $337, or a recall that needs new hardware. For a buy: a close above $431, or January 27 results showing operating profit growing again.",
-  "update": null
- },
- {
-  "ticker": "NTAP",
-  "name": "NetApp, Inc.",
-  "decision": "Hold",
-  "price": 200.72,
-  "at": "2026-12-29T08:44:58-05:00",
-  "reason": "The chart and the business are both mildly positive, but no price plan has good enough odds. October-quarter revenue rose 35%, NetApp raised the midpoint of its fiscal 2027 revenue guidance by $950 million, and the stock broke out on heavy volume in mid-December. At $200.73 it sits just under resistance at $206-212, too close for a buy now. Waiting for a dip to $189 started at 51% on past prices, and the strong guidance does not lift that to the 55% a call needs: gross margin fell to 66% from 72%, and part of the growth comes from higher memory prices that could reverse.",
-  "would_change": "For a buy: a dip to $183.50-190 that holds, or a close above $212. Against one: a close below $179, or falling memory prices. Results for the January quarter, expected around March 4, could also change the view.",
-  "update": null
- },
- {
-  "ticker": "PSX",
-  "name": "Phillips 66",
-  "decision": "Hold",
-  "price": 253.95,
-  "at": "2026-12-29T08:27:23-05:00",
-  "reason": "The evidence points both ways. The chart is mildly positive: the stock has recovered from its December 15 low of $226.90 and is well above its 200-day average (215.84), but at $253.96 it sits just under resistance at $256-265. Phillips 66 is in strong financial health, with Q3 net income of $5.6 billion, but refining supplied most of that profit at record margins, and the benchmark US refining margin has since fallen by about half. The company also plans to spend about 50% more in 2027, and there was no important news in the past week.",
-  "would_change": "For a buy: a close above $265.50, which would end the run of lower highs, or February 2 results showing refining margins holding up. For a short: a close below $242, or refining margins falling further.",
   "update": null
  }
 ]
