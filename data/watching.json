@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "ECO",
+  "name": "Okeanis Eco Tankers Corp.",
+  "decision": "Hold",
+  "price": 95.93,
+  "at": "2026-12-29T19:52:29-05:00",
+  "reason": "Only the chart points up, and a buy needs a second signal. The stock closed at $95.85, above its October high of $93.91, but it has risen 14% in five days on volume only slightly above average. The business is balanced: management said 71% of fourth-quarter days were booked at about $420,000 a day, but tanker rates were falling in mid-December and may have peaked. The latest news held nothing new from the company.",
+  "would_change": "Evidence that crude tanker rates are rising again, or company news of strong bookings for early 2027, while the price holds above about $92. A close below $88.30 would mean the breakout failed. Fourth-quarter results are due February 23.",
+  "update": {
+   "at": "2026-12-29T19:52:29-05:00",
+   "text": "The stock closed above its October high of $93.91 for the first time, which turned the chart view from hold to buy. That alone is not enough for a call."
+  }
+ },
+ {
   "ticker": "MRNA",
   "name": "Moderna, Inc.",
   "decision": "Hold",
@@ -653,15 +666,5 @@
    "at": "2026-12-28T22:57:51-05:00",
    "text": "A new review based only on AMD's own results and guidance still finds strong health and accelerating growth. It names reliance on OpenAI and Meta as a bigger risk than China export limits."
   }
- },
- {
-  "ticker": "ECO",
-  "name": "Okeanis Eco Tankers Corp.",
-  "decision": "Hold",
-  "price": 95.28,
-  "at": "2026-12-29T13:14:35-05:00",
-  "reason": "Only the chart points up, and a buy needs a second signal. The stock is at a new 52-week high near $95, above its 50-day and 200-day averages, but it has risen 13% in five days on light volume. The business is balanced: Q3 profit was $7.67 a share against $0.75 a year earlier, and management said 71% of fourth-quarter days were already booked at about $420,000 a day, but tanker rates were falling in mid-December and may have peaked. There was no important company news in the past week. On past prices, buying now or waiting for a dip to $91 both started at 52%, short of the 55% a call needs.",
-  "would_change": "For a buy: a dip to $88-92 that holds, together with signs that tanker rates are rising again. For a short: a close below $83.60 while rates keep falling.",
-  "update": null
  }
 ]
