@@ -26,6 +26,29 @@
   }
  },
  {
+  "ticker": "VST",
+  "name": "Vistra Corp.",
+  "decision": "Hold",
+  "price": 141.73,
+  "at": "2026-12-30T15:08:53-05:00",
+  "reason": "The price has dipped into the 138-142 buy zone, but the dip alone is not enough for a buy. The chart and the news both lean only mildly positive, while fundamentals are balanced: the company guides to about 4% more adjusted free cash flow before growth spending in 2027, with more debt. Buying at about 142 with a stop at 132.90 and a target of 151.50 or 158 starts at 51% on past prices. No news was found that explains the roughly 3% fall, and nothing new lifts the odds to the 55% a call needs.",
+  "would_change": "A bounce from 138-142 on strong volume, a close back above the 200-day average near 147, or a disclosed Amazon contract price that raises guidance would favor a buy. A close below 134 would mean the December recovery has failed.",
+  "update": {
+   "at": "2026-12-29T07:34:46-05:00",
+   "text": "Vistra's December 21 Amazon power contract and its capacity auction result now count in the stock's favor for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "ENPH",
+  "name": "Enphase Energy, Inc.",
+  "decision": "Hold",
+  "price": 21.33,
+  "at": "2026-12-30T15:07:18-05:00",
+  "reason": "The price fell about 3.5% to $21.36, into the area where a buyer might step in, but nothing supports a buy: revenue fell 28.5% last quarter, guidance points to a drop of about 30% this quarter, and the price is below its 50-day and 200-day averages. No news was found that explains the fall. Shorting here is no better: with a target of $19.60 and a stop at $25.40 it risks more than twice what it could gain. Waiting to short at $23.00 or $24.00 starts at only 51-52% odds on past prices, short of the 55% a call needs.",
+  "would_change": "Toward a short: a rally into $22.90-24.50 that fails, or a close below $19.00. Toward a buy: a close above $25.30, or February 2 earnings showing US demand has stopped falling.",
+  "update": null
+ },
+ {
   "ticker": "CRDO",
   "name": "Credo Technology Group Holding Ltd",
   "decision": "Hold",
@@ -293,19 +316,6 @@
   "update": null
  },
  {
-  "ticker": "VST",
-  "name": "Vistra Corp.",
-  "decision": "Hold",
-  "price": 146.82,
-  "at": "2026-12-29T19:42:38-05:00",
-  "reason": "The chart and the news both lean mildly positive: the stock has kept most of its December 21 jump, helped by a 20-year power contract with Amazon and a capacity auction that cleared at the price cap. Against that, it closed at 146.81, just under its 200-day average, the contract price is undisclosed, and the company's guidance midpoints imply only about 4% more adjusted free cash flow before growth spending in 2027. Buying now or on a dip to 142 starts at 51-52% on past prices, and nothing new lifts that to the 55% a call needs.",
-  "would_change": "A close above 158.50 on strong volume, or a pullback to 138-142 that holds above 134 with the 50-day average still rising, would strengthen the case for a buy. A close below 134, or a cut to the company's 2027 guidance, would weaken it.",
-  "update": {
-   "at": "2026-12-29T07:34:46-05:00",
-   "text": "Vistra's December 21 Amazon power contract and its capacity auction result now count in the stock's favor for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
   "ticker": "SNPS",
   "name": "Synopsys, Inc.",
   "decision": "Hold",
@@ -356,16 +366,6 @@
    "at": "2026-12-29T01:30:27-05:00",
    "text": "The review of the business was redone using only Sprouts' own results and guidance. It still points down: the outlook implies fourth-quarter operating profit of about half last year's."
   }
- },
- {
-  "ticker": "ENPH",
-  "name": "Enphase Energy, Inc.",
-  "decision": "Hold",
-  "price": 22.11,
-  "at": "2026-12-29T19:22:44-05:00",
-  "reason": "The company's results and the chart both lean toward a short: revenue fell 28.5% last quarter, guidance for this quarter points to a drop of about 30%, and the price is below its 50-day and 200-day averages. But shorting at $22.12 with a target of $19.60 and a stop at $25.40 risks more than it could gain. Waiting to short near $24.00 starts at only 51% odds on past prices, short of the 55% a call needs. There is no fresh news to justify adding the difference, and with about a quarter of the tradable shares already sold short, a good report on February 2 could push the price up sharply.",
-  "would_change": "Toward a short: a rally into $22.90-24.50 that clearly fails, or a close below $19.00. Toward a buy: a close above $25.30, or February 2 earnings showing US demand has stopped falling.",
-  "update": null
  },
  {
   "ticker": "BATRK",
