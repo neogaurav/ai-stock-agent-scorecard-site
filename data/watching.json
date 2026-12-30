@@ -26,6 +26,19 @@
   }
  },
  {
+  "ticker": "AMD",
+  "name": "Advanced Micro Devices, Inc.",
+  "decision": "Hold",
+  "price": 472.25,
+  "at": "2026-12-30T18:31:45-05:00",
+  "reason": "The business is strong: Q3 revenue rose 45% and AMD guides Q4 to about $17 billion, up about 66%. The price does not offer a good entry, though. At 473.05 it sits between its 200-day average (462) and 50-day average (482), with the last swing high at 515.64 about 43 points away and a stop below support at 427 risking about 46. Buying now or waiting for 460 both start at about even odds on past prices, and the semiconductor fund SMH is down 31% over 60 days, so there is not enough evidence for a call.",
+  "would_change": "A buy: a close above 515.64, or a hold of the 448-463 area while SMH stops falling. A short: a close below 429, or AMD cutting its Q4 or 2027 outlook. Earnings are due February 2.",
+  "update": {
+   "at": "2026-12-28T22:57:51-05:00",
+   "text": "A new review based only on AMD's own results and guidance still finds strong health and accelerating growth. It names reliance on OpenAI and Meta as a bigger risk than China export limits."
+  }
+ },
+ {
   "ticker": "VST",
   "name": "Vistra Corp.",
   "decision": "Hold",
@@ -655,19 +668,6 @@
   "update": {
    "at": "2026-12-28T23:01:33-05:00",
    "text": "The fundamentals were redone using only AppLovin's own results and guidance, and they now read as mildly positive: trailing free cash flow is about $4.9 billion, and the shares trade at about 34 times trailing earnings. That makes two mildly positive reports instead of one, but still not a strong enough case to buy."
-  }
- },
- {
-  "ticker": "AMD",
-  "name": "Advanced Micro Devices, Inc.",
-  "decision": "Hold",
-  "price": 477.06,
-  "at": "2026-12-29T18:32:00-05:00",
-  "reason": "The business is strong: Q3 revenue rose 45% and AMD guides Q4 to about $17 billion, up about 66%. The price does not offer a good entry, though. At 476.95 it sits mid-range, with the last swing high at 515.64 about 39 points away and a stop below support at 429 risking about 49. Buying now or waiting for 460 both start just under even odds on past prices, and the semiconductor fund SMH is down 29% over 60 days, so there is not enough evidence for a call.",
-  "would_change": "A close above 516 on strong volume, SMH turning up, or a pullback to 448-463 that holds would favor a buy. A close below 429, or AMD reporting reduced or delayed orders from a major AI customer, would count against it. Next earnings are on February 2, 2027.",
-  "update": {
-   "at": "2026-12-28T22:57:51-05:00",
-   "text": "A new review based only on AMD's own results and guidance still finds strong health and accelerating growth. It names reliance on OpenAI and Meta as a bigger risk than China export limits."
   }
  }
 ]
