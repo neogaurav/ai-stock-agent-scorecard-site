@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "UBER",
+  "name": "Uber Technologies, Inc.",
+  "decision": "Hold",
+  "price": 58.88,
+  "at": "2026-12-29T19:15:27-05:00",
+  "reason": "The evidence still conflicts. Q3 gross bookings rose 20%, operating income rose 30%, and the shares cost about 12 times trailing free cash flow, which looks low. But the stock is in a downtrend below its 50-day and 200-day averages and has trailed the S&P 500 fund by 11 points over 20 days, and the news does not settle it. At 58.86 the price sits between the zones where a buy or a short would make sense.",
+  "would_change": "For a buy: the price holding above the 56.13 low and then closing back above 61.72, or company news that improves the outlook. For a short: a close below 56.00, or bad news about the business such as weaker bookings guidance. Q4 results are expected around February 3.",
+  "update": {
+   "at": "2026-12-29T19:15:27-05:00",
+   "text": "The bounce from the December low of 56.13 stopped at 61.72, and the stock fell 3.3% on December 29. Kingdom Holding disclosed that it had sold part of its Uber stake; the amount was not given, and it says little about Uber's business."
+  }
+ },
+ {
   "ticker": "RBRK",
   "name": "Rubrik, Inc.",
   "decision": "Hold",
@@ -153,6 +166,71 @@
   "update": {
    "at": "2026-12-29T07:34:04-05:00",
    "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "VRDN",
+  "name": "Viridian Therapeutics, Inc.",
+  "decision": "Hold",
+  "price": 40.4,
+  "at": "2026-12-29T19:19:01-05:00",
+  "reason": "Only the chart favors a buy, and nothing clearly favors a short. The stock is in an uptrend and has beaten the biotech fund by 11.2 points over 20 days, but momentum is cooling and at $40.40 it sits about a dollar below the $41.44 resistance after a 108% gain in 60 days. Lumvoa brought in $24.7M in its first quarter and the company holds $955.2M of cash and securities, but the price is already about 44 times annualized Q3 product sales. There was no company news that changes its value.",
+  "would_change": "For a buy: evidence that Lumvoa sales are still growing quickly, such as strong Q4 results (next report expected February 25, 2027), with the uptrend intact. A close above $43.00 would strengthen the chart. For a short: a close below $37.30 together with weak Lumvoa sales or a setback to the planned elegrobart application.",
+  "update": {
+   "at": "2026-12-29T01:19:25-05:00",
+   "text": "A new fundamentals report, built from the company's own filings, is neutral. It adds one caution: receivables of $29.8M exceed Lumvoa's whole first quarter of sales, so some of those sales may be distributors stocking up rather than patient demand."
+  }
+ },
+ {
+  "ticker": "VRT",
+  "name": "Vertiv Holdings Co",
+  "decision": "Hold",
+  "price": 183.45,
+  "at": "2026-12-29T19:18:01-05:00",
+  "reason": "The business and the chart still disagree. Q3 2026 sales rose 61% and operating margin reached 22.8%, but the midpoint of the company's Q4 sales guidance is only about 2% above Q3, and the shares cost about 35 times trailing earnings. At 183.45 the stock is in a downtrend, below its 50-day (194.16) and 200-day (263.72) averages, and it has trailed the industrial sector fund by 3.9 points over 20 days. There is no news that changes the company's value, so the evidence is not enough for a buy or a short.",
+  "would_change": "For a buy: a close above the December high of 211.98, or Q4 results in February with 2027 guidance that shows growth holding up. For a short: a close below the November low of 160.03, or signs that orders are slowing.",
+  "update": {
+   "at": "2026-12-29T01:13:07-05:00",
+   "text": "The fundamentals were redone using only Vertiv's own results and guidance. They still show a strong business, now judged fairly valued at 35 times trailing earnings; the decision is the same."
+  }
+ },
+ {
+  "ticker": "UNH",
+  "name": "UnitedHealth Group Incorporated",
+  "decision": "Hold",
+  "price": 353.9,
+  "at": "2026-12-29T19:16:49-05:00",
+  "reason": "The evidence still points both ways, so there is no call. Operating margin rose to 5.8% from 3.8% a year earlier and the company guides 2027 adjusted EPS above $23.50, but third-quarter revenue fell 0.4%. At 353.85 the stock is moving sideways below its 50-day and 200-day averages near 372, and it has trailed the health care sector fund by 14 points over 60 days. There is no new news that matters, and earnings are due January 15.",
+  "would_change": "A close above 379 would clear the long averages and the September high and favor a buy. A close below 335 would break the recent recovery and favor a short. The January 15 earnings report could settle it either way.",
+  "update": {
+   "at": "2026-12-29T01:10:40-05:00",
+   "text": "A fresh look at the company's own results and guidance found a risk not named in our last decision: Medicare proposed in November to extend audit findings back to payment year 2018, and UnitedHealth's share of the cost cannot be sized yet. The decision is still HOLD."
+  }
+ },
+ {
+  "ticker": "TXG",
+  "name": "10x Genomics, Inc.",
+  "decision": "Hold",
+  "price": 72.73,
+  "at": "2026-12-29T19:14:05-05:00",
+  "reason": "The chart and the business point in opposite directions, so there is no call. The stock is in an uptrend at 72.69, above its 50-day (64.62) and 200-day (48.93) averages, but today's push to 76.20 did not hold and the price sits between the buy zone (64.6-67.3) and the sell zone (76.0-77.7). Against the uptrend, the shares cost about 14 times trailing sales while Q3 revenue grew 1.1%, and the company expects gross margin to fall in Q4. The news is neutral: the only new company items were share sales by the CEO and the president.",
+  "would_change": "For a buy: early Q4 results or Atera shipments, possibly around the January 11 conference presentation, that show growth picking up, or a close above 78.50 backed by such news. For a short: weak Q4 numbers or a close below 61.00, which would break the uptrend.",
+  "update": {
+   "at": "2026-12-29T01:04:10-05:00",
+   "text": "A new fundamentals report, built only on the company's own results and guidance, now counts against the stock: growth excluding settlements slowed from about 9% in Q1 to 1% in Q3, and the company expects gross margin to fall in Q4 from 75%."
+  }
+ },
+ {
+  "ticker": "TTWO",
+  "name": "Take-Two Interactive Software, Inc.",
+  "decision": "Hold",
+  "price": 208.82,
+  "at": "2026-12-29T19:13:00-05:00",
+  "reason": "The evidence still points both ways, so there is no call. At 208.82 the price is below its 20, 50 and 200-day averages and has trailed its sector fund by 18.6 points over 20 days. Against that, the company set its guidance on November 9, before GTA VI launched with $3.79B of day-one retail sales, so a raise with the results expected around February 9 is plausible. The shares already cost nearly 5 times the bookings guided for this fiscal year, and the news has no fresh driver.",
+  "would_change": "For a buy: a GTA VI sales update or raised guidance from the company, or a close above 225. For a short: a close below 193.50, or company figures showing GTA VI sales fading after launch.",
+  "update": {
+   "at": "2026-12-29T01:01:38-05:00",
+   "text": "The company review was redone using only Take-Two's own results and guidance. It is mildly positive on a possible guidance raise, but rates the shares expensive rather than fair."
   }
  },
  {
@@ -568,84 +646,6 @@
   "update": {
    "at": "2026-12-29T01:22:10-05:00",
    "text": "A new review of the company's own filings shows its operations used $65.5M of cash in the first nine months of 2026, and adjusted operating profit before depreciation fell to $34.8M from $104.3M. Management says part of the cash shortfall is timing. The decision is still HOLD."
-  }
- },
- {
-  "ticker": "VRDN",
-  "name": "Viridian Therapeutics, Inc.",
-  "decision": "Hold",
-  "price": 40.49,
-  "at": "2026-12-29T01:19:25-05:00",
-  "reason": "Only the chart favors a buy, and nothing clearly favors a short. The stock is in an uptrend, but at $40.49 it sits about a dollar below the $41.44 area that stopped it twice in December, after a 113% gain in 60 days. Lumvoa brought in $24.7M in its first quarter and the company holds $955.2M of cash and securities, but the price is already about 44 times annualized Q3 product sales. There was no new company news.",
-  "would_change": "A close above $43.00 would show a clean breakout, and Q4 sales, expected around February 25, will show whether Lumvoa demand is real. A close below $37.30 would break the December lows and weaken the case for a buy.",
-  "update": {
-   "at": "2026-12-29T01:19:25-05:00",
-   "text": "A new fundamentals report, built from the company's own filings, is neutral. It adds one caution: receivables of $29.8M exceed Lumvoa's whole first quarter of sales, so some of those sales may be distributors stocking up rather than patient demand."
-  }
- },
- {
-  "ticker": "VRT",
-  "name": "Vertiv Holdings Co",
-  "decision": "Hold",
-  "price": 187.59,
-  "at": "2026-12-29T01:13:07-05:00",
-  "reason": "The business and the chart disagree. Q3 2026 sales rose 61% and operating margin reached 22.8%, but the company's Q4 sales guidance is only about 2% above Q3 at its midpoint, and the shares cost 35 times trailing earnings. At 187.58 the stock is in a downtrend, below its 50-day (194.62) and 200-day (264.10) averages, and the last session's gain came on about half normal volume. News is neutral, so there is not enough evidence on one side for a buy or a short.",
-  "would_change": "For a buy: a close above 198.78, the last swing high, which would also put the stock back above its 50-day average. For a short: a close below 160.03, the November low, or a cut to guidance. Q4 results and the first 2027 guidance are due around February 10.",
-  "update": {
-   "at": "2026-12-29T01:13:07-05:00",
-   "text": "The fundamentals were redone using only Vertiv's own results and guidance. They still show a strong business, now judged fairly valued at 35 times trailing earnings; the decision is the same."
-  }
- },
- {
-  "ticker": "UNH",
-  "name": "UnitedHealth Group Incorporated",
-  "decision": "Hold",
-  "price": 355.28,
-  "at": "2026-12-29T01:10:40-05:00",
-  "reason": "The evidence points both ways, so there is no call. Operating margin rose to 5.8% from 3.8% a year earlier and the company guides 2027 adjusted EPS above $23.50, about 13% higher, but third-quarter revenue fell 0.4%. At 355.21 the stock is moving sideways below its 50-day and 200-day averages near 372-374, and its latest rise came on light volume. The recent news is neutral, and earnings are due January 15.",
-  "would_change": "For a buy: a close above 379, or January 15 results that show medical costs under control and keep the 2027 guidance. For a short: a close below 335, or a cut to that guidance.",
-  "update": {
-   "at": "2026-12-29T01:10:40-05:00",
-   "text": "A fresh look at the company's own results and guidance found a risk not named in our last decision: Medicare proposed in November to extend audit findings back to payment year 2018, and UnitedHealth's share of the cost cannot be sized yet. The decision is still HOLD."
-  }
- },
- {
-  "ticker": "UBER",
-  "name": "Uber Technologies, Inc.",
-  "decision": "Hold",
-  "price": 60.87,
-  "at": "2026-12-29T01:07:15-05:00",
-  "reason": "The evidence conflicts. Q3 gross bookings rose 20%, operating income rose 30%, and the shares cost about 12 times trailing free cash flow, which looks low. But the stock is in a downtrend below its 50-day and 200-day averages and has trailed the S&P 500 fund by 10 points over 20 days, and there is no fresh company news to settle it. At 60.86 the price also sits between the zones where a buy or a short would make sense.",
-  "would_change": "For a buy: a close back above the 50-day average near 65.34, or a dip to 56.13-57.60 that holds above 56.00. For a short: a failed rally into 63.30-65.35 or a close below 56.00, together with worse company news. Q4 results, expected around February 3, could also settle it.",
-  "update": {
-   "at": "2026-12-29T01:07:15-05:00",
-   "text": "A new review of Uber's own results and guidance is mildly positive: cash flow is strong and Q4 bookings growth is guided to 18-22% before currency effects. It also notes that Mobility came in below management's own expectations in Q3, so it does not outweigh the downtrend."
-  }
- },
- {
-  "ticker": "TXG",
-  "name": "10x Genomics, Inc.",
-  "decision": "Hold",
-  "price": 70.8,
-  "at": "2026-12-29T01:04:10-05:00",
-  "reason": "The evidence points in opposite directions, so there is no call. The chart is in an uptrend, with the price of 70.79 above its 50-day (64.57) and 200-day (48.66) averages. Against that, the shares cost about 14 times trailing sales while Q3 revenue grew 1.1%, and growth excluding patent settlements slowed through 2026. No new company news was found, though Google News and the company's investor page could not be read in full.",
-  "would_change": "For a buy: early Q4 sales above the $172-182M implied by guidance, or strong orders for the new Atera platform, possibly around the January 11 conference. For a short: a close below 61, which would break the uptrend, or Q4 sales short of that range.",
-  "update": {
-   "at": "2026-12-29T01:04:10-05:00",
-   "text": "A new fundamentals report, built only on the company's own results and guidance, now counts against the stock: growth excluding settlements slowed from about 9% in Q1 to 1% in Q3, and the company expects gross margin to fall in Q4 from 75%."
-  }
- },
- {
-  "ticker": "TTWO",
-  "name": "Take-Two Interactive Software, Inc.",
-  "decision": "Hold",
-  "price": 210.26,
-  "at": "2026-12-29T01:01:38-05:00",
-  "reason": "The evidence points both ways, so there is no call. The chart is in a downtrend: at 210.20 the price is below its 20, 50 and 200-day averages and has trailed its sector fund by 17.9 points over 20 days. Against that, Take-Two set its guidance on November 9, before GTA VI launched with $3.79B of day-one retail sales, so a raise with the results expected around February 9 is plausible. But the shares already cost nearly 5 times the bookings guided for this fiscal year, and the news has no fresh driver.",
-  "would_change": "For a buy: a close above 225, or a guidance raise backed by GTA VI bookings. For a short: a close below 194, or company figures showing GTA VI sales fading after launch.",
-  "update": {
-   "at": "2026-12-29T01:01:38-05:00",
-   "text": "The company review was redone using only Take-Two's own results and guidance. It is mildly positive on a possible guidance raise, but rates the shares expensive rather than fair."
   }
  },
  {
