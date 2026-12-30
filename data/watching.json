@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "PANW",
+  "name": "Palo Alto Networks, Inc.",
+  "decision": "Hold",
+  "price": 524.86,
+  "at": "2026-12-30T14:06:33-05:00",
+  "reason": "The price reached the 513 to 525 zone in a rally across security stocks, not on news about the company. That zone marks where to take profit, not where to short: the trend is up and the stock is at a new 52-week high. Buying is no better supported, because the price is far above its 50-day average and well over 100 times the company's own fiscal 2027 adjusted earnings guidance, while its revenue guidance implies growth slowing to about 18% in the second half. With the chart mildly positive, the fundamentals mildly negative and the news neutral, neither side has enough support.",
+  "would_change": "For a buy, a pullback to 463 to 482 that holds above 451, together with positive company news or results. For a short, a close below 451 with the fundamentals still weak for the price. The next earnings report is due February 16.",
+  "update": {
+   "at": "2026-12-30T14:06:33-05:00",
+   "text": "The stock broke above its previous high of 513.68 as security stocks rallied after Google said a hacker stole code from two Gemini models. No new company news was found that changes the view."
+  }
+ },
+ {
   "ticker": "ULTA",
   "name": "Ulta Beauty, Inc.",
   "decision": "Hold",
@@ -456,19 +469,6 @@
   "update": {
    "at": "2026-12-29T00:49:37-05:00",
    "text": "A new fundamentals report, built only on the company's own results and guidance, is mildly negative: growth is very fast, but the price already assumes much more than has been reported and cash burn is heavy. The decision stays HOLD."
-  }
- },
- {
-  "ticker": "PANW",
-  "name": "Palo Alto Networks, Inc.",
-  "decision": "Hold",
-  "price": 507.74,
-  "at": "2026-12-29T19:04:53-05:00",
-  "reason": "The evidence is still split. The trend is up and the stock closed at a record 507.71, but volume was only about two thirds of average, RSI is 73 and the price is about 28% above its 50-day average. Against that, it trades at well over 100 times the company's own fiscal 2027 adjusted earnings guidance, and its revenue guidance implies growth slowing from 39% last quarter to about 18% in the second half. The news is neutral, so neither a buy nor a short has enough support.",
-  "would_change": "For a buy: a pullback into 463 to 482 that holds above 451, together with new company results, guidance or news that supports the price. For a short: a close below 451 that breaks the uptrend, with the valuation still this high. The next earnings report is due February 16, 2027.",
-  "update": {
-   "at": "2026-12-29T00:32:54-05:00",
-   "text": "The fundamentals were reworked using only the company's own results and guidance, and they now count modestly against the stock. The decision is still HOLD."
   }
  },
  {
