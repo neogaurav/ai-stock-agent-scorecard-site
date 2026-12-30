@@ -1,5 +1,31 @@
 [
  {
+  "ticker": "ALAB",
+  "name": "Astera Labs, Inc.",
+  "decision": "Hold",
+  "price": 197.62,
+  "at": "2026-12-29T19:29:22-05:00",
+  "reason": "The chart and the news both lean mildly negative: at 197.75 the stock is below its 20-day, 50-day and 200-day averages, and a US law limiting AI chip exports to China takes effect on January 1. Against that, Q3 revenue rose 154% and the company guides Q4 to $730-750M. Shorting now with a stop above the 50-day average, or waiting for a bounce to about 228, started at no better than even odds on past prices, and nothing in the evidence lifts that to the 55% a call needs. Q4 results on February 9 fall inside a 60-day call and could move the stock sharply either way.",
+  "would_change": "A close below 167, which would break the December base, or a close above 246, which would break the range upward. Also news that the export law or Chinese countermeasures directly cover Astera's chips, or new company guidance.",
+  "update": {
+   "at": "2026-12-29T19:29:22-05:00",
+   "text": "The stock fell 5.3% to 197.75 on December 29, closing below its 20-day average during a chip selloff. Trump said he will let the chip export law take effect on January 1 without his signature."
+  }
+ },
+ {
+  "ticker": "CHYM",
+  "name": "Chime Financial, Inc.",
+  "decision": "Hold",
+  "price": 32.27,
+  "at": "2026-12-29T19:27:25-05:00",
+  "reason": "Only the business still favors a buy: third-quarter revenue grew 32% and the company raised its 2026 guidance three times. The chart no longer agrees, because the 4.2% drop on December 29 broke the support near 32.70 that had held twice and left the stock just under its 50-day average. There is no scored news in either direction, and no confirmed cause for the drop. One mildly positive signal out of three is not enough for a call. It is not a short either: volume on the drop was below average and the price is still well above its 200-day average.",
+  "would_change": "For a buy: a pullback that holds between 29.90 and 31.10, or a close above 34.91, the last lower high. A close below 29.40 would break the pattern of rising lows and weaken the buy case further.",
+  "update": {
+   "at": "2026-12-29T19:27:25-05:00",
+   "text": "The stock fell 4.2% to 32.25 on December 29 and broke the support near 32.70 that the buy case rested on. We found no company announcement that explains the drop."
+  }
+ },
+ {
   "ticker": "UBER",
   "name": "Uber Technologies, Inc.",
   "decision": "Hold",
@@ -120,10 +146,10 @@
   "ticker": "LRCX",
   "name": "Lam Research Corporation",
   "decision": "Hold",
-  "price": 185.93,
-  "at": "2026-12-29T07:34:22-05:00",
-  "reason": "The chart and the news both lean negative: the stock is below its 50-day and 200-day averages and has lagged the chip fund SMH by 18.5 points over 60 days, and the new US export law puts an unknown part of Lam's China sales, 35% of revenue, at risk. Against a short, the company guides to about 61% revenue growth this quarter. At 185.93 the price is too close to support near 171, and waiting for 202 started at even odds on past prices, short of the 55% a call needs.",
-  "would_change": "A close above 214.39 would confirm a double bottom and favour a buy; a close below 169.98 would break the 52-week low and favour a short. The export rules, Chinese retaliation or the January 27 earnings report could also change the view.",
+  "price": 181.32,
+  "at": "2026-12-29T19:34:16-05:00",
+  "reason": "The chart and the news both lean negative: the stock is below its 50-day and 200-day averages and has lagged the chip fund SMH by 18.4 points over 60 days, and the new US export law puts an unknown part of Lam's China sales, 35% of revenue, at risk. Against a short, September-quarter revenue rose 54% and the company guides to about 61% growth in the December quarter. At 181.22 a short has only about 10 points to support near 171 but needs a stop about 20 points away, above 200. Waiting to short a bounce to 200 started at even odds on past prices, short of the 55% a call needs.",
+  "would_change": "A close below 169.98, the 52-week low, would open the way for a short, as would a failed bounce into 200-209. A close above 214.39 would break the pattern of lower highs and favour a buy. The Commerce Department's list of covered tools and the January 27 earnings report could also settle it either way.",
   "update": {
    "at": "2026-12-29T07:34:22-05:00",
    "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
@@ -133,10 +159,10 @@
   "ticker": "DELL",
   "name": "Dell Technologies Inc.",
   "decision": "Hold",
-  "price": 357.59,
-  "at": "2026-12-29T07:34:17-05:00",
-  "reason": "The evidence points both ways. The stock is below its 50-day and 200-day averages, and the new US export law also covers servers that contain advanced AI chips. Against a short, October-quarter revenue rose 103%, the AI server backlog is $132.3B, and Dell raised its full-year guidance. Shorting a rise to 375 started at even odds on past prices, short of the 55% a call needs.",
-  "would_change": "For a buy: a close above 387.50, which would clear both long-term averages and the December high, or a pullback to 298-315 that holds above 295. For a short: a close below 295, or a cut to Dell's guidance.",
+  "price": 357.21,
+  "at": "2026-12-29T19:32:44-05:00",
+  "reason": "The chart and the news lean against the stock: it is below its 50-day and 200-day averages, and a new US export-control bill covers servers that contain advanced AI chips. Against a short, October-quarter revenue rose 103%, the AI backlog is $132.3B and Dell raised its full-year guidance. Shorts tested from today's price and from a rise to 372-375 started at 47% to 52% on past prices, short of the 55% a call needs. At about $357 the price is also between the buy zone (298-315) and the sell zone (365-387).",
+  "would_change": "A close above 388.50 would break the run of stalled highs and favor a buy. A failed rise into 365-387, or a close below 295, would strengthen the case for a short, as would evidence that the export rules cut Dell's AI server sales.",
   "update": {
    "at": "2026-12-29T07:34:17-05:00",
    "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
@@ -146,25 +172,12 @@
   "ticker": "AMAT",
   "name": "Applied Materials, Inc.",
   "decision": "Hold",
-  "price": 303.98,
-  "at": "2026-12-29T07:34:09-05:00",
-  "reason": "The chart and the news both lean negative: the stock is below its 20, 50 and 200-day averages, and a new US law will require licences for key chipmaking tools sold to China, which was 27% of fiscal 2026 revenue. Against a short, October-quarter revenue rose 53% and backlog is up 72%. From 303.99 there is support near 290, too close for a short now, and waiting for 322 started at only 49% on past prices, short of the 55% a call needs.",
-  "would_change": "For a buy: a close above 328.56, the December 18 high, or a company statement that the export law costs it little. For a short: a close below 283.50, under the repeated lows near 289.50, or a company estimate of a large loss of China revenue.",
+  "price": 298.03,
+  "at": "2026-12-29T19:30:57-05:00",
+  "reason": "The chart and the news both lean negative: the stock is below its falling 20, 50 and 200-day averages, has trailed the chip sector fund by 9.2 points over 20 days, and a new export law is expected to require licences for key chipmaking tools sold to China, 27% of fiscal 2026 revenue. Against a short, October-quarter revenue rose 53% and backlog is up 72%. At 298.04 the repeated lows near 289.50 leave too little room for a short now, and waiting to short at 322 starts at only 50% on past prices, short of the 55% a call needs.",
+  "would_change": "For a short: a close below 281.90, which would break the repeated lows, or a failed rally into 313.50-328.60 with new evidence that the export law will cost the company sales. For a buy: a close above 328.56, the last swing high, or export rules that prove milder than feared.",
   "update": {
    "at": "2026-12-29T07:34:09-05:00",
-   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
-  "ticker": "ALAB",
-  "name": "Astera Labs, Inc.",
-  "decision": "Hold",
-  "price": 208.85,
-  "at": "2026-12-29T07:34:04-05:00",
-  "reason": "The chart and the news both lean mildly negative: the stock is below its 50-day and 200-day averages, and a US law limiting AI chip exports to China could mean fewer systems using Astera's chips. But Q3 revenue rose 154%, and the company guides Q4 to $730-750M. At 208.85 the price is mid-range. Waiting to short a bounce to 230 started at about even odds on past prices, and nothing in the evidence lifts that to the 55% a call needs.",
-  "would_change": "A close above 246 would break the range upward and favor a buy; a close below 167 would break the base and favor a short. Q4 results, expected February 9, could also settle it, especially guidance and how much revenue comes from the largest customer.",
-  "update": {
-   "at": "2026-12-29T07:34:04-05:00",
    "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
   }
  },
@@ -644,18 +657,5 @@
   "reason": "The evidence points both ways. The chart is mildly positive: the stock has recovered from its December 15 low of $226.90 and is well above its 200-day average (215.84), but at $253.96 it sits just under resistance at $256-265. Phillips 66 is in strong financial health, with Q3 net income of $5.6 billion, but refining supplied most of that profit at record margins, and the benchmark US refining margin has since fallen by about half. The company also plans to spend about 50% more in 2027, and there was no important news in the past week.",
   "would_change": "For a buy: a close above $265.50, which would end the run of lower highs, or February 2 results showing refining margins holding up. For a short: a close below $242, or refining margins falling further.",
   "update": null
- },
- {
-  "ticker": "CHYM",
-  "name": "Chime Financial, Inc.",
-  "decision": "Hold",
-  "price": 33.65,
-  "at": "2026-12-29T01:40:31-05:00",
-  "reason": "The chart and the business both lean mildly to the buy side: the uptrend has held twice near 32.70, revenue growth sped up to 32% in the third quarter, and the company raised its 2026 guidance three times. Buying at 33.66 for 36.30 with a stop at 31.30 is a workable plan, but trades of that shape start at even odds. Against it, the stock has trailed software stocks by 7 points in 20 days, momentum has not turned up, the company's own guidance implies slightly slower growth in the fourth quarter, and the price already assumes wider margins. That comes to about 53%, short of the 55% a call needs.",
-  "would_change": "A close above 34.91, the last lower high, or another successful hold near 32.70 with momentum turning up. A close below 31.40 would end the buy idea.",
-  "update": {
-   "at": "2026-12-29T01:40:31-05:00",
-   "text": "The fundamental report was redone using only the company's own filings and guidance. It still finds strong finances and faster growth, at a price that is fair rather than cheap."
-  }
  }
 ]
