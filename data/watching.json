@@ -13,6 +13,19 @@
   }
  },
  {
+  "ticker": "CRDO",
+  "name": "Credo Technology Group Holding Ltd",
+  "decision": "Hold",
+  "price": 87.88,
+  "at": "2026-12-30T13:06:31-05:00",
+  "reason": "The price slipped to 87.89, inside the 83.50-88.00 support zone, but reaching support is not enough to buy. The stock is in a clear downtrend, below its 50-day and 200-day averages, and trails the chip fund SMH by about 25 points over 20 days. The company's results are good, with fiscal Q2 revenue up 101.5% to $540.2M and $645-655M guided for next quarter, but one customer supplied 51% of revenue. News is neutral: no company event was found behind the latest drop, so the evidence still points both ways.",
+  "would_change": "For a short: a close below 83.50, or bad news on orders from the largest customer. For a buy: a close above 107.80, or company news of large new orders or higher guidance. The next earnings report is due March 3, 2027.",
+  "update": {
+   "at": "2026-12-28T23:24:13-05:00",
+   "text": "The fundamental report was rebuilt from the company's own filings and guidance alone. It now rates the shares fairly valued, at 29.4 times trailing GAAP earnings, instead of cheap; the decision is the same."
+  }
+ },
+ {
   "ticker": "VRDN",
   "name": "Viridian Therapeutics, Inc.",
   "decision": "Hold",
@@ -570,19 +583,6 @@
   "update": {
    "at": "2026-12-28T23:27:37-05:00",
    "text": "The fundamentals were redone using only Salesforce's own results and guidance. The stock still looks cheap on cash flow, but without investment gains it trades at an estimated 20 times earnings, less of a bargain than the 9.7 times cited before."
-  }
- },
- {
-  "ticker": "CRDO",
-  "name": "Credo Technology Group Holding Ltd",
-  "decision": "Hold",
-  "price": 89.57,
-  "at": "2026-12-29T18:42:54-05:00",
-  "reason": "The evidence still points both ways, so there is no call. Fiscal Q2 revenue rose 101.5% to $540.2M and the company guides to $645-655M next quarter, but one customer supplied 51% of revenue and gross margin is guided flat to lower. The chart is in a clear downtrend, with the price at 89.53 below its 50-day and 200-day averages and trailing the chip fund SMH by about 25 points over 20 days. There is no new company news of substance, and the price sits just above support near 83.50, with resistance at 100.00-107.80.",
-  "would_change": "For a short: a close below 83.50, or bad news on orders from the largest customer. For a buy: a close above 107.80, or company news of large new orders or higher guidance. The next earnings report is due March 3, 2027.",
-  "update": {
-   "at": "2026-12-28T23:24:13-05:00",
-   "text": "The fundamental report was rebuilt from the company's own filings and guidance alone. It now rates the shares fairly valued, at 29.4 times trailing GAAP earnings, instead of cheap; the decision is the same."
   }
  },
  {
