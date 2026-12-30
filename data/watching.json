@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "SKHY",
+  "name": "SK hynix Inc.",
+  "decision": "Hold",
+  "price": 117.36,
+  "at": "2026-12-29T19:39:47-05:00",
+  "reason": "The chart and the news both lean mildly negative: the stock is in a downtrend below its 20-day and 50-day averages, a Chinese memory rival is coming off a Pentagon list, and US licences for its China plants expire on December 31 with no confirmed renewal found. Against a short, Q3 operating margin was 79.7%, and the shares cost about 7 times trailing operating profit after tax. A short from 117.32 with a target of 102.50 and a stop at 132 starts at even odds on past prices and pays only about as much as it risks, and nothing new is strong enough to lift it to the 55% a call needs.",
+  "would_change": "For a short: a failed bounce into 128-132.50, or a confirmed lapse of the China plant licences that limits production. For a buy: a hold of the 102-107 area with momentum turning up, a close above 137.50, or strong Q4 results and guidance on January 27.",
+  "update": {
+   "at": "2026-12-29T19:39:47-05:00",
+   "text": "The stock fell 3.4% to 117.32 and its momentum turned down just above the December 15 low of 116.02. That floor now looks too weak to buy against, so the area of interest for a buy drops from 116-119 to 102-107."
+  }
+ },
+ {
   "ticker": "ALAB",
   "name": "Astera Labs, Inc.",
   "decision": "Hold",
@@ -81,10 +94,10 @@
   "ticker": "VST",
   "name": "Vistra Corp.",
   "decision": "Hold",
-  "price": 148.06,
-  "at": "2026-12-29T07:34:46-05:00",
-  "reason": "The chart and the news both lean mildly positive: the stock has held its December 21 jump, helped by a 20-year power contract with Amazon and a capacity auction that cleared at the price cap. But the contract price is not disclosed, the stock already rose about 14% in a week, and the company's guidance midpoints imply about 11% growth in 2027. Buying a dip to 142 started at 52% on past prices, a little better than buying now, and the evidence does not lift that to the 55% a call needs.",
-  "would_change": "For a buy: a pullback that holds the 138-142 zone, or a close above 158.50, together with company guidance that shows what the Amazon contract adds. For a short: a close below 134, under the 50-day average, together with weaker guidance at the February 25 earnings report.",
+  "price": 146.82,
+  "at": "2026-12-29T19:42:38-05:00",
+  "reason": "The chart and the news both lean mildly positive: the stock has kept most of its December 21 jump, helped by a 20-year power contract with Amazon and a capacity auction that cleared at the price cap. Against that, it closed at 146.81, just under its 200-day average, the contract price is undisclosed, and the company's guidance midpoints imply only about 4% more adjusted free cash flow before growth spending in 2027. Buying now or on a dip to 142 starts at 51-52% on past prices, and nothing new lifts that to the 55% a call needs.",
+  "would_change": "A close above 158.50 on strong volume, or a pullback to 138-142 that holds above 134 with the 50-day average still rising, would strengthen the case for a buy. A close below 134, or a cut to the company's 2027 guidance, would weaken it.",
   "update": {
    "at": "2026-12-29T07:34:46-05:00",
    "text": "Vistra's December 21 Amazon power contract and its capacity auction result now count in the stock's favor for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
@@ -94,36 +107,23 @@
   "ticker": "SNPS",
   "name": "Synopsys, Inc.",
   "decision": "Hold",
-  "price": 420.62,
-  "at": "2026-12-29T07:34:38-05:00",
-  "reason": "The chart and the news both lean mildly negative: the stock is below its 20, 50 and 200-day averages and trails software stocks, and the new US export law could reach chip design software, with China about 10% of revenue. The company's results are neutral. But it is not confirmed that the law covers Synopsys, and the stock already fell 10.7% on December 22. Shorting a rise to 437 started at 51% on past prices, and that evidence is too thin to lift it to the 55% a call needs.",
-  "would_change": "For a buy: a hold of the 389-400 area, or a close back above about 443. For a short: a close below 386, or export rules or Chinese retaliation that directly hit chip design software.",
+  "price": 419.48,
+  "at": "2026-12-29T19:41:13-05:00",
+  "reason": "The chart and the news both lean mildly negative: the stock is below its 20, 50 and 200-day averages and trails software stocks, and the pending US chip export law could reach design software, with China reported at about 10% of revenue. The company's own results are neutral, and it is not confirmed that the law covers Synopsys. On past prices, a short started at 51% from today's price and 50% from a rise to 437, and nothing new today lifts either to the 55% a call needs. A 60-day call would also run through the February 24 earnings report.",
+  "would_change": "For a short: confirmation that the export law covers chip design software, a cut to fiscal 2027 guidance, or a close below 386. For a buy: a hold of the 389-400 area with momentum turning up, a close back above 443, or rules that leave design software out.",
   "update": {
    "at": "2026-12-29T07:34:38-05:00",
    "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
   }
  },
  {
-  "ticker": "SKHY",
-  "name": "SK hynix Inc.",
-  "decision": "Hold",
-  "price": 121.7,
-  "at": "2026-12-29T07:34:34-05:00",
-  "reason": "The chart and the news both lean mildly negative: the stock is below its 20-day and 50-day averages, a Chinese memory rival is coming off a Pentagon list, and US licences for its China plants expire on December 31 with no confirmed renewal. Against a short, Q3 operating margin was 79.7%, and the shares cost about 7 times trailing operating profit after tax. Shorting a bounce to 133 started at even odds on past prices, short of the 55% a call needs.",
-  "would_change": "A close above 139.40 would end the run of lower highs and favor a buy. A close below 115.50 would break the December low and favor a short. A decision on the US equipment licenses for its China plants, which expire December 31, or Q4 results in late January could also change the view.",
-  "update": {
-   "at": "2026-12-29T07:34:34-05:00",
-   "text": "News from December 28 now counts against the stock for two weeks: a Chinese memory rival is coming off a Pentagon list, and US licences for its China plants expire on December 31. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
   "ticker": "NVDA",
   "name": "NVIDIA Corporation",
   "decision": "Hold",
-  "price": 141.87,
-  "at": "2026-12-29T07:34:30-05:00",
-  "reason": "The chart and the news both lean mildly negative: the stock is below its 50-day and 200-day averages and has lagged the chip fund SMH, and a new US law bans sales of its Blackwell chips to China. But the company's guidance already assumes no China data center compute revenue, last quarter's revenue rose 103%, and the shares cost about 15 times trailing earnings. A short would need a bounce to about 157.50, 11% above the price, and that plan started at 52% on past prices, short of the 55% a call needs.",
-  "would_change": "For a buy: a close above 145.93 that holds, followed by a move back over the 50-day average near 165.52. For a short: a rally into 157.50-165.50 that fails, a close below 116.40, or a material fine or restatement from the open investigations.",
+  "price": 140.1,
+  "at": "2026-12-29T19:38:12-05:00",
+  "reason": "The chart and the news both lean mildly negative: at 140.11 the stock is below its falling 50-day (164.04) and 200-day (197.16) averages, it has lagged the chip fund SMH by 7.1 points over 20 days, and a US law banning sales of its Blackwell chips to China is about to take effect. Against a short, last quarter's revenue rose 103%, the shares cost about 15 times trailing earnings, and the company's guidance already assumes no China data center compute revenue. Shorting now or after a bounce to 156 started at 49% and 51% on past prices, short of the 55% a call needs, and nothing new today justifies raising that.",
+  "would_change": "A bounce into 156-164 that fails there, or a close below 116.40, would strengthen the case for a short. A close above 171.23, or a pullback to 118-124.50 that holds while the chip sector turns up, would strengthen the case for a buy. New company guidance or a finding in the export investigations would also reopen the question.",
   "update": {
    "at": "2026-12-29T07:34:30-05:00",
    "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
@@ -133,10 +133,10 @@
   "ticker": "MRVL",
   "name": "Marvell Technology, Inc.",
   "decision": "Hold",
-  "price": 162.04,
-  "at": "2026-12-29T07:34:26-05:00",
-  "reason": "The evidence points both ways. The stock is below its 50-day and 200-day averages, and the new US export law brings a risk that China retaliates, including against the pending Lumentum deal. Against a short, revenue grew 52% last quarter, the company guides to about 76% growth, and the stock has beaten the chip fund SMH by 12 points over 20 days. Shorting a bounce to 173 started at 51% on past prices, short of the 55% a call needs.",
-  "would_change": "For a buy: a close above 177, which would clear the 50-day average and the December high. For a short: a close below 147, which would break the December 14 low and end the recovery. New Chinese countermeasures affecting Marvell's shipments would also count against it.",
+  "price": 159.68,
+  "at": "2026-12-29T19:36:04-05:00",
+  "reason": "The chart and the news lean against the stock: at 159.62 it is below its 50-day (168.82) and 200-day (197.51) averages, the semiconductor fund SMH is in a downtrend, and the chip export bill due to become law on January 1 brings a risk of Chinese retaliation. Against a short, revenue grew 52% last quarter, the company guides to about 76% growth, and the stock has beaten SMH by 11 points over 20 days. Shorts tested on past prices, entering now or waiting for a bounce to 168.50, started at 46% to 51%, short of the 55% a call needs.",
+  "would_change": "For a short: a specific Chinese countermeasure that hits Marvell or the Lumentum deal, or a close below 147. For a buy: a close above 177.50 with SMH turning up.",
   "update": {
    "at": "2026-12-29T07:34:26-05:00",
    "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
