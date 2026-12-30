@@ -1,5 +1,31 @@
 [
  {
+  "ticker": "NBIS",
+  "name": "Nebius Group N.V.",
+  "decision": "Hold",
+  "price": 88.18,
+  "at": "2026-12-30T18:53:06-05:00",
+  "reason": "The chart, the finances and the news are all mildly negative, but not enough for a short. The price is below its 20, 50 and 200-day averages, and last quarter the business spent $7.6B more cash than it brought in, with $7.4B of cash against $14.2B of debt. But at 88.20 the price sits just above support at 82.78 and 75.60, and short plans from here and from a bounce to 104 started at only 51-52% on past prices, below the 55% a call needs. There is no new company news to justify raising that, and fourth-quarter results expected around February 11 would land inside a 60-day call.",
+  "would_change": "A close below 75.60, or a confirmed new funding or capacity setback, would strengthen the case for a short. A close above 116.93, just over the 50-day average, or capacity arriving on schedule would end the negative view.",
+  "update": {
+   "at": "2026-12-30T18:53:06-05:00",
+   "text": "The price fell from 91.11 to 88.20 and closed below the 90.30 support level, on light volume and with no new company news. It is now close to the 80.40-86.00 zone where buyers could step in."
+  }
+ },
+ {
+  "ticker": "MXL",
+  "name": "MaxLinear, Inc.",
+  "decision": "Hold",
+  "price": 44.66,
+  "at": "2026-12-30T18:51:11-05:00",
+  "reason": "The evidence still points both ways. Q3 revenue grew 72% and the company guides Q4 to $240-260M, which argues against a short, though that growth is not yet producing cash. The stock is in a downtrend below its 50-day (52.99) and 200-day (66.33) averages and has lagged a falling semiconductor fund, which argues against a buy. News is neutral, and at 44.65 the price sits between the buy zone (41.00-43.50) and the sell zone (52.20-55.10).",
+  "would_change": "For a buy: the price holding 41.00-43.50 and turning up, or a close above 56.00. For a short: a close below 39.20, or a rally into 52.20-55.10 that fails. Q4 results on January 28, or evidence that the export law covers MaxLinear's products, could also settle it.",
+  "update": {
+   "at": "2026-12-30T18:51:11-05:00",
+   "text": "A US law tightening export controls on advanced semiconductors is due to take effect on January 1. MaxLinear ships much of its product to Hong Kong and mainland China, but we found no evidence yet that its chips are covered, so the decision is unchanged."
+  }
+ },
+ {
   "ticker": "BB",
   "name": "BlackBerry Limited",
   "decision": "Hold",
@@ -36,6 +62,29 @@
   "update": {
    "at": "2026-12-30T11:16:12-05:00",
    "text": "The stock fell below $595, a support level that had held on three dips this month. We found no company news behind the drop."
+  }
+ },
+ {
+  "ticker": "LITE",
+  "name": "Lumentum Holdings Inc.",
+  "decision": "Hold",
+  "price": 620.55,
+  "at": "2026-12-30T18:49:52-05:00",
+  "reason": "The evidence still points in different directions. Lumentum's own results are strong, with revenue up 137% last quarter and guidance implying about 140% growth, but the all-stock sale to Marvell still needs clearance from the FTC and China, and a US chip export bill could bring Chinese countermeasures. The chart does not settle it: at 620.41 the stock is below its 50-day and 200-day averages, though its recent swings have turned up. Only the fundamentals favor a buy, and not strongly enough for a call.",
+  "would_change": "For a buy: a close back above the 50-day average near 634 with momentum turning up, or progress on Chinese or FTC approval. For a short: a close below 539, or a Chinese move against the deal.",
+  "update": null
+ },
+ {
+  "ticker": "INTC",
+  "name": "Intel Corporation",
+  "decision": "Hold",
+  "price": 56.53,
+  "at": "2026-12-30T18:48:27-05:00",
+  "reason": "The evidence tilts negative, but no short offers good enough odds. Intel guided Q4 GAAP gross margin down to 37.1% from 43.0% and revenue to $15.0-16.0B from $16.5B, and the stock is in a downtrend below its 50-day and 200-day averages. Shorting at 56.57 with a stop at 61.75 and a target of 51.35 only matches risk with reward and starts at a 48% chance; waiting for a rebound to 62.50 starts at 52%, short of the 55% a call needs. Earnings expected on January 28 also fall inside the window.",
+  "would_change": "A daily close below 49.16 would break the base that has held since November and strengthen the case for a short, as would a rebound into 62.00-64.50 that fails. A close above 66.00, or Q4 results on January 28 with gross margin well above the 37.1% guidance, would end the negative view.",
+  "update": {
+   "at": "2026-12-28T23:56:22-05:00",
+   "text": "A new review built on Intel's own results and guidance is negative: margins are guided down, and management said on the call that 2027 capital spending will rise strongly, according to third-party transcripts. The US bill limiting AI chip exports to China is also set to become law at the start of January, though its effect on Intel cannot be sized yet."
   }
  },
  {
@@ -622,55 +671,6 @@
   "update": {
    "at": "2026-12-29T00:49:37-05:00",
    "text": "A new fundamentals report, built only on the company's own results and guidance, is mildly negative: growth is very fast, but the price already assumes much more than has been reported and cash burn is heavy. The decision stays HOLD."
-  }
- },
- {
-  "ticker": "NBIS",
-  "name": "Nebius Group N.V.",
-  "decision": "Hold",
-  "price": 91.11,
-  "at": "2026-12-29T19:01:16-05:00",
-  "reason": "The chart, the finances and the news all lean mildly against the stock, but not strongly enough for a short. It trades below its 20, 50 and 200-day averages, and last quarter it spent $7.6B more cash than it brought in, with $7.4B of cash against $14.2B of debt. But at 91.11 the price sits between support near 83 and resistance near 107, and short plans from here and from a bounce to 105 started at only 51-52% on past prices, below the 55% a call needs. Nothing new today justifies raising that, and fourth-quarter results on February 11 would land inside a 60-day call.",
-  "would_change": "For a short: a close below 75.60, or a bounce into 105-112 that fails, together with fresh bad news on funding or data center delays. For a buy: a close above the 50-day average near 118, or funding for the 2027 build secured without heavy share sales.",
-  "update": {
-   "at": "2026-12-29T00:20:17-05:00",
-   "text": "A new review of the company's own Q3 results is more negative: $325M of the $981M in revenue was income the company calls non-recurring, and its guidance implies Q4 revenue only about 6% above Q3."
-  }
- },
- {
-  "ticker": "MXL",
-  "name": "MaxLinear, Inc.",
-  "decision": "Hold",
-  "price": 45.11,
-  "at": "2026-12-29T18:59:08-05:00",
-  "reason": "The evidence still points both ways. Q3 revenue grew 72% and the company guides Q4 to $240-260M, which argues against a short, though that growth is not yet producing cash. The stock is in a downtrend below its 50-day (53.64) and 200-day (66.19) averages, and the semiconductor fund it tracks closely is falling too, which argues against a buy. There is no meaningful news to break the tie, and at 45.10 the price sits between the buy zone (41.00-43.50) and the sell zone (52.20-55.10).",
-  "would_change": "For a buy: a close back above the 50-day average near 53.64, or a hold of 41.00-43.50 with the semiconductor fund turning up. For a short: a close below 39.40, or Q4 results on January 28 that miss the company's own guidance or show the optical ramp slowing.",
-  "update": {
-   "at": "2026-12-29T00:16:14-05:00",
-   "text": "A new review of the company's own results shows profit is not yet turning into cash: Q3 operating cash flow was -$13.6M despite $28.9M of net income. Growth is also narrow, with infrastructure sales up 210% and everything else up only about 8%."
-  }
- },
- {
-  "ticker": "LITE",
-  "name": "Lumentum Holdings Inc.",
-  "decision": "Hold",
-  "price": 626.99,
-  "at": "2026-12-29T18:55:15-05:00",
-  "reason": "The evidence points in different directions. Lumentum's own results are strong, with revenue up 137% last quarter and guidance implying about 140% growth, but the pending Marvell deal still needs clearance from the FTC and China, and its fixed 4.5-share ratio ties the stock to Marvell's price. The chart does not settle it: at 626.93 the stock is below its 50-day and 200-day averages, momentum is fading, and it sits between its buy and sell zones.",
-  "would_change": "For a buy: a pullback into 575-611 that holds, or a close back above the 50-day average near 638 with momentum improving, without new trouble for the deal. For a short: a close below 539, or China or the FTC moving to block the deal.",
-  "update": null
- },
- {
-  "ticker": "INTC",
-  "name": "Intel Corporation",
-  "decision": "Hold",
-  "price": 57.53,
-  "at": "2026-12-29T18:53:41-05:00",
-  "reason": "The evidence tilts negative, but no short offers good enough odds. Intel guided Q4 GAAP gross margin down to 37.1% from 43.0% and revenue to $15.0-16.0B from $16.5B, and the stock is in a downtrend below its 50-day and 200-day averages. At 57.50 it sits mid-range: a stop above the 63.92 swing high risks more than a fall to support near 51 would earn. Waiting to short a rebound to 62.50 pays better, but the base rate gives it about a 50% chance, short of the 55% a call needs, and earnings on January 28 fall inside the window.",
-  "would_change": "A close below 49.16 would break the two-month base and favor a short. A close above 66.00 would clear the 50-day average and the December high and end the case for one. Q4 results and 2027 spending guidance on January 28 could settle it either way.",
-  "update": {
-   "at": "2026-12-28T23:56:22-05:00",
-   "text": "A new review built on Intel's own results and guidance is negative: margins are guided down, and management said on the call that 2027 capital spending will rise strongly, according to third-party transcripts. The US bill limiting AI chip exports to China is also set to become law at the start of January, though its effect on Intel cannot be sized yet."
   }
  }
 ]
