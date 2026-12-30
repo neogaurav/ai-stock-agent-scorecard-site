@@ -1,5 +1,106 @@
 [
  {
+  "ticker": "ULTA",
+  "name": "Ulta Beauty, Inc.",
+  "decision": "Hold",
+  "price": 590.05,
+  "at": "2026-12-30T11:16:12-05:00",
+  "reason": "The stock has dropped about 3% to $589, the top of the $566-589 area where buyers might step in, but reaching that area is not enough for a buy. The fall took it below the $595 support that had held on three dips this month, and we found no news that explains it. The business is mildly positive (third-quarter sales up 7.8%, earnings per share up 14.8%), but the chart is mildly negative and the news is neutral, so the evidence does not favor either side.",
+  "would_change": "For a buy: the $566-589 area holds and the price closes back above about $614, showing the short-term decline has ended. For a short: a close below $545, just under the 200-day average, or news that holiday sales are falling short of the company's guidance.",
+  "update": {
+   "at": "2026-12-30T11:16:12-05:00",
+   "text": "The stock fell below $595, a support level that had held on three dips this month. We found no company news behind the drop."
+  }
+ },
+ {
+  "ticker": "VRDN",
+  "name": "Viridian Therapeutics, Inc.",
+  "decision": "Hold",
+  "price": 39.3,
+  "at": "2026-12-30T11:17:16-05:00",
+  "reason": "The price slipped to about $39.42, inside the $37.90-$39.50 area where the chart would favor buying, but a better price alone is not enough for a call. Only the chart favors a buy: the news check found nothing new, though one news source was unavailable, and the company's finances are balanced between a strong first quarter of Lumvoa sales ($24.7M) and a price of roughly 44 times those sales annualized. Momentum has been cooling after the stock roughly doubled in 60 days.",
+  "would_change": "Company news that adds to the case, such as strong Q4 Lumvoa sales or the FDA accepting the elegrobart application, while the uptrend holds would favor a buy. A close below $37.30 would break the December lows and weaken the chart case.",
+  "update": {
+   "at": "2026-12-29T01:19:25-05:00",
+   "text": "A new fundamentals report, built from the company's own filings, is neutral. It adds one caution: receivables of $29.8M exceed Lumvoa's whole first quarter of sales, so some of those sales may be distributors stocking up rather than patient demand."
+  }
+ },
+ {
+  "ticker": "REPL",
+  "name": "Replimune Group, Inc.",
+  "decision": "Hold",
+  "price": 22.5,
+  "at": "2026-12-30T11:14:47-05:00",
+  "reason": "The price slipped about 5% to $22.77, into the top of the $20.90-22.80 zone where the chart would favor buying, but a lower price alone is not enough for a call. The chart is still the only one of the three reports that favors a buy, and only mildly. No company news was found to explain the drop. Early ordering for its melanoma therapy is encouraging, but no product sales have been reported yet, and an enterprise value of about $2.4 billion at $23.24 a share already assumed a large launch.",
+  "would_change": "Toward a buy: strong first sales figures, possibly around the January 11 conference or the February 3 earnings, or a close above $24.64 on heavy volume. Toward a short: a close below $20.00 together with weak first sales or another share sale.",
+  "update": {
+   "at": "2026-12-29T01:24:32-05:00",
+   "text": "A fresh look at the company's own filings moved the fundamentals to neutral: good early uptake is offset by the price and the chance of another share sale. That leaves the chart as the only support for a buy."
+  }
+ },
+ {
+  "ticker": "NTAP",
+  "name": "NetApp, Inc.",
+  "decision": "Hold",
+  "price": 206.26,
+  "at": "2026-12-30T11:14:01-05:00",
+  "reason": "The price rose into resistance at $206-212 and we found no news that explains the move. That is no reason to short: the trend is up, October-quarter revenue rose 35%, and NetApp raised its fiscal 2027 revenue guidance on 1 December. It is not a buy here either, because the December high of $208 is just overhead and a buy at this price starts at only 50% on past prices, short of the 55% a call needs. Gross margin fell to 66% from 72%, and part of the growth comes from higher memory prices that could reverse.",
+  "would_change": "A close above $214 on heavy volume would clear the resistance and make a buy worth testing again, as would a dip to $183.50-190 that holds. A close below $179, or news of falling memory prices or weaker guidance, would open the case for a short.",
+  "update": null
+ },
+ {
+  "ticker": "MU",
+  "name": "Micron Technology, Inc.",
+  "decision": "Hold",
+  "price": 701.49,
+  "at": "2026-12-30T11:12:27-05:00",
+  "reason": "The price has slipped to the top of the buy zone ($654-705), but a better price alone does not make a buy. Micron's results are strong and the stock is cheap on trailing earnings, while the chart is neutral at best and the December 28 news on Chinese rival CXMT and export controls is still a mild negative. The stock is below its 20-day, 50-day and 200-day averages, the chip sector is in a downtrend, and nothing yet shows buyers defending this zone.",
+  "would_change": "For a buy: the price holds the $654-705 zone and turns back above the 20-day average near $750, or news that eases the China worries. For a short: a close below $648, or evidence that memory prices are falling.",
+  "update": {
+   "at": "2026-12-29T18:58:20-05:00",
+   "text": "The stock fell 4.5% to $712.35 on December 29, breaking support near $725 and its 20-day average. It now sits just above the $654-705 support area, but nothing yet shows the fall is ending."
+  }
+ },
+ {
+  "ticker": "META",
+  "name": "Meta Platforms, Inc.",
+  "decision": "Hold",
+  "price": 708.26,
+  "at": "2026-12-30T11:10:57-05:00",
+  "reason": "The pullback to about $709 reached the 688-712 buy zone, but a better price alone does not make a call. The chart is the only evidence in favor: the stock is still in an uptrend, though momentum is fading. Against it, Q3 free cash flow was -$2.1B and Meta's own guidance implies Q4 operating income roughly flat on a year earlier. No new event was found behind the drop, and earnings are expected around January 27.",
+  "would_change": "For a buy: Q4 results around January 27 showing margins and free cash flow recovering, or clearly positive company news while the price holds above 680. For a short: a close below 680 that breaks the uptrend, with fundamentals still weak.",
+  "update": {
+   "at": "2026-12-29T00:06:41-05:00",
+   "text": "A new review based only on Meta's own results and guidance now rates the stock expensive rather than fairly valued, because heavy AI spending has not yet lifted margins or free cash flow."
+  }
+ },
+ {
+  "ticker": "LRCX",
+  "name": "Lam Research Corporation",
+  "decision": "Hold",
+  "price": 176.53,
+  "at": "2026-12-30T11:09:21-05:00",
+  "reason": "The price fell to about 176.6, inside the 171-177.5 zone where a buy could make sense, but only the business supports one: September-quarter revenue rose 54% and the company guides to about 61% growth in the December quarter. The chart is still in a downtrend and has not confirmed a bottom at the two lows near 171, and the new US export law still hangs over China sales, 35% of revenue. A short here would sit just above that support, and on past prices neither shorting now nor waiting for a bounce to 200 started at the 55% a call needs.",
+  "would_change": "For a buy: the lows near 171 hold and the price closes back above its 20-day average near 188.5, or the export rules prove narrower than feared. For a short: a close below the 52-week low of 169.98, or Chinese retaliation or a guidance cut that hits Lam directly.",
+  "update": {
+   "at": "2026-12-29T07:34:22-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "GOOG",
+  "name": "Alphabet Inc.",
+  "decision": "Hold",
+  "price": 278.13,
+  "at": "2026-12-30T11:07:25-05:00",
+  "reason": "The price fell into the 271.60-279.07 buy zone, but the zone alone is not a reason to buy: GOOG is in a downtrend, below its 50-day (287.13) and 200-day (330.71) averages, and the chart, the company's results and the news all point mildly down. Free cash flow was -$9.1 billion in the third quarter and operating income has been flat for three quarters, against revenue growth of 24.7%. A short is not strong enough either: support at 271.60 and 266.91 is close below, and short plans tested from today's price and from 287 did not reach the confidence a call needs.",
+  "would_change": "For a buy: a close back above the 50-day average near 287 and then above 292.66, or company guidance showing capital spending is under control. For a short: a close below 266.90, or confirmation that Gemini model weights were taken. Earnings on February 3 should bring the 2027 capital spending figure.",
+  "update": {
+   "at": "2026-12-29T18:50:35-05:00",
+   "text": "Alphabet disclosed on December 29 that an intruder copied code from versions of two released Gemini 4 models on December 24-25. It reports no sign of access to customer, user or training data and says operations are normal, so we count it as a small negative."
+  }
+ },
+ {
   "ticker": "NOW",
   "name": "ServiceNow, Inc.",
   "decision": "Hold",
@@ -156,42 +257,6 @@
   }
  },
  {
-  "ticker": "MU",
-  "name": "Micron Technology, Inc.",
-  "decision": "Hold",
-  "price": 712.35,
-  "at": "2026-12-29T18:58:20-05:00",
-  "reason": "The evidence does not line up on either side. Micron's results are strong and the stock costs about 6 times trailing earnings, but growth is slowing and profits rest mainly on memory prices that could reverse. The chart is neutral at best: the stock is below its 20-day, 50-day and 200-day averages and the chip sector is in a downtrend. The December 28 news on Chinese rival CXMT and export controls is still a mild negative.",
-  "would_change": "For a buy: the price holds the $654-705 area and turns up, or closes back above the 50-day average near $769. For a short: a close below $648, or company news that memory prices or customer commitments are weakening.",
-  "update": {
-   "at": "2026-12-29T18:58:20-05:00",
-   "text": "The stock fell 4.5% to $712.35 on December 29, breaking support near $725 and its 20-day average. It now sits just above the $654-705 support area, but nothing yet shows the fall is ending."
-  }
- },
- {
-  "ticker": "GOOG",
-  "name": "Alphabet Inc.",
-  "decision": "Hold",
-  "price": 281.76,
-  "at": "2026-12-29T18:50:35-05:00",
-  "reason": "The chart, the company's results and the news all point mildly down, but none strongly. GOOG is in a downtrend at 281.75, below its 50-day (287.13) and 200-day (330.71) averages, and free cash flow was -$9.1 billion in the third quarter while operating income has been flat for three quarters. Against that, revenue grew 24.7%, the market is in an uptrend, and support at 271.60 and 266.91 is close below. Short plans tested from today's price and from 287 and 291 did not reach the confidence a call needs.",
-  "would_change": "For a short: a rebound into 292-299 that fails, a close below 266.90, or evidence that the Gemini breach went further than disclosed. For a buy: a close above 301.40, or 2027 capital spending guidance on the February 3 earnings call that lets free cash flow recover.",
-  "update": {
-   "at": "2026-12-29T18:50:35-05:00",
-   "text": "Alphabet disclosed on December 29 that an intruder copied code from versions of two released Gemini 4 models on December 24-25. It reports no sign of access to customer, user or training data and says operations are normal, so we count it as a small negative."
-  }
- },
- {
-  "ticker": "ULTA",
-  "name": "Ulta Beauty, Inc.",
-  "decision": "Hold",
-  "price": 607.99,
-  "at": "2026-12-29T19:49:23-05:00",
-  "reason": "The business and the chart still point in opposite directions, and there is no important news to settle it. Third-quarter sales rose 7.8% and earnings per share 14.8%, but the company guides to sales growth of only about 5% in the holiday quarter. At $608 the stock is below its 20-day and 50-day averages ($631 and $635) and has trailed its sector fund XLY by 5 points over 20 days, though support at $595 has held on three dips this month.",
-  "would_change": "For a buy: a close above $650, which would clear both averages and the December 18 high, or a dip to $566-589 that holds. For a short: a close below $595 together with company news that weakens the holiday quarter. The next earnings report is due March 11.",
-  "update": null
- },
- {
   "ticker": "TSLA",
   "name": "Tesla, Inc.",
   "decision": "Hold",
@@ -199,16 +264,6 @@
   "at": "2026-12-29T19:48:22-05:00",
   "reason": "The evidence leans mildly negative: third-quarter operating income fell 56% on flat revenue, the shares cost about 425 times trailing earnings, US regulators have widened a door-handle safety probe to about 3.7 million vehicles, and the stock has trailed its sector fund by 5.8 points over 20 days. That is not enough for a short. At about $384 the price is in the middle of its range, almost exactly on its 50-day average, and on past prices a short now or after a rise to $404 starts at even odds, short of the 55% a call needs. Fourth-quarter deliveries, not yet published, could move the price either way.",
   "would_change": "For a short: a close below the 200-day average near $379 with weak fourth-quarter deliveries, or a door-handle recall that needs new hardware. For a buy: a close above $431, or a pullback to $344-358 that holds, with deliveries growing again and operating margin recovering.",
-  "update": null
- },
- {
-  "ticker": "NTAP",
-  "name": "NetApp, Inc.",
-  "decision": "Hold",
-  "price": 201.57,
-  "at": "2026-12-29T19:45:20-05:00",
-  "reason": "The chart and the business are both mildly positive, but no price plan has good enough odds. October-quarter revenue rose 35% and NetApp raised its fiscal 2027 revenue guidance, yet at $201.59 the stock sits just under resistance at $206-212, too close for a buy now. Waiting for a dip to $189.50 starts at 51% on past prices, and the evidence does not lift that to the 55% a call needs: gross margin fell to 66% from 72%, and part of the growth comes from higher memory prices that could reverse.",
-  "would_change": "A close above $214 on heavy volume, which would clear the resistance, or a pullback to $183.50-190 that holds, together with new evidence that growth is lasting. A close below $179 would undo the December breakout and end the positive view of the chart.",
   "update": null
  },
  {
@@ -264,19 +319,6 @@
   }
  },
  {
-  "ticker": "LRCX",
-  "name": "Lam Research Corporation",
-  "decision": "Hold",
-  "price": 181.32,
-  "at": "2026-12-29T19:34:16-05:00",
-  "reason": "The chart and the news both lean negative: the stock is below its 50-day and 200-day averages and has lagged the chip fund SMH by 18.4 points over 60 days, and the new US export law puts an unknown part of Lam's China sales, 35% of revenue, at risk. Against a short, September-quarter revenue rose 54% and the company guides to about 61% growth in the December quarter. At 181.22 a short has only about 10 points to support near 171 but needs a stop about 20 points away, above 200. Waiting to short a bounce to 200 started at even odds on past prices, short of the 55% a call needs.",
-  "would_change": "A close below 169.98, the 52-week low, would open the way for a short, as would a failed bounce into 200-209. A close above 214.39 would break the pattern of lower highs and favour a buy. The Commerce Department's list of covered tools and the January 27 earnings report could also settle it either way.",
-  "update": {
-   "at": "2026-12-29T07:34:22-05:00",
-   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
   "ticker": "SFM",
   "name": "Sprouts Farmers Market, Inc.",
   "decision": "Hold",
@@ -300,19 +342,6 @@
   "update": null
  },
  {
-  "ticker": "REPL",
-  "name": "Replimune Group, Inc.",
-  "decision": "Hold",
-  "price": 23.95,
-  "at": "2026-12-29T19:21:26-05:00",
-  "reason": "Only the chart favors a buy, and only mildly: the stock is above its rising 50-day average, but the latest rally stalled again near $24.60 on light volume. The news holds nothing that matters for the stock. Early ordering for its melanoma therapy is encouraging, but no product sales have been reported yet, and an enterprise value of about $2.4 billion already assumes a large launch. One mild signal out of three is not enough for a call.",
-  "would_change": "Toward a buy: strong first sales figures, possibly around the January 11 conference or February 3 earnings, or a close above $24.64 or a dip to $20.90-22.80 that holds, backed by good news on the launch. Toward a short: a close below $20.00 together with weak first sales or another share sale.",
-  "update": {
-   "at": "2026-12-29T01:24:32-05:00",
-   "text": "A fresh look at the company's own filings moved the fundamentals to neutral: good early uptake is offset by the price and the chance of another share sale. That leaves the chart as the only support for a buy."
-  }
- },
- {
   "ticker": "BATRK",
   "name": "Atlanta Braves Holdings, Inc.",
   "decision": "Hold",
@@ -323,19 +352,6 @@
   "update": {
    "at": "2026-12-29T01:22:10-05:00",
    "text": "A new review of the company's own filings shows its operations used $65.5M of cash in the first nine months of 2026, and adjusted operating profit before depreciation fell to $34.8M from $104.3M. Management says part of the cash shortfall is timing. The decision is still HOLD."
-  }
- },
- {
-  "ticker": "VRDN",
-  "name": "Viridian Therapeutics, Inc.",
-  "decision": "Hold",
-  "price": 40.4,
-  "at": "2026-12-29T19:19:01-05:00",
-  "reason": "Only the chart favors a buy, and nothing clearly favors a short. The stock is in an uptrend and has beaten the biotech fund by 11.2 points over 20 days, but momentum is cooling and at $40.40 it sits about a dollar below the $41.44 resistance after a 108% gain in 60 days. Lumvoa brought in $24.7M in its first quarter and the company holds $955.2M of cash and securities, but the price is already about 44 times annualized Q3 product sales. There was no company news that changes its value.",
-  "would_change": "For a buy: evidence that Lumvoa sales are still growing quickly, such as strong Q4 results (next report expected February 25, 2027), with the uptrend intact. A close above $43.00 would strengthen the chart. For a short: a close below $37.30 together with weak Lumvoa sales or a setback to the planned elegrobart application.",
-  "update": {
-   "at": "2026-12-29T01:19:25-05:00",
-   "text": "A new fundamentals report, built from the company's own filings, is neutral. It adds one caution: receivables of $29.8M exceed Lumvoa's whole first quarter of sales, so some of those sales may be distributors stocking up rather than patient demand."
   }
  },
  {
@@ -466,19 +482,6 @@
   "update": {
    "at": "2026-12-29T00:16:14-05:00",
    "text": "A new review of the company's own results shows profit is not yet turning into cash: Q3 operating cash flow was -$13.6M despite $28.9M of net income. Growth is also narrow, with infrastructure sales up 210% and everything else up only about 8%."
-  }
- },
- {
-  "ticker": "META",
-  "name": "Meta Platforms, Inc.",
-  "decision": "Hold",
-  "price": 721.95,
-  "at": "2026-12-29T18:56:49-05:00",
-  "reason": "The evidence still points both ways, so there is no call. The stock is in an uptrend, but at $722 it sits between the 688-712 buy zone and the 744-779 sell zone, and momentum is fading. Against the trend, revenue growth slowed to 26% in Q3, free cash flow was -$2.1B, and Meta's own guidance implies Q4 operating income roughly flat on a year earlier. The news is neutral, and earnings are expected around January 27.",
-  "would_change": "For a buy: a pullback that holds the 688-712 zone, together with company results or guidance showing AI spending is lifting margins and cash flow. For a short: a close below 680 that breaks the uptrend while cash flow stays weak. The late January results and the company's 2027 spending plans could settle it either way.",
-  "update": {
-   "at": "2026-12-29T00:06:41-05:00",
-   "text": "A new review based only on Meta's own results and guidance now rates the stock expensive rather than fairly valued, because heavy AI spending has not yet lifted margins or free cash flow."
   }
  },
  {
