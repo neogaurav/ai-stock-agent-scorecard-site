@@ -169,6 +169,55 @@
   }
  },
  {
+  "ticker": "SFM",
+  "name": "Sprouts Farmers Market, Inc.",
+  "decision": "Hold",
+  "price": 48.35,
+  "at": "2026-12-29T19:23:56-05:00",
+  "reason": "The business and the chart both still point down: sales at existing stores fell 0.9% last quarter, the company cut its 2026 profit outlook, and the stock is below its 50-day and 200-day averages. But a short from $48.38 runs into support between $47.20 and $45.20, and past trades of that shape start at even odds. Waiting to short a bounce to about $51.80 starts slightly lower, at 48%. There was no meaningful company news today to lift either to the 55% a call needs, and at about 10 times the company's own 2026 earnings guidance some of the bad news is already in the price.",
+  "would_change": "Toward a short: a rally into $51.50-53.50 that fails, or a close below $45.00. Toward a buy: a close above $54.00, or guidance with the February 17 results that points to store traffic recovering.",
+  "update": {
+   "at": "2026-12-29T01:30:27-05:00",
+   "text": "The review of the business was redone using only Sprouts' own results and guidance. It still points down: the outlook implies fourth-quarter operating profit of about half last year's."
+  }
+ },
+ {
+  "ticker": "ENPH",
+  "name": "Enphase Energy, Inc.",
+  "decision": "Hold",
+  "price": 22.11,
+  "at": "2026-12-29T19:22:44-05:00",
+  "reason": "The company's results and the chart both lean toward a short: revenue fell 28.5% last quarter, guidance for this quarter points to a drop of about 30%, and the price is below its 50-day and 200-day averages. But shorting at $22.12 with a target of $19.60 and a stop at $25.40 risks more than it could gain. Waiting to short near $24.00 starts at only 51% odds on past prices, short of the 55% a call needs. There is no fresh news to justify adding the difference, and with about a quarter of the tradable shares already sold short, a good report on February 2 could push the price up sharply.",
+  "would_change": "Toward a short: a rally into $22.90-24.50 that clearly fails, or a close below $19.00. Toward a buy: a close above $25.30, or February 2 earnings showing US demand has stopped falling.",
+  "update": null
+ },
+ {
+  "ticker": "REPL",
+  "name": "Replimune Group, Inc.",
+  "decision": "Hold",
+  "price": 23.95,
+  "at": "2026-12-29T19:21:26-05:00",
+  "reason": "Only the chart favors a buy, and only mildly: the stock is above its rising 50-day average, but the latest rally stalled again near $24.60 on light volume. The news holds nothing that matters for the stock. Early ordering for its melanoma therapy is encouraging, but no product sales have been reported yet, and an enterprise value of about $2.4 billion already assumes a large launch. One mild signal out of three is not enough for a call.",
+  "would_change": "Toward a buy: strong first sales figures, possibly around the January 11 conference or February 3 earnings, or a close above $24.64 or a dip to $20.90-22.80 that holds, backed by good news on the launch. Toward a short: a close below $20.00 together with weak first sales or another share sale.",
+  "update": {
+   "at": "2026-12-29T01:24:32-05:00",
+   "text": "A fresh look at the company's own filings moved the fundamentals to neutral: good early uptake is offset by the price and the chance of another share sale. That leaves the chart as the only support for a buy."
+  }
+ },
+ {
+  "ticker": "BATRK",
+  "name": "Atlanta Braves Holdings, Inc.",
+  "decision": "Hold",
+  "price": 59.71,
+  "at": "2026-12-29T19:19:58-05:00",
+  "reason": "The chart and the business still point in opposite directions, and no company news settles it. The price is in an uptrend and set a 52-week high of 59.71, but on volume about 0.7 times average and roughly 2.3 average daily ranges above its 20-day average. In Q3, revenue rose 4% while operating income fell 78% to $8.7M, and $333M of debt is classed as current against $122M of cash. The baseball lockout that began December 2 puts the March 24 opening day at risk, and the current state of the talks is not confirmed.",
+  "would_change": "For a buy: a confirmed labor deal that protects opening day, ideally with the price holding above 55.10 on a pullback to 56.80-57.80. For a short: a close below 55.10 together with news that the season will start late, or another quarter of falling operating profit.",
+  "update": {
+   "at": "2026-12-29T01:22:10-05:00",
+   "text": "A new review of the company's own filings shows its operations used $65.5M of cash in the first nine months of 2026, and adjusted operating profit before depreciation fell to $34.8M from $104.3M. Management says part of the cash shortfall is timing. The decision is still HOLD."
+  }
+ },
+ {
   "ticker": "VRDN",
   "name": "Viridian Therapeutics, Inc.",
   "decision": "Hold",
@@ -608,54 +657,5 @@
    "at": "2026-12-29T01:40:31-05:00",
    "text": "The fundamental report was redone using only the company's own filings and guidance. It still finds strong finances and faster growth, at a price that is fair rather than cheap."
   }
- },
- {
-  "ticker": "SFM",
-  "name": "Sprouts Farmers Market, Inc.",
-  "decision": "Hold",
-  "price": 49.36,
-  "at": "2026-12-29T01:30:27-05:00",
-  "reason": "The business and the chart both point down: sales at existing stores fell 0.9% last quarter, the company cut its 2026 profit outlook to about $605M from $675-685M, and the stock is below its 50-day and 200-day averages. But at $49.36 it sits in the middle of a $45-54 range, so a short from here has support at $45-47 in the way before it earns as much as it risks. Shorting a bounce to about $51.80 offers better levels, but past trades of that shape start at 48-50% odds, and nothing new in the evidence lifts that to the 55% a call needs. At about 10 times the company's own 2026 earnings guidance, some of the bad news is already in the price.",
-  "would_change": "Toward a short: a rally into $51.70-53.90 that fails, or a close below $45.00. Toward a buy: a close above $54.00, or 2027 guidance on February 17 that shows store traffic recovering and margins holding after the January price cuts.",
-  "update": {
-   "at": "2026-12-29T01:30:27-05:00",
-   "text": "The review of the business was redone using only Sprouts' own results and guidance. It still points down: the outlook implies fourth-quarter operating profit of about half last year's."
-  }
- },
- {
-  "ticker": "REPL",
-  "name": "Replimune Group, Inc.",
-  "decision": "Hold",
-  "price": 23.25,
-  "at": "2026-12-29T01:24:32-05:00",
-  "reason": "Only the chart favors a buy, and only mildly: the stock is above its rising 50-day average, but momentum has faded since the December 7 high and rallies have stalled near $24.60. Early ordering for its melanoma therapy is encouraging, but no product sales have been reported yet, and an enterprise value of about $2.4 billion already assumes a large launch. The company used about $245 million of cash in its operations over twelve months, so another share sale is possible. There is no fresh news to tip the balance.",
-  "would_change": "Toward a buy: strong first product sales, possibly with the February 3 earnings, or a close above $24.64 or a pullback to $20.70-22.30 that holds, backed by good news on the launch. Toward a short: a close below $20.00 together with weak first sales or a new share sale.",
-  "update": {
-   "at": "2026-12-29T01:24:32-05:00",
-   "text": "A fresh look at the company's own filings moved the fundamentals to neutral: good early uptake is offset by the price and the chance of another share sale. That leaves the chart as the only support for a buy."
-  }
- },
- {
-  "ticker": "BATRK",
-  "name": "Atlanta Braves Holdings, Inc.",
-  "decision": "Hold",
-  "price": 59.13,
-  "at": "2026-12-29T01:22:10-05:00",
-  "reason": "The chart and the business point in opposite directions, and there was no new company news to settle it. The price is in an uptrend near its 52-week high of 59.60, but that high came on lighter volume and the stock is about two average daily ranges above its 20-day average. In Q3, revenue rose 4% while operating income fell 78% to $8.7M, and $333M of debt is classed as current against $122M of cash. Baseball's lockout, which began December 2, puts the March 24 opening day at risk; the current state of the talks could not be confirmed.",
-  "would_change": "For a buy: a labor deal that protects opening day, with the price holding above 55.10. For a short: a close below 55.10, or news that regular-season games will be lost.",
-  "update": {
-   "at": "2026-12-29T01:22:10-05:00",
-   "text": "A new review of the company's own filings shows its operations used $65.5M of cash in the first nine months of 2026, and adjusted operating profit before depreciation fell to $34.8M from $104.3M. Management says part of the cash shortfall is timing. The decision is still HOLD."
-  }
- },
- {
-  "ticker": "ENPH",
-  "name": "Enphase Energy, Inc.",
-  "decision": "Hold",
-  "price": 22.46,
-  "at": "2026-12-29T01:27:40-05:00",
-  "reason": "The company's results and the chart both lean toward a short: revenue fell 28.5% last quarter, guidance for this quarter points to a drop of about 30%, and the price is below its 50-day and 200-day averages. But shorting at $22.45 with a stop at $25.40 and a target of $19.60 risks slightly more than it could gain, and waiting to short at $24.00 started at only 51-52% odds on past prices, short of the 55% a call needs. Nothing in the evidence justifies adding the difference: short-term momentum is improving, cost cuts start next quarter, and about a quarter of the tradable shares are already sold short, so good news at the February 2 earnings could push the price up sharply.",
-  "would_change": "Toward a short: a rally into $22.90-24.70 that fails, or a close below $19.00. Toward a buy: a close above $25.30, or February 2 earnings showing US demand has stopped falling.",
-  "update": null
  }
 ]
