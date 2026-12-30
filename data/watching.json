@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "BB",
+  "name": "BlackBerry Limited",
+  "decision": "Hold",
+  "price": 14.48,
+  "at": "2026-12-30T18:36:54-05:00",
+  "reason": "The evidence is still split. BB broke above 13.62 to a new 52-week high on more than twice its average volume, but it is up 44% in 20 days with RSI near 79. No company announcement was found behind the jump; press reports tie it to a rally in cybersecurity stocks. The company's own Q4 revenue guidance of $155-163M implies growth between -1% and +4%, while the stock costs about 13 times sales, so neither a buy nor a short has enough support.",
+  "would_change": "For a buy: a pullback that holds 13.05-13.65, together with company news such as new QNX orders or higher guidance. For a short: a close below 12.60, which would mean the breakout failed, together with weak company news.",
+  "update": {
+   "at": "2026-12-30T18:36:54-05:00",
+   "text": "BB jumped 11.7% on December 30 to 14.46, breaking the 13.62 resistance that had capped it since December 18. Press reports credit a rally in cybersecurity stocks after Google disclosed a theft of Gemini code, not news from BlackBerry itself."
+  }
+ },
+ {
   "ticker": "PANW",
   "name": "Palo Alto Networks, Inc.",
   "decision": "Hold",
@@ -23,6 +36,55 @@
   "update": {
    "at": "2026-12-30T11:16:12-05:00",
    "text": "The stock fell below $595, a support level that had held on three dips this month. We found no company news behind the drop."
+  }
+ },
+ {
+  "ticker": "CLS",
+  "name": "Celestica Inc.",
+  "decision": "Hold",
+  "price": 225.67,
+  "at": "2026-12-30T18:39:06-05:00",
+  "reason": "The evidence is still split, so there is no call. Q3 revenue rose 83% and the shares cost about 10.5 times the company's own 2027 adjusted EPS target, but three customers supply 66% of revenue and the 2026 free cash flow outlook was cut to $460M from $600M. The chart leans the other way: at $225.45 the stock is below its 50-day ($232.76) and 200-day ($318.66) averages, and a push to $237.39 on December 30 failed. News is neutral, and earnings are due on January 27.",
+  "would_change": "For a buy: a close above $255, or January 27 results that support the 2027 outlook and show better cash flow. For a short: a close below $200 together with a cut to guidance or the loss of business at a major customer.",
+  "update": null
+ },
+ {
+  "ticker": "BE",
+  "name": "Bloom Energy Corporation",
+  "decision": "Hold",
+  "price": 210.39,
+  "at": "2026-12-30T18:38:03-05:00",
+  "reason": "Only one of the three reports points anywhere, and only mildly, so there is no call. The company's results are mildly negative for the stock at this price: Q3 revenue grew 138%, but free cash flow was about -$181M and the shares cost about 65 times the midpoint of the company's own 2026 adjusted earnings guidance. The chart is now neutral: at 210.36 the price is above its 20 and 50-day averages (202.75 and 196.59) but below the 200-day at 229.34, and it has trailed the industrials fund by 6.5 points over 20 days. The latest news adds nothing new, and SpaceX's reported fuel cell plan still has no confirmed order.",
+  "would_change": "For a buy: a close above 241.37, or a pullback that holds the 195-202.75 zone along with a confirmed large order. For a short: a close below 189, or a rally into 228-237 that fails. Fourth-quarter results, expected around February 4, with the backlog figure and any 2027 guidance could settle it either way.",
+  "update": {
+   "at": "2026-12-28T23:11:56-05:00",
+   "text": "A new review of the company's own filings and guidance rates the fundamentals mildly negative: guidance implies fourth-quarter revenue growth of roughly 73-99%, down from 138% in the third quarter. The decision is unchanged."
+  }
+ },
+ {
+  "ticker": "AVGO",
+  "name": "Broadcom Inc.",
+  "decision": "Hold",
+  "price": 393.41,
+  "at": "2026-12-30T18:35:22-05:00",
+  "reason": "Results and the chart both favor the buy side: fiscal Q4 revenue rose 97%, the company guides to about +100% for Q1, and the price is above its 50-day and 200-day averages. But at 394 momentum is fading after rallies stalled at 403-406, and the semiconductor fund SMH is down 31% over 60 days. Similar setups on past prices gave a buy only about even odds, whether entering now or waiting for a dip to 380, and the latest news adds nothing to that. Accelerating growth and a price above its main averages also rule out a short.",
+  "would_change": "A close above 406 on above-average volume, or a dip into 366-380 that holds while SMH stops falling, would make a buy worth testing again. A close below 351, or a cut to the company's $125B fiscal 2027 AI revenue guidance, would end the case for buying.",
+  "update": {
+   "at": "2026-12-28T23:05:42-05:00",
+   "text": "A new fundamentals report, built only on Broadcom's own results and guidance, is mildly positive for the stock: growth is accelerating, but adjusted gross margin fell to 72.6% from 77.9% a year earlier. Two of three reports now favor the buy side, though the odds are still too close to even for a call."
+  }
+ },
+ {
+  "ticker": "APP",
+  "name": "AppLovin Corporation",
+  "decision": "Hold",
+  "price": 495.13,
+  "at": "2026-12-30T18:33:49-05:00",
+  "reason": "Q3 revenue rose 55% with a 78% operating margin and the price is above its 20, 50 and 200-day averages, but both signals are only mildly positive and there is no fresh news. At $495 the reward up to resistance at 509-531 is smaller than the risk down to the 426 swing low. Waiting for $460 improves the levels, but similar setups in the past showed almost no edge, and momentum is fading. Growth is also slowing: the company's own Q4 guidance implies about 43-44%.",
+  "would_change": "A pullback to 447-463 that holds and turns up, or a close above 532 on strong volume, would make a buy worth another look. A close below 426 would break the uptrend. Q4 results on February 10 could change the view on growth either way.",
+  "update": {
+   "at": "2026-12-28T23:01:33-05:00",
+   "text": "The fundamentals were redone using only AppLovin's own results and guidance, and they now read as mildly positive: trailing free cash flow is about $4.9 billion, and the shares trade at about 34 times trailing earnings. That makes two mildly positive reports instead of one, but still not a strong enough case to buy."
   }
  },
  {
@@ -609,65 +671,6 @@
   "update": {
    "at": "2026-12-28T23:20:52-05:00",
    "text": "The fundamentals were redone using only Coherent's own results and guidance, and they come out mildly positive. President Trump said on December 27 he will not sign the export bill, so it becomes law without his signature on January 2."
-  }
- },
- {
-  "ticker": "CLS",
-  "name": "Celestica Inc.",
-  "decision": "Hold",
-  "price": 228.76,
-  "at": "2026-12-29T18:39:56-05:00",
-  "reason": "The evidence is still split, so there is no call. Q3 revenue rose 83% and the shares cost about 10.6 times the company's own 2027 adjusted EPS target, but three customers supply 66% of revenue and the 2026 free cash flow outlook was cut to $460M from $600M. The chart leans the other way: at $228.64 the stock is below its 50-day ($234.26) and 200-day ($318.88) averages. News is neutral, and earnings are due on January 27.",
-  "would_change": "A close above $255, which would clear the December highs and disprove the downtrend, would favor a buy. A close below $200 would break the mid-December lows and favor a short. The January 27 results could also settle it, above all cash flow and progress toward the 2027 target.",
-  "update": null
- },
- {
-  "ticker": "BE",
-  "name": "Bloom Energy Corporation",
-  "decision": "Hold",
-  "price": 208.47,
-  "at": "2026-12-29T18:38:50-05:00",
-  "reason": "The evidence still points in different directions, so there is no call. The chart is mildly positive: at 208.51 the price is above its 20 and 50-day averages (203.59 and 196.91), but below the 200-day at 229.06, and it sits between the 195-203.60 buy zone and the 228-237 sell zone. The company's results are mildly negative for the stock at this price: Q3 revenue grew 138%, but free cash flow was about -$181M and the shares cost about 64 times the midpoint of the company's own 2026 adjusted earnings guidance. The latest news adds nothing that changes the company's value.",
-  "would_change": "For a buy: a close above 241.37, or a signed large customer contract. For a short: a close below 189, which would break the recovery. Fourth-quarter results, expected in early February, with the backlog figure and any 2027 guidance, could settle it either way.",
-  "update": {
-   "at": "2026-12-28T23:11:56-05:00",
-   "text": "A new review of the company's own filings and guidance rates the fundamentals mildly negative: guidance implies fourth-quarter revenue growth of roughly 73-99%, down from 138% in the third quarter. The decision is unchanged."
-  }
- },
- {
-  "ticker": "BB",
-  "name": "BlackBerry Limited",
-  "decision": "Hold",
-  "price": 12.96,
-  "at": "2026-12-29T18:37:37-05:00",
-  "reason": "The evidence is still split. BB is in an uptrend above its 50-day and 200-day averages, but at 12.95 it is up about 36% in 20 days, with RSI near 71 and resistance close above at 13.62. The company's own Q4 revenue guidance of $155-163M implies growth between -1% and +4%, while the stock costs about 12 times sales. News is neutral: the CEO's proposed sale of another 100,000 shares is too small to matter, so neither a buy nor a short has enough support.",
-  "would_change": "For a buy: a pullback to 11.50-11.85 that holds above 11.20, or a close above 14.05, along with company news that improves the growth outlook. For a short: a close below 11.20, or news that QNX growth is slowing more than guided.",
-  "update": null
- },
- {
-  "ticker": "AVGO",
-  "name": "Broadcom Inc.",
-  "decision": "Hold",
-  "price": 398.09,
-  "at": "2026-12-29T18:36:15-05:00",
-  "reason": "Results and the chart both favor the buy side: fiscal Q4 revenue rose 97%, the company guides to about +100% for Q1, and the price is above its 50-day and 200-day averages. But at 398 the stock has stalled three times between 403 and 406 on light volume, and the semiconductor fund SMH is down 29% over 60 days. Similar setups on past prices gave a buy only about even odds, whether entering now or waiting for a dip to 380, and the latest news adds nothing to that. Accelerating growth and a rising chart also rule out a short.",
-  "would_change": "A close above 425 on strong volume, or a pullback to 365-380 that holds while the semiconductor fund stops falling, would make a buy worth testing again. A close below 351 would end the case for a buy, and a cut to the company's AI revenue guidance would open the case for a short.",
-  "update": {
-   "at": "2026-12-28T23:05:42-05:00",
-   "text": "A new fundamentals report, built only on Broadcom's own results and guidance, is mildly positive for the stock: growth is accelerating, but adjusted gross margin fell to 72.6% from 77.9% a year earlier. Two of three reports now favor the buy side, though the odds are still too close to even for a call."
-  }
- },
- {
-  "ticker": "APP",
-  "name": "AppLovin Corporation",
-  "decision": "Hold",
-  "price": 494.13,
-  "at": "2026-12-29T18:34:32-05:00",
-  "reason": "Q3 revenue rose 55% with a 78% operating margin and the price is above its 20, 50 and 200-day averages, but both signals are only mildly positive and the news is neutral. At $494 the reward up to resistance at 509-526 is smaller than the risk down to support near 447. Waiting for $460 improves the levels, but similar setups in the past showed almost no edge. Growth is also slowing: the company's own Q4 guidance implies about 43-44%.",
-  "would_change": "A close above $527 that holds, or a dip to $447-463 that steadies together with new positive evidence, would make a buy worth considering. A close below $426 would break the uptrend. Q4 results on February 10 are the next big test.",
-  "update": {
-   "at": "2026-12-28T23:01:33-05:00",
-   "text": "The fundamentals were redone using only AppLovin's own results and guidance, and they now read as mildly positive: trailing free cash flow is about $4.9 billion, and the shares trade at about 34 times trailing earnings. That makes two mildly positive reports instead of one, but still not a strong enough case to buy."
   }
  }
 ]
