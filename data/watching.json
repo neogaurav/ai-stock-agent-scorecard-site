@@ -1,5 +1,57 @@
 [
  {
+  "ticker": "NOW",
+  "name": "ServiceNow, Inc.",
+  "decision": "Hold",
+  "price": 81.93,
+  "at": "2026-12-30T10:11:24-05:00",
+  "reason": "The bounce to about 81.85 reached the zone where a short could make sense, but the odds are still not good enough. The stock is in a clear downtrend, and the company guides growth in contracts due within 12 months down to 18.5% from 21% while its operating margin has fallen to 9.4% from 16.8%. A short from here, with a stop at 88 and a target of 74.50 just above the last low, would gain only 1.2 times what it risks, and similar setups on past prices showed no edge, either entered now or after a further bounce to 83.25. No news explains the move, selling momentum is easing, the software sector is rising, and earnings on January 27 could move the price sharply either way.",
+  "would_change": "For a short: a bounce that fails between 81 and 86 and turns down on heavier volume, or a close below 74.24. Against one: a close above 87.42, or January 27 results showing contract growth holding up better than the 18.5% the company guided to.",
+  "update": {
+   "at": "2026-12-29T00:24:38-05:00",
+   "text": "A new fundamentals report built only on the company's own results and guidance is mildly negative: profit is falling and contract growth is guided to slow. The CFO also said on the October call that early renewals made up about half of the Q3 contract growth above guidance."
+  }
+ },
+ {
+  "ticker": "DELL",
+  "name": "Dell Technologies Inc.",
+  "decision": "Hold",
+  "price": 365.63,
+  "at": "2026-12-30T10:10:07-05:00",
+  "reason": "The price rose to about $365, the bottom of the sell zone (365-387), with no new company news behind the move. The chart and the export-control bill lean against the stock, but October-quarter revenue rose 103%, the AI backlog is $132.3B and Dell raised its full-year guidance. Shorts tested from today's price and from a rise to 372-375, with a stop at 402, started at 50% to 52% on past prices, short of the 55% a call needs. Nothing new justifies going higher.",
+  "would_change": "For a short: a clear turn down from the 365-387 zone, or export rules that measurably cut Dell's AI server sales. For a buy: a close above 388.50, or a pullback to 298-315 that holds above 295.",
+  "update": {
+   "at": "2026-12-29T07:34:17-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "CRWD",
+  "name": "CrowdStrike Holdings, Inc.",
+  "decision": "Hold",
+  "price": 275.84,
+  "at": "2026-12-30T10:08:22-05:00",
+  "reason": "The price jumped to about $276, inside the $272-278.50 sell zone, as cybersecurity stocks rose together, but reaching resistance is not enough for a short: the stock, SPY and the software fund IGV are all in uptrends and the news brought nothing against the company. A buy is no better supported here, just under the $278.37 swing high and the $286.99 52-week high, with the shares already at more than 46 times trailing sales and operating income near zero. Only the chart argues for buying and only the valuation argues for selling, so neither side has enough for a call.",
+  "would_change": "For a buy, a close above $279 on strong volume with real company news behind it, or a pullback to $240-249 that holds. For a short, a clear rejection at $272-278.50 followed by a close below $234.50, or news that weakens growth or the Zscaler deal.",
+  "update": {
+   "at": "2026-12-28T23:31:15-05:00",
+   "text": "The fundamentals were reviewed again using only the company's own results and guidance. The business still looks strong and growth is speeding up, but the price already assumes years of it, which counts slightly against buying here."
+  }
+ },
+ {
+  "ticker": "AMAT",
+  "name": "Applied Materials, Inc.",
+  "decision": "Hold",
+  "price": 294.79,
+  "at": "2026-12-30T10:07:07-05:00",
+  "reason": "The price slipped to about 294.75, just above repeated lows near 289.50, but nothing shows a turn: at the last close the stock was below its falling 20, 50 and 200-day averages, and the chip sector fund is also in a downtrend. Only the business supports a buy, with October-quarter revenue up 53% and backlog up 72%, while the chart and a new export law affecting chipmaking tool sales to China, 27% of fiscal 2026 revenue, count against it. A short from here has too little room above that support, and waiting to short a rebound to 322 starts at only 51% on past prices, short of the 55% a call needs.",
+  "would_change": "For a buy: a close above the 20-day average near 313.50 with the 289.50 lows intact, or details showing the export law costs the company little. For a short: a close below about 282, or a rebound toward 322 to 328 that fails, or rules that clearly cut China sales.",
+  "update": {
+   "at": "2026-12-29T07:34:09-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
   "ticker": "ECO",
   "name": "Okeanis Eco Tankers Corp.",
   "decision": "Hold",
@@ -225,32 +277,6 @@
   }
  },
  {
-  "ticker": "DELL",
-  "name": "Dell Technologies Inc.",
-  "decision": "Hold",
-  "price": 357.21,
-  "at": "2026-12-29T19:32:44-05:00",
-  "reason": "The chart and the news lean against the stock: it is below its 50-day and 200-day averages, and a new US export-control bill covers servers that contain advanced AI chips. Against a short, October-quarter revenue rose 103%, the AI backlog is $132.3B and Dell raised its full-year guidance. Shorts tested from today's price and from a rise to 372-375 started at 47% to 52% on past prices, short of the 55% a call needs. At about $357 the price is also between the buy zone (298-315) and the sell zone (365-387).",
-  "would_change": "A close above 388.50 would break the run of stalled highs and favor a buy. A failed rise into 365-387, or a close below 295, would strengthen the case for a short, as would evidence that the export rules cut Dell's AI server sales.",
-  "update": {
-   "at": "2026-12-29T07:34:17-05:00",
-   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
-  "ticker": "AMAT",
-  "name": "Applied Materials, Inc.",
-  "decision": "Hold",
-  "price": 298.03,
-  "at": "2026-12-29T19:30:57-05:00",
-  "reason": "The chart and the news both lean negative: the stock is below its falling 20, 50 and 200-day averages, has trailed the chip sector fund by 9.2 points over 20 days, and a new export law is expected to require licences for key chipmaking tools sold to China, 27% of fiscal 2026 revenue. Against a short, October-quarter revenue rose 53% and backlog is up 72%. At 298.04 the repeated lows near 289.50 leave too little room for a short now, and waiting to short at 322 starts at only 50% on past prices, short of the 55% a call needs.",
-  "would_change": "For a short: a close below 281.90, which would break the repeated lows, or a failed rally into 313.50-328.60 with new evidence that the export law will cost the company sales. For a buy: a close above 328.56, the last swing high, or export rules that prove milder than feared.",
-  "update": {
-   "at": "2026-12-29T07:34:09-05:00",
-   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
   "ticker": "SFM",
   "name": "Sprouts Farmers Market, Inc.",
   "decision": "Hold",
@@ -417,19 +443,6 @@
   }
  },
  {
-  "ticker": "NOW",
-  "name": "ServiceNow, Inc.",
-  "decision": "Hold",
-  "price": 80.22,
-  "at": "2026-12-29T19:03:13-05:00",
-  "reason": "The evidence leans against the stock, but no short offers good enough odds. At 80.25 it is far below its 50-day average of 100.48, and the company guides growth in contracts due within 12 months down to 18.5% from 21% while its operating margin has fallen to 9.4% from 16.8%. But a short from here would risk more, up to a stop at 88, than it could gain before support near 74, and similar setups on past prices showed no real edge, either entered now or after a bounce to 83.25. Selling momentum is also easing, the software sector is rising, and earnings on January 27 could move the price sharply either way.",
-  "would_change": "For a short: a bounce into 81.37-86.20 that fails and turns down, or a close below 72.69. For a buy: a close above 87.42, or January 27 results showing contract growth holding above the 18.5% guidance with margins recovering.",
-  "update": {
-   "at": "2026-12-29T00:24:38-05:00",
-   "text": "A new fundamentals report built only on the company's own results and guidance is mildly negative: profit is falling and contract growth is guided to slow. The CFO also said on the October call that early renewals made up about half of the Q3 contract growth above guidance."
-  }
- },
- {
   "ticker": "NBIS",
   "name": "Nebius Group N.V.",
   "decision": "Hold",
@@ -541,19 +554,6 @@
   "update": {
    "at": "2026-12-28T23:34:26-05:00",
    "text": "The fundamentals were redone from the company's own results and guidance. They now count against the stock: profit per car is falling, and the trailing P/E of 37.5 is flattered by a non-cash benefit of about $618M in Q4 2025."
-  }
- },
- {
-  "ticker": "CRWD",
-  "name": "CrowdStrike Holdings, Inc.",
-  "decision": "Hold",
-  "price": 263.13,
-  "at": "2026-12-29T18:45:33-05:00",
-  "reason": "The evidence still points both ways. The stock is in an uptrend and 5.9 points ahead of the software fund IGV over 20 days, but its close at $263.13 cleared the $262.90 swing high by only cents, on volume well below normal. Fiscal Q3 revenue grew 28.3%, yet the shares cost about 46 times trailing sales with operating income near zero, and the pending Zscaler deal would add about 19% more shares. The news brought nothing that changes the company's worth, and the price sits between the $240-249 buy zone and the $272-278.50 sell zone, so neither a buy nor a short has enough behind it.",
-  "would_change": "For a buy: a pullback into $240-249 that holds, or a close above $279 on strong volume, together with company news or results that support it. For a short: a close below $234.50, or a cut to the company's own growth guidance.",
-  "update": {
-   "at": "2026-12-28T23:31:15-05:00",
-   "text": "The fundamentals were reviewed again using only the company's own results and guidance. The business still looks strong and growth is speeding up, but the price already assumes years of it, which counts slightly against buying here."
   }
  },
  {
