@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "RBRK",
+  "name": "Rubrik, Inc.",
+  "decision": "Hold",
+  "price": 149.46,
+  "at": "2026-12-29T19:06:59-05:00",
+  "reason": "The evidence is still split, so there is no call. The chart is in a clear uptrend, but at $149.42 the price is about 3.6 average daily ranges above its 20-day average, and the latest high came on below-average volume. Against that, the shares cost about 18 times trailing sales while revenue growth slowed to 32% and the company's own guidance implies about 21% this quarter. No new company event was found behind the rise.",
+  "would_change": "For a buy: company news that raises the growth outlook, or a pullback to $136-140 that holds, together with better evidence on growth. For a short: a close below $131.38, which would fill the December 21 gap, together with company news that weakens the outlook.",
+  "update": {
+   "at": "2026-12-29T19:06:59-05:00",
+   "text": "The stock rose 4% to $149.42 on December 29 and set a 52-week high of $150.64. No company news was found behind it, and volume was about 0.8 times average, so the decision stays HOLD."
+  }
+ },
+ {
   "ticker": "MU",
   "name": "Micron Technology, Inc.",
   "decision": "Hold",
@@ -140,6 +153,58 @@
   "update": {
    "at": "2026-12-29T07:34:04-05:00",
    "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "TSM",
+  "name": "Taiwan Semiconductor Manufacturing Company Limited",
+  "decision": "Hold",
+  "price": 342.54,
+  "at": "2026-12-29T19:11:32-05:00",
+  "reason": "The evidence still points both ways. TSMC's Q3 revenue rose 41% in dollars and its own Q4 guidance implies about 58%, at roughly 22 times the last four quarters' earnings. But the stock is in a downtrend below its 20-day, 50-day and 200-day averages, and the chip fund SMH, which it follows closely, is falling too. There is no confirmed news to break the tie, and at 342.59 the price sits between the buy zone (317.30-326.00) and the sell zone (363.00-379.00), with results due on January 14.",
+  "would_change": "For a buy: a close above 385.70, which would confirm a double bottom, or January 14 results with strong 2027 guidance and gross margin holding near 66%. For a short: a close below 314.00, or 2027 guidance that shows demand slowing or margins falling.",
+  "update": {
+   "at": "2026-12-29T00:58:36-05:00",
+   "text": "The company's finances were reviewed again using only its own results and guidance. On that basis the shares look fairly priced rather than cheap, because gross margin has slipped from its Q2 peak and heavy capital spending is holding down free cash flow."
+  }
+ },
+ {
+  "ticker": "STX",
+  "name": "Seagate Technology Holdings plc",
+  "decision": "Hold",
+  "price": 602.73,
+  "at": "2026-12-29T19:10:13-05:00",
+  "reason": "The business and the chart both lean mildly positive, but the levels do not make a good trade. At 602.76, resistance at 634-650 is closer than any stop outside normal daily swings, and waiting for a dip to 570 did not have good enough past odds either. Seagate guides to about 70% revenue growth in the December quarter, but the latest gain came almost entirely from price and mix, and the technology sector fund is in a downtrend. There is no material company news.",
+  "would_change": "A close above 660, which would clear resistance and open the way toward the 200-day average near 721, or December-quarter results, expected January 26, showing growth in exabytes shipped as well as price. A close below 537 would break the pattern of rising lows and weaken the case for a buy.",
+  "update": {
+   "at": "2026-12-29T00:52:51-05:00",
+   "text": "A new review of Seagate's own filings and guidance is mildly positive: management says nearline drive prices are set in contracts through calendar 2027. Prices for 2028 are not yet set."
+  }
+ },
+ {
+  "ticker": "SPCX",
+  "name": "Space Exploration Technologies Corp.",
+  "decision": "Hold",
+  "price": 154.51,
+  "at": "2026-12-29T19:08:21-05:00",
+  "reason": "The evidence still points in different directions, so there is no call. The chart is in a young uptrend, but on December 29 the price rose to 159.05 and closed back at 154.50, just under resistance at 158 to 166. Q3 revenue grew 161%, yet free cash flow was about -$35B over nine months, Q4 capital spending is guided to $35-40B, and the stock costs about 65 times trailing sales. The latest news, including an application for a satellite network around the moon, does not change what the company is worth.",
+  "would_change": "For a buy: a close above 166.18, or a pullback to 142 to 147 that holds, together with good company news. For a short: a close below 136.60, or fourth-quarter results on or around February 9 that show weaker margins or heavier cash burn than the company guided.",
+  "update": {
+   "at": "2026-12-29T00:49:37-05:00",
+   "text": "A new fundamentals report, built only on the company's own results and guidance, is mildly negative: growth is very fast, but the price already assumes much more than has been reported and cash burn is heavy. The decision stays HOLD."
+  }
+ },
+ {
+  "ticker": "PANW",
+  "name": "Palo Alto Networks, Inc.",
+  "decision": "Hold",
+  "price": 507.74,
+  "at": "2026-12-29T19:04:53-05:00",
+  "reason": "The evidence is still split. The trend is up and the stock closed at a record 507.71, but volume was only about two thirds of average, RSI is 73 and the price is about 28% above its 50-day average. Against that, it trades at well over 100 times the company's own fiscal 2027 adjusted earnings guidance, and its revenue guidance implies growth slowing from 39% last quarter to about 18% in the second half. The news is neutral, so neither a buy nor a short has enough support.",
+  "would_change": "For a buy: a pullback into 463 to 482 that holds above 451, together with new company results, guidance or news that supports the price. For a short: a close below 451 that breaks the uptrend, with the valuation still this high. The next earnings report is due February 16, 2027.",
+  "update": {
+   "at": "2026-12-29T00:32:54-05:00",
+   "text": "The fundamentals were reworked using only the company's own results and guidance, and they now count modestly against the stock. The decision is still HOLD."
   }
  },
  {
@@ -584,58 +649,6 @@
   }
  },
  {
-  "ticker": "TSM",
-  "name": "Taiwan Semiconductor Manufacturing Company Limited",
-  "decision": "Hold",
-  "price": 348.04,
-  "at": "2026-12-29T00:58:36-05:00",
-  "reason": "The evidence points both ways. TSMC's Q3 revenue rose 41% in dollars and its own Q4 guidance implies about 58%, at 22.4 times the last four quarters' earnings. But the stock is in a downtrend below its 50-day and 200-day averages, and it has lagged the chip fund SMH over the past 20 days. News is neutral, and at 348.03 the price sits between the buy zone (317.30-326.00) and the sell zone (363.00-380.75), with results due on January 14.",
-  "would_change": "For a buy: a close above 385.70, which would confirm a double bottom, or strong 2027 guidance on January 14 with the lows near 317 still holding. For a short: a close below 314.40, or guidance showing growth or margins falling away.",
-  "update": {
-   "at": "2026-12-29T00:58:36-05:00",
-   "text": "The company's finances were reviewed again using only its own results and guidance. On that basis the shares look fairly priced rather than cheap, because gross margin has slipped from its Q2 peak and heavy capital spending is holding down free cash flow."
-  }
- },
- {
-  "ticker": "STX",
-  "name": "Seagate Technology Holdings plc",
-  "decision": "Hold",
-  "price": 606.28,
-  "at": "2026-12-29T00:52:51-05:00",
-  "reason": "The business and the chart both lean mildly positive, but not enough for a buy. Seagate guides to about 70% revenue growth in the December quarter, yet the latest gain came almost entirely from price and mix, with exabytes shipped up only 1% from the prior quarter. At 606.51 the stock is close to resistance at 630-650, and the technology sector fund is in a downtrend. Neither buying now nor waiting for a dip to 570 had past odds good enough for a call.",
-  "would_change": "A close above 660, or a pullback to 560-575 that holds above 537 while the technology sector fund stops falling, would make a buy worth another look. Weaker pricing or guidance in the January 26 earnings report would count against it.",
-  "update": {
-   "at": "2026-12-29T00:52:51-05:00",
-   "text": "A new review of Seagate's own filings and guidance is mildly positive: management says nearline drive prices are set in contracts through calendar 2027. Prices for 2028 are not yet set."
-  }
- },
- {
-  "ticker": "SPCX",
-  "name": "Space Exploration Technologies Corp.",
-  "decision": "Hold",
-  "price": 154.43,
-  "at": "2026-12-29T00:49:37-05:00",
-  "reason": "The evidence points in different directions, so there is no call. The chart is in a young uptrend, but at 154.47 the price sits just under resistance at 158 to 166. Q3 revenue grew 161%, yet free cash flow was about -$35B over nine months, Q4 capital spending is guided to $35-40B, and the stock costs about 65 times trailing sales. The latest news held no new company event.",
-  "would_change": "For a buy: a close above 166.18, or a pullback to 142-147 that holds, with news or results that support it. For a short: a close below 136.60. The February 9 earnings report could shift the view either way, especially on gross margin, capital spending and the Q1 revenue guide of $33-37B.",
-  "update": {
-   "at": "2026-12-29T00:49:37-05:00",
-   "text": "A new fundamentals report, built only on the company's own results and guidance, is mildly negative: growth is very fast, but the price already assumes much more than has been reported and cash burn is heavy. The decision stays HOLD."
-  }
- },
- {
-  "ticker": "PANW",
-  "name": "Palo Alto Networks, Inc.",
-  "decision": "Hold",
-  "price": 500.1,
-  "at": "2026-12-29T00:32:54-05:00",
-  "reason": "The evidence is split. The trend is up, with the price above its rising 20, 50 and 200-day averages, but it is stretched: RSI is 72 and the price is about 27% above its 50-day average. Against that, the stock trades at about 117 times the company's own fiscal 2027 adjusted earnings guidance, and its revenue guidance implies growth slowing from 39% last quarter to about 18% in the second half as acquisitions enter the year-ago base. The news is neutral, so neither a buy nor a short has enough support.",
-  "would_change": "For a buy: a pullback into 458-481 that holds above 451, along with company news or results that improve the growth outlook. For a short: a close below 451 that breaks the uptrend. The next earnings report, expected on February 16, could change the view either way.",
-  "update": {
-   "at": "2026-12-29T00:32:54-05:00",
-   "text": "The fundamentals were reworked using only the company's own results and guidance, and they now count modestly against the stock. The decision is still HOLD."
-  }
- },
- {
   "ticker": "ENPH",
   "name": "Enphase Energy, Inc.",
   "decision": "Hold",
@@ -643,16 +656,6 @@
   "at": "2026-12-29T01:27:40-05:00",
   "reason": "The company's results and the chart both lean toward a short: revenue fell 28.5% last quarter, guidance for this quarter points to a drop of about 30%, and the price is below its 50-day and 200-day averages. But shorting at $22.45 with a stop at $25.40 and a target of $19.60 risks slightly more than it could gain, and waiting to short at $24.00 started at only 51-52% odds on past prices, short of the 55% a call needs. Nothing in the evidence justifies adding the difference: short-term momentum is improving, cost cuts start next quarter, and about a quarter of the tradable shares are already sold short, so good news at the February 2 earnings could push the price up sharply.",
   "would_change": "Toward a short: a rally into $22.90-24.70 that fails, or a close below $19.00. Toward a buy: a close above $25.30, or February 2 earnings showing US demand has stopped falling.",
-  "update": null
- },
- {
-  "ticker": "RBRK",
-  "name": "Rubrik, Inc.",
-  "decision": "Hold",
-  "price": 143.73,
-  "at": "2026-12-29T00:37:42-05:00",
-  "reason": "The evidence is split, so there is no call. The chart is in an uptrend, but at $143.73 the price is stretched above its $131-135 buy zone and volume has faded on the latest highs. Against that, the shares cost about 18 times trailing sales while revenue growth slowed to 32% and the company's own guidance implies about 21% next quarter. The latest news, two insider share gifts, does not matter either way.",
-  "would_change": "For a buy: a pullback to $131-135 that holds above $127.90, along with company news or results showing growth holding up better than guided. For a short: a close below $127.90 together with weaker results or guidance. The next earnings report is expected around March 11, 2027.",
   "update": null
  }
 ]
