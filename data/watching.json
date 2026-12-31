@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "LRCX",
+  "name": "Lam Research Corporation",
+  "decision": "Hold",
+  "price": 171.46,
+  "at": "2026-12-31T14:06:53-05:00",
+  "reason": "The price fell to about 171.5, the bottom of the zone where a buy could make sense, but only the business supports one: September-quarter revenue rose 54% and the company guides to about 61% growth in the December quarter. The chart is in a downtrend with no confirmed bottom, and the new US export law puts an unknown part of Lam's China sales, 35% of revenue, at risk. A short here would start right on support at 170-171, and on past prices neither shorting now nor waiting for a bounce to 197 started at the 55% a call needs.",
+  "would_change": "For a buy: the 170-171 support holds and the price closes back above 187, or Lam's January 27 results show it can absorb the China limits. For a short: a close below 167, or a bounce toward 200 that fails.",
+  "update": {
+   "at": "2026-12-31T14:06:53-05:00",
+   "text": "The price has dropped back to its November and December lows near 171, a third test of that support. No new company-specific cause was found."
+  }
+ },
+ {
   "ticker": "UBER",
   "name": "Uber Technologies, Inc.",
   "decision": "Hold",
@@ -365,19 +378,6 @@
   "update": {
    "at": "2026-12-29T00:06:41-05:00",
    "text": "A new review based only on Meta's own results and guidance now rates the stock expensive rather than fairly valued, because heavy AI spending has not yet lifted margins or free cash flow."
-  }
- },
- {
-  "ticker": "LRCX",
-  "name": "Lam Research Corporation",
-  "decision": "Hold",
-  "price": 175.78,
-  "at": "2026-12-30T19:35:18-05:00",
-  "reason": "The chart and the news both lean negative: the stock is below its 50-day and 200-day averages and has lagged the chip fund SMH by 18.3 points over 60 days, and the new US export law puts an unknown part of Lam's China sales, 35% of revenue, at risk. Against a short, September-quarter revenue rose 54% and the company guides to about 61% growth in the December quarter. At 175.84 a short would start just above support near 171, where the price has held twice. On past prices, shorting now or waiting for a bounce to 200 both started at about even odds, short of the 55% a call needs.",
-  "would_change": "For a short: a close below 169.98, the 52-week low, or a bounce to about 200 that fails. For a buy: a close above 214.39, or a hold near 171 together with export rules that spare most of Lam's China sales. The next earnings report is due January 27.",
-  "update": {
-   "at": "2026-12-29T07:34:22-05:00",
-   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
   }
  },
  {
