@@ -1,5 +1,31 @@
 [
  {
+  "ticker": "SFM",
+  "name": "Sprouts Farmers Market, Inc.",
+  "decision": "Hold",
+  "price": 48.5,
+  "at": "2026-12-30T19:08:03-05:00",
+  "reason": "The business and the chart both still point down: sales at existing stores fell 0.9% last quarter, the company guided the fourth quarter to a 2% to 4% decline, and the stock is below its 50-day and 200-day averages. But a short from $48.52 has to break support at $45-47 before it earns as much as it risks, and past trades of that shape start at about even odds. Waiting to short a bounce to about $51.80 starts no better, at 50%. Today's price cuts were already planned, so they do not lift either to the 55% a call needs.",
+  "would_change": "Toward a short: a rally into $51.50-53.50 that fails, or a close below $45.00. Toward a buy: a close above $54.00, or guidance with the February 17 results that points to store traffic recovering.",
+  "update": {
+   "at": "2026-12-30T19:08:03-05:00",
+   "text": "On December 30 Sprouts said it has lowered prices on more than 1,000 products. It gave no cost and did not change its guidance, and the plan was already described in October, so the decision stays the same."
+  }
+ },
+ {
+  "ticker": "UNH",
+  "name": "UnitedHealth Group Incorporated",
+  "decision": "Hold",
+  "price": 349.5,
+  "at": "2026-12-30T19:04:11-05:00",
+  "reason": "The business and the chart point in opposite directions, so there is no call. Operating margin rose to 5.8% from 3.8% a year earlier and the company guides 2027 adjusted EPS above $23.50, but third-quarter revenue fell 0.4%. At 349.50 the stock is in a downtrend below its 50-day and 200-day averages near 372, and it has trailed the health care sector fund by 15.5 points over 60 days. No new news matters, and earnings are due January 15.",
+  "would_change": "For a buy: a close above 379, or January 15 results that confirm the 2027 guidance with revenue growing again. For a short: a close below 325, or a cut to the 2027 guidance.",
+  "update": {
+   "at": "2026-12-30T19:04:11-05:00",
+   "text": "The chart weakened from sideways to a downtrend: the 50-day average slipped below the 200-day, and the price fell back under its 20-day average. The decision is unchanged."
+  }
+ },
+ {
   "ticker": "SPCX",
   "name": "Space Exploration Technologies Corp.",
   "decision": "Hold",
@@ -88,6 +114,45 @@
   "update": {
    "at": "2026-12-30T11:16:12-05:00",
    "text": "The stock fell below $595, a support level that had held on three dips this month. We found no company news behind the drop."
+  }
+ },
+ {
+  "ticker": "BATRK",
+  "name": "Atlanta Braves Holdings, Inc.",
+  "decision": "Hold",
+  "price": 59.7,
+  "at": "2026-12-30T19:06:20-05:00",
+  "reason": "The chart and the business still point in opposite directions, and there is no new company news to settle it. The price is in an uptrend and touched a 52-week high of 59.72, but on about half its average volume and roughly two average daily ranges above its 20-day average. In Q3, revenue rose 4% while operating income fell 78% to $8.7M, and $333M of debt is classed as current against $122M of cash. The baseball lockout that began December 2 appears unresolved and puts the March 24 opening day at risk.",
+  "would_change": "For a buy: a labor settlement that secures the March 24 opening day, with the price holding above 55.10. For a short: regular-season games cancelled, or a close below 55.10 that breaks the uptrend.",
+  "update": {
+   "at": "2026-12-29T01:22:10-05:00",
+   "text": "A new review of the company's own filings shows its operations used $65.5M of cash in the first nine months of 2026, and adjusted operating profit before depreciation fell to $34.8M from $104.3M. Management says part of the cash shortfall is timing. The decision is still HOLD."
+  }
+ },
+ {
+  "ticker": "VRT",
+  "name": "Vertiv Holdings Co",
+  "decision": "Hold",
+  "price": 180.54,
+  "at": "2026-12-30T19:05:22-05:00",
+  "reason": "The business and the chart still disagree, and there is no new news to settle it. Q3 2026 sales rose 61% and operating margin reached 22.8%, but the midpoint of the company's Q4 sales guidance is only about 2% above Q3, and the shares cost about 35 times trailing earnings. At 180.58 the stock is in a downtrend, below its 50-day (193.65) and 200-day (263.30) averages, and it has trailed the industrial sector fund by 10 points over 20 days. That is one signal for and one against, which is not enough for a buy or a short.",
+  "would_change": "For a buy: a close above the 50-day average near 194 that holds, or company news of strong new orders or 2027 guidance. For a short: a close below 166, the mid-December low, or evidence that orders are slowing or data center projects are being delayed. Q4 results are expected around February 10, 2027.",
+  "update": {
+   "at": "2026-12-29T01:13:07-05:00",
+   "text": "The fundamentals were redone using only Vertiv's own results and guidance. They still show a strong business, now judged fairly valued at 35 times trailing earnings; the decision is the same."
+  }
+ },
+ {
+  "ticker": "UBER",
+  "name": "Uber Technologies, Inc.",
+  "decision": "Hold",
+  "price": 58.26,
+  "at": "2026-12-30T19:02:58-05:00",
+  "reason": "The evidence still conflicts. Q3 gross bookings rose 20%, operating income rose 30%, and the shares cost about 12 times trailing free cash flow, which looks low. But the stock is in a downtrend below its 50-day and 200-day averages and has trailed the S&P 500 fund by 11 points over 20 days, and there is no fresh company news to settle it. At 58.27 the price sits between the zones where a buy or a short would make sense.",
+  "would_change": "For a buy: the 56.13 December low holding and the price then closing back above the 20-day average near 61, or strong Q4 results and guidance on February 3. For a short: a close below 56, or company news that weakens the outlook for bookings or profit.",
+  "update": {
+   "at": "2026-12-29T19:15:27-05:00",
+   "text": "The bounce from the December low of 56.13 stopped at 61.72, and the stock fell 3.3% on December 29. Kingdom Holding disclosed that it had sold part of its Uber stake; the amount was not given, and it says little about Uber's business."
   }
  },
  {
@@ -560,19 +625,6 @@
   }
  },
  {
-  "ticker": "UBER",
-  "name": "Uber Technologies, Inc.",
-  "decision": "Hold",
-  "price": 58.88,
-  "at": "2026-12-29T19:15:27-05:00",
-  "reason": "The evidence still conflicts. Q3 gross bookings rose 20%, operating income rose 30%, and the shares cost about 12 times trailing free cash flow, which looks low. But the stock is in a downtrend below its 50-day and 200-day averages and has trailed the S&P 500 fund by 11 points over 20 days, and the news does not settle it. At 58.86 the price sits between the zones where a buy or a short would make sense.",
-  "would_change": "For a buy: the price holding above the 56.13 low and then closing back above 61.72, or company news that improves the outlook. For a short: a close below 56.00, or bad news about the business such as weaker bookings guidance. Q4 results are expected around February 3.",
-  "update": {
-   "at": "2026-12-29T19:15:27-05:00",
-   "text": "The bounce from the December low of 56.13 stopped at 61.72, and the stock fell 3.3% on December 29. Kingdom Holding disclosed that it had sold part of its Uber stake; the amount was not given, and it says little about Uber's business."
-  }
- },
- {
   "ticker": "TSLA",
   "name": "Tesla, Inc.",
   "decision": "Hold",
@@ -619,58 +671,6 @@
   "update": {
    "at": "2026-12-29T07:34:26-05:00",
    "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
-  "ticker": "SFM",
-  "name": "Sprouts Farmers Market, Inc.",
-  "decision": "Hold",
-  "price": 48.35,
-  "at": "2026-12-29T19:23:56-05:00",
-  "reason": "The business and the chart both still point down: sales at existing stores fell 0.9% last quarter, the company cut its 2026 profit outlook, and the stock is below its 50-day and 200-day averages. But a short from $48.38 runs into support between $47.20 and $45.20, and past trades of that shape start at even odds. Waiting to short a bounce to about $51.80 starts slightly lower, at 48%. There was no meaningful company news today to lift either to the 55% a call needs, and at about 10 times the company's own 2026 earnings guidance some of the bad news is already in the price.",
-  "would_change": "Toward a short: a rally into $51.50-53.50 that fails, or a close below $45.00. Toward a buy: a close above $54.00, or guidance with the February 17 results that points to store traffic recovering.",
-  "update": {
-   "at": "2026-12-29T01:30:27-05:00",
-   "text": "The review of the business was redone using only Sprouts' own results and guidance. It still points down: the outlook implies fourth-quarter operating profit of about half last year's."
-  }
- },
- {
-  "ticker": "BATRK",
-  "name": "Atlanta Braves Holdings, Inc.",
-  "decision": "Hold",
-  "price": 59.71,
-  "at": "2026-12-29T19:19:58-05:00",
-  "reason": "The chart and the business still point in opposite directions, and no company news settles it. The price is in an uptrend and set a 52-week high of 59.71, but on volume about 0.7 times average and roughly 2.3 average daily ranges above its 20-day average. In Q3, revenue rose 4% while operating income fell 78% to $8.7M, and $333M of debt is classed as current against $122M of cash. The baseball lockout that began December 2 puts the March 24 opening day at risk, and the current state of the talks is not confirmed.",
-  "would_change": "For a buy: a confirmed labor deal that protects opening day, ideally with the price holding above 55.10 on a pullback to 56.80-57.80. For a short: a close below 55.10 together with news that the season will start late, or another quarter of falling operating profit.",
-  "update": {
-   "at": "2026-12-29T01:22:10-05:00",
-   "text": "A new review of the company's own filings shows its operations used $65.5M of cash in the first nine months of 2026, and adjusted operating profit before depreciation fell to $34.8M from $104.3M. Management says part of the cash shortfall is timing. The decision is still HOLD."
-  }
- },
- {
-  "ticker": "VRT",
-  "name": "Vertiv Holdings Co",
-  "decision": "Hold",
-  "price": 183.45,
-  "at": "2026-12-29T19:18:01-05:00",
-  "reason": "The business and the chart still disagree. Q3 2026 sales rose 61% and operating margin reached 22.8%, but the midpoint of the company's Q4 sales guidance is only about 2% above Q3, and the shares cost about 35 times trailing earnings. At 183.45 the stock is in a downtrend, below its 50-day (194.16) and 200-day (263.72) averages, and it has trailed the industrial sector fund by 3.9 points over 20 days. There is no news that changes the company's value, so the evidence is not enough for a buy or a short.",
-  "would_change": "For a buy: a close above the December high of 211.98, or Q4 results in February with 2027 guidance that shows growth holding up. For a short: a close below the November low of 160.03, or signs that orders are slowing.",
-  "update": {
-   "at": "2026-12-29T01:13:07-05:00",
-   "text": "The fundamentals were redone using only Vertiv's own results and guidance. They still show a strong business, now judged fairly valued at 35 times trailing earnings; the decision is the same."
-  }
- },
- {
-  "ticker": "UNH",
-  "name": "UnitedHealth Group Incorporated",
-  "decision": "Hold",
-  "price": 353.9,
-  "at": "2026-12-29T19:16:49-05:00",
-  "reason": "The evidence still points both ways, so there is no call. Operating margin rose to 5.8% from 3.8% a year earlier and the company guides 2027 adjusted EPS above $23.50, but third-quarter revenue fell 0.4%. At 353.85 the stock is moving sideways below its 50-day and 200-day averages near 372, and it has trailed the health care sector fund by 14 points over 60 days. There is no new news that matters, and earnings are due January 15.",
-  "would_change": "A close above 379 would clear the long averages and the September high and favor a buy. A close below 335 would break the recent recovery and favor a short. The January 15 earnings report could settle it either way.",
-  "update": {
-   "at": "2026-12-29T01:10:40-05:00",
-   "text": "A fresh look at the company's own results and guidance found a risk not named in our last decision: Medicare proposed in November to extend audit findings back to payment year 2018, and UnitedHealth's share of the cost cannot be sized yet. The decision is still HOLD."
   }
  }
 ]
