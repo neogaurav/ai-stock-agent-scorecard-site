@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "NVDA",
+  "name": "NVIDIA Corporation",
+  "decision": "Hold",
+  "price": 136.57,
+  "at": "2026-12-30T19:16:34-05:00",
+  "reason": "The chart and the news lean mildly negative: at 136.67 the stock is below its falling 50-day (162.44) and 200-day (196.93) averages and has lagged the chip fund SMH by 6.5 points over 20 days, and a report based on unnamed sources says Google's 2027 chip orders could roughly match Nvidia's. Against a short, last quarter's revenue rose 103% and the shares cost about 15 times trailing earnings. The short plans tested, entering now or after a bounce to 145.50 or 152.75, started at 47% to 51% on past prices, short of the 55% a call needs, and an unconfirmed report does not justify raising that.",
+  "would_change": "For a short: a bounce into 152.75-162.50 that stalls, or a close below 116.40. For a buy: a close above 171.23, or a hold of 118.25-124.50 with the stock no longer lagging SMH. Results on February 24 could change either view.",
+  "update": {
+   "at": "2026-12-30T19:16:34-05:00",
+   "text": "Reuters reported, citing unnamed people, that Google's 2027 AI chip orders could roughly match Nvidia's, which would give large customers an alternative. The stock fell 2.5% on light volume and closed back below its 8-day average."
+  }
+ },
+ {
   "ticker": "SFM",
   "name": "Sprouts Farmers Market, Inc.",
   "decision": "Hold",
@@ -114,6 +127,45 @@
   "update": {
    "at": "2026-12-30T11:16:12-05:00",
    "text": "The stock fell below $595, a support level that had held on three dips this month. We found no company news behind the drop."
+  }
+ },
+ {
+  "ticker": "MRVL",
+  "name": "Marvell Technology, Inc.",
+  "decision": "Hold",
+  "price": 157.88,
+  "at": "2026-12-30T19:14:40-05:00",
+  "reason": "The chart and the news lean against the stock: at 157.96 it is below its 50-day (167.24) and 200-day (197.84) averages, the semiconductor fund SMH is in a downtrend, and the chip export bill expected to become law on January 1 brings a risk of Chinese retaliation. Against a short, revenue grew 52% last quarter, the company guides to about 76% growth, and the stock has beaten SMH by 9 points over 20 days. Shorts tested on past prices, entering now or waiting for a bounce to 167, started at 47% to 51%, short of the 55% a call needs.",
+  "would_change": "A close below 147, under the December 14 low, or confirmed Chinese countermeasures that hit Marvell or the Lumentum deal would favor a short. A close above 177.50, over the last swing high, would favor a buy.",
+  "update": {
+   "at": "2026-12-29T07:34:26-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "ALAB",
+  "name": "Astera Labs, Inc.",
+  "decision": "Hold",
+  "price": 194.95,
+  "at": "2026-12-30T19:12:58-05:00",
+  "reason": "The chart and the news both lean mildly negative: at 195.03 the stock is below its 20-day, 50-day and 200-day averages, and a US law limiting AI chip exports to China is set to take effect on January 1. Against that, Q3 revenue rose 154% and the company guides Q4 to $730-750M. Shorting now, with a stop above the 50-day average, started slightly below even odds on past prices, and waiting for a bounce to 229 started at 52%; nothing in the evidence lifts either to the 55% a call needs. Q4 results on February 9 fall inside a 60-day call and could move the stock sharply either way.",
+  "would_change": "A close below 167 would break the base and favor a short. A close above 246, or a pullback to 170-182 that holds while the semiconductor fund SMH steadies, would favor a buy. New company guidance or a named effect of the export law on Astera would also matter.",
+  "update": {
+   "at": "2026-12-29T19:29:22-05:00",
+   "text": "The stock fell 5.3% to 197.75 on December 29, closing below its 20-day average during a chip selloff. Trump said he will let the chip export law take effect on January 1 without his signature."
+  }
+ },
+ {
+  "ticker": "CHYM",
+  "name": "Chime Financial, Inc.",
+  "decision": "Hold",
+  "price": 32.96,
+  "at": "2026-12-30T19:11:27-05:00",
+  "reason": "Only the business favors a buy: third-quarter revenue grew 32% and the company raised its 2026 guidance three times. The chart is neutral. The stock bounced 2.2% to 32.97 and is back above its 50-day average, but on about half its usual volume, and it is still below its 20-day average after a lower high at 34.91. There is no scored news in either direction. One mildly positive signal out of three is not enough for a call, and nothing here supports a short.",
+  "would_change": "A close above 34.91, the last swing high, or a pullback to 29.90-31.10 that holds, would make a buy worth testing. A close below 29.40 would break the pattern of rising lows and count against the stock. Company news or the results expected on February 24 could also change the view.",
+  "update": {
+   "at": "2026-12-29T19:27:25-05:00",
+   "text": "The stock fell 4.2% to 32.25 on December 29 and broke the support near 32.70 that the buy case rested on. We found no company announcement that explains the drop."
   }
  },
  {
@@ -599,32 +651,6 @@
   }
  },
  {
-  "ticker": "ALAB",
-  "name": "Astera Labs, Inc.",
-  "decision": "Hold",
-  "price": 197.62,
-  "at": "2026-12-29T19:29:22-05:00",
-  "reason": "The chart and the news both lean mildly negative: at 197.75 the stock is below its 20-day, 50-day and 200-day averages, and a US law limiting AI chip exports to China takes effect on January 1. Against that, Q3 revenue rose 154% and the company guides Q4 to $730-750M. Shorting now with a stop above the 50-day average, or waiting for a bounce to about 228, started at no better than even odds on past prices, and nothing in the evidence lifts that to the 55% a call needs. Q4 results on February 9 fall inside a 60-day call and could move the stock sharply either way.",
-  "would_change": "A close below 167, which would break the December base, or a close above 246, which would break the range upward. Also news that the export law or Chinese countermeasures directly cover Astera's chips, or new company guidance.",
-  "update": {
-   "at": "2026-12-29T19:29:22-05:00",
-   "text": "The stock fell 5.3% to 197.75 on December 29, closing below its 20-day average during a chip selloff. Trump said he will let the chip export law take effect on January 1 without his signature."
-  }
- },
- {
-  "ticker": "CHYM",
-  "name": "Chime Financial, Inc.",
-  "decision": "Hold",
-  "price": 32.27,
-  "at": "2026-12-29T19:27:25-05:00",
-  "reason": "Only the business still favors a buy: third-quarter revenue grew 32% and the company raised its 2026 guidance three times. The chart no longer agrees, because the 4.2% drop on December 29 broke the support near 32.70 that had held twice and left the stock just under its 50-day average. There is no scored news in either direction, and no confirmed cause for the drop. One mildly positive signal out of three is not enough for a call. It is not a short either: volume on the drop was below average and the price is still well above its 200-day average.",
-  "would_change": "For a buy: a pullback that holds between 29.90 and 31.10, or a close above 34.91, the last lower high. A close below 29.40 would break the pattern of rising lows and weaken the buy case further.",
-  "update": {
-   "at": "2026-12-29T19:27:25-05:00",
-   "text": "The stock fell 4.2% to 32.25 on December 29 and broke the support near 32.70 that the buy case rested on. We found no company announcement that explains the drop."
-  }
- },
- {
   "ticker": "TSLA",
   "name": "Tesla, Inc.",
   "decision": "Hold",
@@ -644,32 +670,6 @@
   "would_change": "For a short: confirmation that the export law covers chip design software, a cut to fiscal 2027 guidance, or a close below 386. For a buy: a hold of the 389-400 area with momentum turning up, a close back above 443, or rules that leave design software out.",
   "update": {
    "at": "2026-12-29T07:34:38-05:00",
-   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
-  "ticker": "NVDA",
-  "name": "NVIDIA Corporation",
-  "decision": "Hold",
-  "price": 140.1,
-  "at": "2026-12-29T19:38:12-05:00",
-  "reason": "The chart and the news both lean mildly negative: at 140.11 the stock is below its falling 50-day (164.04) and 200-day (197.16) averages, it has lagged the chip fund SMH by 7.1 points over 20 days, and a US law banning sales of its Blackwell chips to China is about to take effect. Against a short, last quarter's revenue rose 103%, the shares cost about 15 times trailing earnings, and the company's guidance already assumes no China data center compute revenue. Shorting now or after a bounce to 156 started at 49% and 51% on past prices, short of the 55% a call needs, and nothing new today justifies raising that.",
-  "would_change": "A bounce into 156-164 that fails there, or a close below 116.40, would strengthen the case for a short. A close above 171.23, or a pullback to 118-124.50 that holds while the chip sector turns up, would strengthen the case for a buy. New company guidance or a finding in the export investigations would also reopen the question.",
-  "update": {
-   "at": "2026-12-29T07:34:30-05:00",
-   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
-  "ticker": "MRVL",
-  "name": "Marvell Technology, Inc.",
-  "decision": "Hold",
-  "price": 159.68,
-  "at": "2026-12-29T19:36:04-05:00",
-  "reason": "The chart and the news lean against the stock: at 159.62 it is below its 50-day (168.82) and 200-day (197.51) averages, the semiconductor fund SMH is in a downtrend, and the chip export bill due to become law on January 1 brings a risk of Chinese retaliation. Against a short, revenue grew 52% last quarter, the company guides to about 76% growth, and the stock has beaten SMH by 11 points over 20 days. Shorts tested on past prices, entering now or waiting for a bounce to 168.50, started at 46% to 51%, short of the 55% a call needs.",
-  "would_change": "For a short: a specific Chinese countermeasure that hits Marvell or the Lumentum deal, or a close below 147. For a buy: a close above 177.50 with SMH turning up.",
-  "update": {
-   "at": "2026-12-29T07:34:26-05:00",
    "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
   }
  }
