@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "VRT",
+  "name": "Vertiv Holdings Co",
+  "decision": "Hold",
+  "price": 176.08,
+  "at": "2026-12-31T18:53:17-05:00",
+  "reason": "The business and the chart still disagree, and the news is neutral. Q3 2026 sales rose 61% and operating margin reached 22.8%, but the midpoint of the company's Q4 sales guidance is only about 2% above Q3, and the shares cost over 30 times trailing earnings. At 176.13 the stock is in a downtrend, below its 50-day (193.11) and 200-day (262.84) averages, and it has trailed the industrial sector fund by 10.3 points over 20 days. That is one signal for and one against, which is not enough for a buy or a short.",
+  "would_change": "For a buy: a close above the 50-day average (about 193) and then the 198.78 high, or strong 2027 guidance with the results due February 10. For a short: a close below 160.03 together with company news that weakens the growth story.",
+  "update": {
+   "at": "2026-12-31T18:53:17-05:00",
+   "text": "The stock fell 2.5% to 176.13 and closed below its December 23 low of 177.82, which weakens the case that it is forming a base. Volume was light, and the lows at 166.16 and 160.03 still hold."
+  }
+ },
+ {
   "ticker": "GEV",
   "name": "GE Vernova Inc.",
   "decision": "Hold",
@@ -62,6 +75,84 @@
   "update": {
    "at": "2026-12-31T14:06:53-05:00",
    "text": "The price has dropped back to its November and December lows near 171, a third test of that support. No new company-specific cause was found."
+  }
+ },
+ {
+  "ticker": "BATRK",
+  "name": "Atlanta Braves Holdings, Inc.",
+  "decision": "Hold",
+  "price": 58.15,
+  "at": "2026-12-31T18:54:08-05:00",
+  "reason": "The chart and the business still point in opposite directions, and there is no new company news to settle it. The price is above its rising 50-day and 200-day averages, but it fell 2.4% to 58.19 after stalling just under its 52-week high of 59.72, and momentum has weakened. In Q3, revenue rose 4% while operating income fell 78% to $8.7M, and $333M of debt is classed as current against $122M of cash. The baseball lockout that began December 2 puts the March 24 opening day at risk, and the current state of the talks is not confirmed.",
+  "would_change": "For a buy: a labor deal that protects opening day, with the price holding above 55.10. For a short: a close below the 50-day average near 53.90, or news that regular-season games will be lost.",
+  "update": {
+   "at": "2026-12-29T01:22:10-05:00",
+   "text": "A new review of the company's own filings shows its operations used $65.5M of cash in the first nine months of 2026, and adjusted operating profit before depreciation fell to $34.8M from $104.3M. Management says part of the cash shortfall is timing. The decision is still HOLD."
+  }
+ },
+ {
+  "ticker": "UNH",
+  "name": "UnitedHealth Group Incorporated",
+  "decision": "Hold",
+  "price": 349.89,
+  "at": "2026-12-31T18:52:08-05:00",
+  "reason": "The business and the chart still point in opposite directions, so there is no call. Operating margin rose to 5.8% from 3.8% a year earlier and the company guides 2027 adjusted EPS above $23.50, but third-quarter revenue fell 0.4%. At 350.10 the stock is in a downtrend below its 50-day and 200-day averages near 370-373, and it has trailed the health care sector fund by 14.4 points over 60 days. There is no new news that matters, and earnings are due January 15.",
+  "would_change": "For a buy: a close above 379, past the September high and both long averages, or January 15 results that show margins holding and revenue growing again. For a short: a close below 335, or results or guidance that undercut the 2027 profit target.",
+  "update": {
+   "at": "2026-12-30T19:04:11-05:00",
+   "text": "The chart weakened from sideways to a downtrend: the 50-day average slipped below the 200-day, and the price fell back under its 20-day average. The decision is unchanged."
+  }
+ },
+ {
+  "ticker": "TXG",
+  "name": "10x Genomics, Inc.",
+  "decision": "Hold",
+  "price": 70.54,
+  "at": "2026-12-31T18:51:04-05:00",
+  "reason": "The chart and the business still point in opposite directions, so there is no call. At 70.56 the stock is in an uptrend, above its 50-day (64.65) and 200-day (49.47) averages, but momentum is fading and the price sits between the buy zone (64.6-67.3) and the sell zone (75.2-77.7). Against the uptrend, the shares cost about 14 times trailing sales while Q3 revenue grew 1.1%, and the company expects gross margin to fall in Q4. The news is neutral.",
+  "would_change": "For a buy: company figures, possibly around the January 11 conference presentation, showing sales of the new Atera platform lifting growth well above the guided 4-6%, with the uptrend intact. For a short: a close below 61.00, which would break the uptrend, or weak Q4 results or 2027 guidance.",
+  "update": {
+   "at": "2026-12-29T01:04:10-05:00",
+   "text": "A new fundamentals report, built only on the company's own results and guidance, now counts against the stock: growth excluding settlements slowed from about 9% in Q1 to 1% in Q3, and the company expects gross margin to fall in Q4 from 75%."
+  }
+ },
+ {
+  "ticker": "TTWO",
+  "name": "Take-Two Interactive Software, Inc.",
+  "decision": "Hold",
+  "price": 204.85,
+  "at": "2026-12-31T18:50:16-05:00",
+  "reason": "The evidence still points both ways, so there is no call. At 204.85 the price is below its 20, 50 and 200-day averages, has closed lower six days in a row and has trailed its sector fund by 18.1 points over 20 days. Against that, the company set its guidance on November 9, before GTA VI launched with $3.79B of day-one retail sales, so a raise with the results expected around February 9 is plausible. The shares already cost nearly 5 times the bookings guided for this fiscal year, and the news has no fresh driver.",
+  "would_change": "For a buy: the price holding 196-201 and turning up, or company figures showing GTA VI bookings above its guidance. For a short: a close below 192.50, or company news that GTA VI sales are fading or guidance will not be raised.",
+  "update": {
+   "at": "2026-12-29T01:01:38-05:00",
+   "text": "The company review was redone using only Take-Two's own results and guidance. It is mildly positive on a possible guidance raise, but rates the shares expensive rather than fair."
+  }
+ },
+ {
+  "ticker": "TSM",
+  "name": "Taiwan Semiconductor Manufacturing Company Limited",
+  "decision": "Hold",
+  "price": 339.25,
+  "at": "2026-12-31T18:49:11-05:00",
+  "reason": "The evidence still points both ways. TSMC's Q3 revenue rose 41% in dollars and its own Q4 guidance implies about 58%, at roughly 22 times the last four quarters' earnings. But the stock is in a downtrend below its 20-day, 50-day and 200-day averages, and the chip fund SMH, which it follows closely, is falling too. The latest news adds nothing to break the tie, and at 339.09 the price sits between the buy zone (317.30-326.00) and the sell zone (363.00-371.00), with results due on January 14, under 10 trading days away.",
+  "would_change": "For a buy: a close above 385.70, which would confirm a double bottom, or January 14 results with strong 2027 guidance and gross margin holding at 65% or better. For a short: a close below 314.00, or guidance that shows AI demand or margins weakening.",
+  "update": {
+   "at": "2026-12-29T00:58:36-05:00",
+   "text": "The company's finances were reviewed again using only its own results and guidance. On that basis the shares look fairly priced rather than cheap, because gross margin has slipped from its Q2 peak and heavy capital spending is holding down free cash flow."
+  }
+ },
+ {
+  "ticker": "STX",
+  "name": "Seagate Technology Holdings plc",
+  "decision": "Hold",
+  "price": 600.13,
+  "at": "2026-12-31T18:47:58-05:00",
+  "reason": "The business and the chart both lean mildly positive, but there is no good trade at 599.93. Resistance at 634-654 is closer than a stop placed below support at 537, and similar trades in the past, whether entered now or after a dip to 572, did not have good enough odds. Seagate guides to about 70% revenue growth in the December quarter, but the latest gain came almost entirely from price and mix, and both the broad market and the technology sector fund are in downtrends. There is no new company news, and earnings are due January 26.",
+  "would_change": "A close above 654 on strong volume, or a dip to 562-580 that holds while the technology sector fund stops falling, would make a buy worth testing again. A close below 537, or signs in the January 26 report that pricing or margins are slipping, would turn me negative.",
+  "update": {
+   "at": "2026-12-29T00:52:51-05:00",
+   "text": "A new review of Seagate's own filings and guidance is mildly positive: management says nearline drive prices are set in contracts through calendar 2027. Prices for 2028 are not yet set."
   }
  },
  {
@@ -394,19 +485,6 @@
   }
  },
  {
-  "ticker": "UNH",
-  "name": "UnitedHealth Group Incorporated",
-  "decision": "Hold",
-  "price": 349.5,
-  "at": "2026-12-30T19:04:11-05:00",
-  "reason": "The business and the chart point in opposite directions, so there is no call. Operating margin rose to 5.8% from 3.8% a year earlier and the company guides 2027 adjusted EPS above $23.50, but third-quarter revenue fell 0.4%. At 349.50 the stock is in a downtrend below its 50-day and 200-day averages near 372, and it has trailed the health care sector fund by 15.5 points over 60 days. No new news matters, and earnings are due January 15.",
-  "would_change": "For a buy: a close above 379, or January 15 results that confirm the 2027 guidance with revenue growing again. For a short: a close below 325, or a cut to the 2027 guidance.",
-  "update": {
-   "at": "2026-12-30T19:04:11-05:00",
-   "text": "The chart weakened from sideways to a downtrend: the 50-day average slipped below the 200-day, and the price fell back under its 20-day average. The decision is unchanged."
-  }
- },
- {
   "ticker": "VST",
   "name": "Vistra Corp.",
   "decision": "Hold",
@@ -593,84 +671,6 @@
   "update": {
    "at": "2026-12-29T19:27:25-05:00",
    "text": "The stock fell 4.2% to 32.25 on December 29 and broke the support near 32.70 that the buy case rested on. We found no company announcement that explains the drop."
-  }
- },
- {
-  "ticker": "BATRK",
-  "name": "Atlanta Braves Holdings, Inc.",
-  "decision": "Hold",
-  "price": 59.7,
-  "at": "2026-12-30T19:06:20-05:00",
-  "reason": "The chart and the business still point in opposite directions, and there is no new company news to settle it. The price is in an uptrend and touched a 52-week high of 59.72, but on about half its average volume and roughly two average daily ranges above its 20-day average. In Q3, revenue rose 4% while operating income fell 78% to $8.7M, and $333M of debt is classed as current against $122M of cash. The baseball lockout that began December 2 appears unresolved and puts the March 24 opening day at risk.",
-  "would_change": "For a buy: a labor settlement that secures the March 24 opening day, with the price holding above 55.10. For a short: regular-season games cancelled, or a close below 55.10 that breaks the uptrend.",
-  "update": {
-   "at": "2026-12-29T01:22:10-05:00",
-   "text": "A new review of the company's own filings shows its operations used $65.5M of cash in the first nine months of 2026, and adjusted operating profit before depreciation fell to $34.8M from $104.3M. Management says part of the cash shortfall is timing. The decision is still HOLD."
-  }
- },
- {
-  "ticker": "VRT",
-  "name": "Vertiv Holdings Co",
-  "decision": "Hold",
-  "price": 180.54,
-  "at": "2026-12-30T19:05:22-05:00",
-  "reason": "The business and the chart still disagree, and there is no new news to settle it. Q3 2026 sales rose 61% and operating margin reached 22.8%, but the midpoint of the company's Q4 sales guidance is only about 2% above Q3, and the shares cost about 35 times trailing earnings. At 180.58 the stock is in a downtrend, below its 50-day (193.65) and 200-day (263.30) averages, and it has trailed the industrial sector fund by 10 points over 20 days. That is one signal for and one against, which is not enough for a buy or a short.",
-  "would_change": "For a buy: a close above the 50-day average near 194 that holds, or company news of strong new orders or 2027 guidance. For a short: a close below 166, the mid-December low, or evidence that orders are slowing or data center projects are being delayed. Q4 results are expected around February 10, 2027.",
-  "update": {
-   "at": "2026-12-29T01:13:07-05:00",
-   "text": "The fundamentals were redone using only Vertiv's own results and guidance. They still show a strong business, now judged fairly valued at 35 times trailing earnings; the decision is the same."
-  }
- },
- {
-  "ticker": "TXG",
-  "name": "10x Genomics, Inc.",
-  "decision": "Hold",
-  "price": 71.92,
-  "at": "2026-12-30T19:01:45-05:00",
-  "reason": "The chart and the business still point in opposite directions, so there is no call. At 71.94 the stock is in an uptrend, above its 50-day (64.66) and 200-day (49.21) averages, but it failed above 75 for a second day and sits between the buy zone (64.6-67.3) and the sell zone (75.2-77.7). Against the uptrend, the shares cost about 14 times trailing sales while Q3 revenue grew 1.1%, and the company expects gross margin to fall in Q4. No company news was found to explain this week's rally.",
-  "would_change": "For a buy: strong Atera shipments or preliminary Q4 sales above the guided $172-182M, possibly around the January 11 conference, or a close above 78.50. For a short: a close below 61.00, or Q4 sales or 2027 guidance that show growth is not picking up.",
-  "update": {
-   "at": "2026-12-29T01:04:10-05:00",
-   "text": "A new fundamentals report, built only on the company's own results and guidance, now counts against the stock: growth excluding settlements slowed from about 9% in Q1 to 1% in Q3, and the company expects gross margin to fall in Q4 from 75%."
-  }
- },
- {
-  "ticker": "TTWO",
-  "name": "Take-Two Interactive Software, Inc.",
-  "decision": "Hold",
-  "price": 205.74,
-  "at": "2026-12-30T19:00:28-05:00",
-  "reason": "The evidence still points both ways, so there is no call. At 205.78 the price is below its 20, 50 and 200-day averages, has closed lower five days in a row and has trailed its sector fund by 18.1 points over 20 days, though on light volume. Against that, the company set its guidance on November 9, before GTA VI launched with $3.79B of day-one retail sales, so a raise with the results expected around February 9 is plausible. The shares already cost nearly 5 times the bookings guided for this fiscal year, and there is no fresh news.",
-  "would_change": "For a buy: a close above 225, or a guidance raise that the price responds to. For a short: a close below 193, which would break the November and December lows, or company figures showing GTA VI sales fading after launch.",
-  "update": {
-   "at": "2026-12-29T01:01:38-05:00",
-   "text": "The company review was redone using only Take-Two's own results and guidance. It is mildly positive on a possible guidance raise, but rates the shares expensive rather than fair."
-  }
- },
- {
-  "ticker": "TSM",
-  "name": "Taiwan Semiconductor Manufacturing Company Limited",
-  "decision": "Hold",
-  "price": 341.4,
-  "at": "2026-12-30T18:59:19-05:00",
-  "reason": "The evidence still points both ways. TSMC's Q3 revenue rose 41% in dollars and its own Q4 guidance implies about 58%, at roughly 22 times the last four quarters' earnings. But the stock is in a downtrend below its 20-day, 50-day and 200-day averages, and the chip fund SMH, which it follows closely, is falling too. The latest news adds nothing new to break the tie, and at 341.38 the price sits between the buy zone (317.30-326.00) and the sell zone (363.00-374.00), with results due on January 14.",
-  "would_change": "For a buy: a close above 385.70, which would confirm a double bottom, or January 14 results with 2027 guidance that shows growth holding up without a further squeeze on margins. For a short: a close below 314.00, or guidance that points to slowing demand or clearly lower margins.",
-  "update": {
-   "at": "2026-12-29T00:58:36-05:00",
-   "text": "The company's finances were reviewed again using only its own results and guidance. On that basis the shares look fairly priced rather than cheap, because gross margin has slipped from its Q2 peak and heavy capital spending is holding down free cash flow."
-  }
- },
- {
-  "ticker": "STX",
-  "name": "Seagate Technology Holdings plc",
-  "decision": "Hold",
-  "price": 606.78,
-  "at": "2026-12-30T18:58:00-05:00",
-  "reason": "The business and the chart both lean mildly positive, but there is no good trade at 606.58. Resistance at 634-652 is closer than a stop placed below support at 537, and similar trades in the past, whether entered now or after a dip to 570, did not have good enough odds. Seagate guides to about 70% revenue growth in the December quarter, but the latest gain came almost entirely from price and mix, and the technology sector fund is in a downtrend. There is no new company news, and earnings are due January 26.",
-  "would_change": "A close above 662, which would clear the resistance overhead, or a pullback to 562-578 that holds while the technology sector stops falling. On the other side, a close below 537 would break the pattern of rising lows. The January 26 earnings report could also change the view, above all what it says about volumes and pricing.",
-  "update": {
-   "at": "2026-12-29T00:52:51-05:00",
-   "text": "A new review of Seagate's own filings and guidance is mildly positive: management says nearline drive prices are set in contracts through calendar 2027. Prices for 2028 are not yet set."
   }
  }
 ]
