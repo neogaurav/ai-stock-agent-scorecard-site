@@ -1,5 +1,41 @@
 [
  {
+  "ticker": "MXL",
+  "name": "MaxLinear, Inc.",
+  "decision": "Hold",
+  "price": 43.53,
+  "at": "2026-12-31T11:09:45-05:00",
+  "reason": "The price touched 43.50, the top of the buy zone (41.00-43.50), but reaching the zone is not enough on its own. Only the company's results favor a buy: Q3 revenue grew 72% and the company guides Q4 to $240-260M, though that growth is not yet producing cash. Against that, the stock is in a downtrend below its 50-day (52.99) and 200-day (66.33) averages, and has lagged a semiconductor fund that is itself falling. News is neutral, and none was found that explains the drop.",
+  "would_change": "For a buy: the 41.00-43.50 zone holds and the price turns up through about 47, with chip stocks steadying, or company news that clearly improves the outlook. For a short: a close below 39.20, or a cut to guidance. The next earnings report is due January 28.",
+  "update": {
+   "at": "2026-12-30T18:51:11-05:00",
+   "text": "A US law tightening export controls on advanced semiconductors is due to take effect on January 1. MaxLinear ships much of its product to Hong Kong and mainland China, but we found no evidence yet that its chips are covered, so the decision is unchanged."
+  }
+ },
+ {
+  "ticker": "ENPH",
+  "name": "Enphase Energy, Inc.",
+  "decision": "Hold",
+  "price": 21.26,
+  "at": "2026-12-31T11:08:30-05:00",
+  "reason": "The price slipped to about $21.30, the top of the area where a buyer might step in, but nothing besides the price supports a buy: revenue fell 28.5% last quarter, guidance points to a drop of about 30% this quarter, and the stock is below its 50-day and 200-day averages. No news was found that explains the move. Shorting here with a target of $19.60 and a stop at $23.60 risks more than it could gain. Waiting to short at $23.00 with a stop at $25.40 starts at 53% odds on past prices, short of the 55% a call needs, and no new evidence justifies adding the difference.",
+  "would_change": "Toward a short: a rally into $22.90-24.30 that fails, or a close below $19.00. Toward a buy: a close above $25.10, or February 2 earnings showing US demand has stopped falling.",
+  "update": null
+ },
+ {
+  "ticker": "AMD",
+  "name": "Advanced Micro Devices, Inc.",
+  "decision": "Hold",
+  "price": 462.77,
+  "at": "2026-12-31T11:07:04-05:00",
+  "reason": "The price has dipped into the buy zone of 448 to 463, near its 200-day average, but that alone is not enough for a call. Buying at 462 with a target of 513, just under the last swing high, and a stop at 416 starts at slightly under even odds on past prices, and waiting for 450 is only slightly over even. The business is strong, with Q3 revenue up 45% and Q4 guided to about $17 billion, but the semiconductor fund SMH is down 31% over 60 days and new limits on AI chip exports to China are reported to start on January 1. Nothing new in the news explains the dip or adds a reason to buy it.",
+  "would_change": "A close back above the 50-day average near 482 with SMH no longer in a downtrend, or fourth-quarter results that confirm the $17 billion guidance and the 2027 growth outlook, would support a buy. A close below 429 would end the case for buying this dip.",
+  "update": {
+   "at": "2026-12-28T22:57:51-05:00",
+   "text": "A new review based only on AMD's own results and guidance still finds strong health and accelerating growth. It names reliance on OpenAI and Meta as a bigger risk than China export limits."
+  }
+ },
+ {
   "ticker": "MU",
   "name": "Micron Technology, Inc.",
   "decision": "Hold",
@@ -218,19 +254,6 @@
   }
  },
  {
-  "ticker": "MXL",
-  "name": "MaxLinear, Inc.",
-  "decision": "Hold",
-  "price": 44.66,
-  "at": "2026-12-30T18:51:11-05:00",
-  "reason": "The evidence still points both ways. Q3 revenue grew 72% and the company guides Q4 to $240-260M, which argues against a short, though that growth is not yet producing cash. The stock is in a downtrend below its 50-day (52.99) and 200-day (66.33) averages and has lagged a falling semiconductor fund, which argues against a buy. News is neutral, and at 44.65 the price sits between the buy zone (41.00-43.50) and the sell zone (52.20-55.10).",
-  "would_change": "For a buy: the price holding 41.00-43.50 and turning up, or a close above 56.00. For a short: a close below 39.20, or a rally into 52.20-55.10 that fails. Q4 results on January 28, or evidence that the export law covers MaxLinear's products, could also settle it.",
-  "update": {
-   "at": "2026-12-30T18:51:11-05:00",
-   "text": "A US law tightening export controls on advanced semiconductors is due to take effect on January 1. MaxLinear ships much of its product to Hong Kong and mainland China, but we found no evidence yet that its chips are covered, so the decision is unchanged."
-  }
- },
- {
   "ticker": "VST",
   "name": "Vistra Corp.",
   "decision": "Hold",
@@ -242,16 +265,6 @@
    "at": "2026-12-29T07:34:46-05:00",
    "text": "Vistra's December 21 Amazon power contract and its capacity auction result now count in the stock's favor for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
   }
- },
- {
-  "ticker": "ENPH",
-  "name": "Enphase Energy, Inc.",
-  "decision": "Hold",
-  "price": 21.62,
-  "at": "2026-12-30T19:46:20-05:00",
-  "reason": "The company's results and the chart both lean toward a short: revenue fell 28.5% last quarter, guidance for this quarter points to a drop of about 30%, and the price is below its 50-day and 200-day averages. But shorting at $21.63 with a target of $19.60 and a stop at $23.60 gains barely more than it risks, and trades of that shape start at only 49% odds on past prices. Waiting to short at $23.00 or $24.00 starts at 51-52%, still short of the 55% a call needs. There is no fresh news to justify adding the difference, and with about a quarter of the tradable shares already sold short, a good report on February 2 could push the price up sharply.",
-  "would_change": "Toward a short: a rally into $22.90-24.30 that fails, or a close below $19.00. Toward a buy: a close above $25.10, or February 2 earnings showing US demand has stopped falling.",
-  "update": null
  },
  {
   "ticker": "PANW",
@@ -658,19 +671,6 @@
   "update": {
    "at": "2026-12-28T23:01:33-05:00",
    "text": "The fundamentals were redone using only AppLovin's own results and guidance, and they now read as mildly positive: trailing free cash flow is about $4.9 billion, and the shares trade at about 34 times trailing earnings. That makes two mildly positive reports instead of one, but still not a strong enough case to buy."
-  }
- },
- {
-  "ticker": "AMD",
-  "name": "Advanced Micro Devices, Inc.",
-  "decision": "Hold",
-  "price": 472.25,
-  "at": "2026-12-30T18:31:45-05:00",
-  "reason": "The business is strong: Q3 revenue rose 45% and AMD guides Q4 to about $17 billion, up about 66%. The price does not offer a good entry, though. At 473.05 it sits between its 200-day average (462) and 50-day average (482), with the last swing high at 515.64 about 43 points away and a stop below support at 427 risking about 46. Buying now or waiting for 460 both start at about even odds on past prices, and the semiconductor fund SMH is down 31% over 60 days, so there is not enough evidence for a call.",
-  "would_change": "A buy: a close above 515.64, or a hold of the 448-463 area while SMH stops falling. A short: a close below 429, or AMD cutting its Q4 or 2027 outlook. Earnings are due February 2.",
-  "update": {
-   "at": "2026-12-28T22:57:51-05:00",
-   "text": "A new review based only on AMD's own results and guidance still finds strong health and accelerating growth. It names reliance on OpenAI and Meta as a bigger risk than China export limits."
   }
  }
 ]
