@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "VRDN",
+  "name": "Viridian Therapeutics, Inc.",
+  "decision": "Hold",
+  "price": 39.22,
+  "at": "2026-12-30T19:42:41-05:00",
+  "reason": "Only the chart favors a buy, and only mildly; nothing favors a short. The stock is well above its 50-day and 200-day averages, but momentum is fading after a 106% gain in 60 days. The company's finances are balanced between a strong first quarter of Lumvoa sales ($24.7M) and a price of roughly 44 times those sales annualized, after net cash. There was no company news.",
+  "would_change": "Fourth-quarter Lumvoa sales, with earnings expected around February 25, or company news that clearly changes the value. On the chart, a rebound from the $37.90-$38.90 area or a close above $43.00 would strengthen the case for a buy; a close below $37.30 would weaken it.",
+  "update": {
+   "at": "2026-12-30T19:42:41-05:00",
+   "text": "The stock closed at $39.20, below its 20-day average of $39.53, on lighter volume than usual. The area where the chart would favor buying moved down to $37.90-$38.90."
+  }
+ },
+ {
   "ticker": "MU",
   "name": "Micron Technology, Inc.",
   "decision": "Hold",
@@ -143,29 +156,78 @@
   }
  },
  {
+  "ticker": "VST",
+  "name": "Vistra Corp.",
+  "decision": "Hold",
+  "price": 142.49,
+  "at": "2026-12-30T19:48:16-05:00",
+  "reason": "The chart and the news both lean mildly positive: swing lows are rising, and the 20-year Amazon power contract and strong capacity auction still count. But the stock closed at 142.48, below its 200-day average of 146.80, and the company's own guidance points to slower growth in 2027 with more debt. Buying now with a stop at 133.50 and a target of 151.50, or a stop at 132.90 and a target of 158, starts at 51% on past prices, and so does waiting for 140. No new company news lifts that to the 55% a call needs.",
+  "would_change": "For a buy: a close back above the 200-day average near 147 on strong volume, or Vistra disclosing contract terms or raising 2027 guidance. For a short: a close below 134, which would break the 50-day average, together with negative company news.",
+  "update": {
+   "at": "2026-12-29T07:34:46-05:00",
+   "text": "Vistra's December 21 Amazon power contract and its capacity auction result now count in the stock's favor for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "ENPH",
+  "name": "Enphase Energy, Inc.",
+  "decision": "Hold",
+  "price": 21.62,
+  "at": "2026-12-30T19:46:20-05:00",
+  "reason": "The company's results and the chart both lean toward a short: revenue fell 28.5% last quarter, guidance for this quarter points to a drop of about 30%, and the price is below its 50-day and 200-day averages. But shorting at $21.63 with a target of $19.60 and a stop at $23.60 gains barely more than it risks, and trades of that shape start at only 49% odds on past prices. Waiting to short at $23.00 or $24.00 starts at 51-52%, still short of the 55% a call needs. There is no fresh news to justify adding the difference, and with about a quarter of the tradable shares already sold short, a good report on February 2 could push the price up sharply.",
+  "would_change": "Toward a short: a rally into $22.90-24.30 that fails, or a close below $19.00. Toward a buy: a close above $25.10, or February 2 earnings showing US demand has stopped falling.",
+  "update": null
+ },
+ {
   "ticker": "PANW",
   "name": "Palo Alto Networks, Inc.",
   "decision": "Hold",
-  "price": 524.86,
-  "at": "2026-12-30T14:06:33-05:00",
-  "reason": "The price reached the 513 to 525 zone in a rally across security stocks, not on news about the company. That zone marks where to take profit, not where to short: the trend is up and the stock is at a new 52-week high. Buying is no better supported, because the price is far above its 50-day average and well over 100 times the company's own fiscal 2027 adjusted earnings guidance, while its revenue guidance implies growth slowing to about 18% in the second half. With the chart mildly positive, the fundamentals mildly negative and the news neutral, neither side has enough support.",
-  "would_change": "For a buy, a pullback to 463 to 482 that holds above 451, together with positive company news or results. For a short, a close below 451 with the fundamentals still weak for the price. The next earnings report is due February 16.",
+  "price": 522.9,
+  "at": "2026-12-30T19:45:03-05:00",
+  "reason": "The evidence is still split. The trend is up and the stock set a new 52-week high of 535.85, but it closed about 13 dollars below that on average volume, with RSI at 76 and the price about 31% above its 50-day average. Against that, it trades at well over 100 times the company's own fiscal 2027 adjusted earnings guidance, and its revenue guidance implies growth slowing from 39% last quarter to about 18% in the second half. The news is neutral, so neither a buy nor a short has enough support.",
+  "would_change": "For a buy: a pullback into 479 to 498 that holds above 466, together with company news or results that support the price. For a short: a close below 466, which would lose the 20-day average and fill the December 18 gap, with the growth slowdown still in place.",
   "update": {
    "at": "2026-12-30T14:06:33-05:00",
    "text": "The stock broke above its previous high of 513.68 as security stocks rallied after Google said a hacker stole code from two Gemini models. No new company news was found that changes the view."
   }
  },
  {
+  "ticker": "CRDO",
+  "name": "Credo Technology Group Holding Ltd",
+  "decision": "Hold",
+  "price": 88.17,
+  "at": "2026-12-30T19:43:46-05:00",
+  "reason": "The evidence still points both ways, so there is no call. Fiscal Q2 revenue rose 101.5% to $540.2M and the company guides to $645-655M next quarter, but one customer supplied 51% of revenue and gross margin is guided flat to lower. The stock is in a clear downtrend at 88.23, below its 50-day and 200-day averages, and trails the chip fund SMH by 18.5 points over 20 days. News is neutral: a reported shortage of optical chips could help Credo, but no new order or guidance backs that up.",
+  "would_change": "For a buy: the 83.50 support holds and the price closes back above 99, or Credo announces a major new customer or higher guidance. For a short: a close below 83.50 together with bad company news, such as a large customer cutting orders.",
+  "update": {
+   "at": "2026-12-28T23:24:13-05:00",
+   "text": "The fundamental report was rebuilt from the company's own filings and guidance alone. It now rates the shares fairly valued, at 29.4 times trailing GAAP earnings, instead of cheap; the decision is the same."
+  }
+ },
+ {
   "ticker": "ULTA",
   "name": "Ulta Beauty, Inc.",
   "decision": "Hold",
-  "price": 590.05,
-  "at": "2026-12-30T11:16:12-05:00",
-  "reason": "The stock has dropped about 3% to $589, the top of the $566-589 area where buyers might step in, but reaching that area is not enough for a buy. The fall took it below the $595 support that had held on three dips this month, and we found no news that explains it. The business is mildly positive (third-quarter sales up 7.8%, earnings per share up 14.8%), but the chart is mildly negative and the news is neutral, so the evidence does not favor either side.",
-  "would_change": "For a buy: the $566-589 area holds and the price closes back above about $614, showing the short-term decline has ended. For a short: a close below $545, just under the 200-day average, or news that holiday sales are falling short of the company's guidance.",
+  "price": 590.12,
+  "at": "2026-12-30T19:41:49-05:00",
+  "reason": "The evidence still does not favor either side. The business is mildly positive: third-quarter sales rose 7.8% and earnings per share 14.8%, though the company guides to sales growth of only about 5% in the holiday quarter. The chart is mildly negative: the stock closed at $590, below the $595 support that had held through December, and it has trailed its sector fund XLY by about 6 points over 20 days. We found no news that explains the drop.",
+  "would_change": "For a buy: the price steadies in the $566-584 area and turns up, or closes back above its 20-day average near $628. For a short: a close below $545, just under the 200-day average, or news that holiday sales are falling short of the company's guidance.",
   "update": {
    "at": "2026-12-30T11:16:12-05:00",
    "text": "The stock fell below $595, a support level that had held on three dips this month. We found no company news behind the drop."
+  }
+ },
+ {
+  "ticker": "REPL",
+  "name": "Replimune Group, Inc.",
+  "decision": "Hold",
+  "price": 22.88,
+  "at": "2026-12-30T19:40:42-05:00",
+  "reason": "Only the chart favors a buy, and only mildly: at $22.85 the stock is above its 50-day average of $21.17, but it fell 4.6% on above-normal volume after stalling again near $24.60, and it has trailed the biotech fund XBI by about 5 points over 20 days. No company news was found to explain the drop. Early ordering for its melanoma therapy is encouraging, but no product sales have been reported yet and the share price already assumes a large launch. One mild signal out of three is not enough for a call.",
+  "would_change": "Toward a buy: strong first sales figures, possibly around the January 11 conference or the February 3 earnings, or a close above $24.64 on heavy volume. Toward a short: a close below $20.00, weak first sales, or another share sale.",
+  "update": {
+   "at": "2026-12-29T01:24:32-05:00",
+   "text": "A fresh look at the company's own filings moved the fundamentals to neutral: good early uptake is offset by the price and the chance of another share sale. That leaves the chart as the only support for a buy."
   }
  },
  {
@@ -609,68 +671,6 @@
   "update": {
    "at": "2026-12-28T22:57:51-05:00",
    "text": "A new review based only on AMD's own results and guidance still finds strong health and accelerating growth. It names reliance on OpenAI and Meta as a bigger risk than China export limits."
-  }
- },
- {
-  "ticker": "VST",
-  "name": "Vistra Corp.",
-  "decision": "Hold",
-  "price": 141.73,
-  "at": "2026-12-30T15:08:53-05:00",
-  "reason": "The price has dipped into the 138-142 buy zone, but the dip alone is not enough for a buy. The chart and the news both lean only mildly positive, while fundamentals are balanced: the company guides to about 4% more adjusted free cash flow before growth spending in 2027, with more debt. Buying at about 142 with a stop at 132.90 and a target of 151.50 or 158 starts at 51% on past prices. No news was found that explains the roughly 3% fall, and nothing new lifts the odds to the 55% a call needs.",
-  "would_change": "A bounce from 138-142 on strong volume, a close back above the 200-day average near 147, or a disclosed Amazon contract price that raises guidance would favor a buy. A close below 134 would mean the December recovery has failed.",
-  "update": {
-   "at": "2026-12-29T07:34:46-05:00",
-   "text": "Vistra's December 21 Amazon power contract and its capacity auction result now count in the stock's favor for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
-  "ticker": "ENPH",
-  "name": "Enphase Energy, Inc.",
-  "decision": "Hold",
-  "price": 21.33,
-  "at": "2026-12-30T15:07:18-05:00",
-  "reason": "The price fell about 3.5% to $21.36, into the area where a buyer might step in, but nothing supports a buy: revenue fell 28.5% last quarter, guidance points to a drop of about 30% this quarter, and the price is below its 50-day and 200-day averages. No news was found that explains the fall. Shorting here is no better: with a target of $19.60 and a stop at $25.40 it risks more than twice what it could gain. Waiting to short at $23.00 or $24.00 starts at only 51-52% odds on past prices, short of the 55% a call needs.",
-  "would_change": "Toward a short: a rally into $22.90-24.50 that fails, or a close below $19.00. Toward a buy: a close above $25.30, or February 2 earnings showing US demand has stopped falling.",
-  "update": null
- },
- {
-  "ticker": "CRDO",
-  "name": "Credo Technology Group Holding Ltd",
-  "decision": "Hold",
-  "price": 87.88,
-  "at": "2026-12-30T13:06:31-05:00",
-  "reason": "The price slipped to 87.89, inside the 83.50-88.00 support zone, but reaching support is not enough to buy. The stock is in a clear downtrend, below its 50-day and 200-day averages, and trails the chip fund SMH by about 25 points over 20 days. The company's results are good, with fiscal Q2 revenue up 101.5% to $540.2M and $645-655M guided for next quarter, but one customer supplied 51% of revenue. News is neutral: no company event was found behind the latest drop, so the evidence still points both ways.",
-  "would_change": "For a short: a close below 83.50, or bad news on orders from the largest customer. For a buy: a close above 107.80, or company news of large new orders or higher guidance. The next earnings report is due March 3, 2027.",
-  "update": {
-   "at": "2026-12-28T23:24:13-05:00",
-   "text": "The fundamental report was rebuilt from the company's own filings and guidance alone. It now rates the shares fairly valued, at 29.4 times trailing GAAP earnings, instead of cheap; the decision is the same."
-  }
- },
- {
-  "ticker": "VRDN",
-  "name": "Viridian Therapeutics, Inc.",
-  "decision": "Hold",
-  "price": 39.3,
-  "at": "2026-12-30T11:17:16-05:00",
-  "reason": "The price slipped to about $39.42, inside the $37.90-$39.50 area where the chart would favor buying, but a better price alone is not enough for a call. Only the chart favors a buy: the news check found nothing new, though one news source was unavailable, and the company's finances are balanced between a strong first quarter of Lumvoa sales ($24.7M) and a price of roughly 44 times those sales annualized. Momentum has been cooling after the stock roughly doubled in 60 days.",
-  "would_change": "Company news that adds to the case, such as strong Q4 Lumvoa sales or the FDA accepting the elegrobart application, while the uptrend holds would favor a buy. A close below $37.30 would break the December lows and weaken the chart case.",
-  "update": {
-   "at": "2026-12-29T01:19:25-05:00",
-   "text": "A new fundamentals report, built from the company's own filings, is neutral. It adds one caution: receivables of $29.8M exceed Lumvoa's whole first quarter of sales, so some of those sales may be distributors stocking up rather than patient demand."
-  }
- },
- {
-  "ticker": "REPL",
-  "name": "Replimune Group, Inc.",
-  "decision": "Hold",
-  "price": 22.5,
-  "at": "2026-12-30T11:14:47-05:00",
-  "reason": "The price slipped about 5% to $22.77, into the top of the $20.90-22.80 zone where the chart would favor buying, but a lower price alone is not enough for a call. The chart is still the only one of the three reports that favors a buy, and only mildly. No company news was found to explain the drop. Early ordering for its melanoma therapy is encouraging, but no product sales have been reported yet, and an enterprise value of about $2.4 billion at $23.24 a share already assumed a large launch.",
-  "would_change": "Toward a buy: strong first sales figures, possibly around the January 11 conference or the February 3 earnings, or a close above $24.64 on heavy volume. Toward a short: a close below $20.00 together with weak first sales or another share sale.",
-  "update": {
-   "at": "2026-12-29T01:24:32-05:00",
-   "text": "A fresh look at the company's own filings moved the fundamentals to neutral: good early uptake is offset by the price and the chance of another share sale. That leaves the chart as the only support for a buy."
   }
  }
 ]
