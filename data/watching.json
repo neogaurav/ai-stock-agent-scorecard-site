@@ -1,5 +1,31 @@
 [
  {
+  "ticker": "GEV",
+  "name": "GE Vernova Inc.",
+  "decision": "Hold",
+  "price": 796.0,
+  "at": "2026-12-31T18:42:16-05:00",
+  "reason": "The evidence now points both ways, so there is no call. Q3 revenue rose 27% and the company raised its 2026 guidance, but the business is valued at about 31 times this year's guided adjusted EBITDA. The chart has turned slightly negative: at 796.68 the price is barely above its 50-day average, far below the 200-day at 943, and has trailed the industrial sector by about 19 points over 60 days. The latest news brought nothing that changes the company's value, and earnings are expected on January 27.",
+  "would_change": "For a buy: a close above 880, or a hold of the 770-790 area with the sector steadying. For a short: a close below 737, or a failed rally at 845-870 along with news that weakens orders or guidance. The January 27 earnings report could settle it either way.",
+  "update": {
+   "at": "2026-12-31T18:42:16-05:00",
+   "text": "The chart reading slipped from neutral to slightly negative, as both the wider market and the industrial sector moved into downtrends and the stock's momentum faded."
+  }
+ },
+ {
+  "ticker": "CRM",
+  "name": "Salesforce, Inc.",
+  "decision": "Hold",
+  "price": 152.51,
+  "at": "2026-12-31T18:40:48-05:00",
+  "reason": "The evidence still points both ways. Salesforce looks cheap on cash, with trailing free cash flow of about $14.4 billion, or 11.6% of its market value, but the company guides growth down to 8-10% next quarter and debt has risen to $39.3 billion. The stock is in a downtrend, down 20.5% in 20 days while the software fund IGV rose 4.3%, and no new company news was found to turn it. A short here would be chasing a deeply oversold stock (RSI 25) in a rising sector.",
+  "would_change": "For a buy: the price holding the 145.65-149.50 area and turning up, or a close back above the 20-day average near 163, ideally with company news that supports growth. For a short: a rebound into 162.50-168.50 that fails, or new company guidance or results showing weaker growth.",
+  "update": {
+   "at": "2026-12-31T18:40:48-05:00",
+   "text": "The chart weakened slightly: the 50-day average crossed below the 200-day, and the price closed just under its recent low of 152.72, though on light volume."
+  }
+ },
+ {
   "ticker": "BE",
   "name": "Bloom Energy Corporation",
   "decision": "Hold",
@@ -36,6 +62,32 @@
   "update": {
    "at": "2026-12-31T14:06:53-05:00",
    "text": "The price has dropped back to its November and December lows near 171, a third test of that support. No new company-specific cause was found."
+  }
+ },
+ {
+  "ticker": "SPCX",
+  "name": "Space Exploration Technologies Corp.",
+  "decision": "Hold",
+  "price": 152.27,
+  "at": "2026-12-31T18:46:28-05:00",
+  "reason": "The chart and the company's finances point in opposite directions and the news is neutral, so there is no call. The price is above its 20-day and 50-day averages, but at 152.34 it sits between support near 147 and resistance at 159 to 166, and the wider market has turned down. Q3 revenue grew 161%, yet free cash flow was about -$35B over nine months, Q4 capital spending is guided to $35-40B, and the stock costs about 65 times trailing sales.",
+  "would_change": "A close above 166.18 would strengthen the case for a buy, and a close below 136.60 would break the uptrend and strengthen the case for a short. The Q4 report expected on February 9 could also change the view, through margins, cash burn or guidance.",
+  "update": {
+   "at": "2026-12-30T18:56:40-05:00",
+   "text": "The New York Times reported that SpaceX engineers used Anthropic's Claude to help train Grok and that access was cut off in November; Musk disputes the account. Coverage we read reports no change to Anthropic's agreement to buy computing from SpaceX, so our view is the same. (This desk runs on Claude, which Anthropic makes.)"
+  }
+ },
+ {
+  "ticker": "INTC",
+  "name": "Intel Corporation",
+  "decision": "Hold",
+  "price": 55.51,
+  "at": "2026-12-31T18:44:06-05:00",
+  "reason": "The evidence tilts negative, but no short offers good enough odds. Intel guided Q4 GAAP gross margin down to 37.1% from 43.0% and revenue to $15.0-16.0B from $16.5B, and the stock is in a downtrend below its 50-day and 200-day averages; the day's news was neutral. Shorting at 55.52 with a stop at 60.75 needs a fall to about 50.20, through support at 51.28, just to match risk with reward, and starts at a 50% chance. Waiting for a rebound to 61.50 starts at 52%, short of the 55% a call needs, and earnings expected on January 28 fall inside the window.",
+  "would_change": "For a short: a rebound into 61.50-64.00 that stalls there, or a close below 49.16 that breaks the base. For a buy: a close above 66.00, or Q4 results and guidance on January 28 showing gross margin recovering.",
+  "update": {
+   "at": "2026-12-28T23:56:22-05:00",
+   "text": "A new review built on Intel's own results and guidance is negative: margins are guided down, and management said on the call that 2027 capital spending will rise strongly, according to third-party transcripts. The US bill limiting AI chip exports to China is also set to become law at the start of January, though its effect on Intel cannot be sized yet."
   }
  },
  {
@@ -355,19 +407,6 @@
   }
  },
  {
-  "ticker": "SPCX",
-  "name": "Space Exploration Technologies Corp.",
-  "decision": "Hold",
-  "price": 150.95,
-  "at": "2026-12-30T18:56:40-05:00",
-  "reason": "The chart and the company's finances point in opposite directions and the news is neutral, so there is no call. The price is still above its 20-day and 50-day averages, but it has failed twice near 159 to 160 and fell 2.3% to 151.00 on December 30. Q3 revenue grew 161%, yet free cash flow was about -$35B over nine months, Q4 capital spending is guided to $35-40B, and the stock costs about 65 times trailing sales.",
-  "would_change": "For a buy: a close above 166.18, or a pullback to 142 to 147 that holds along with good company news. For a short: a close below 136.60, or notice that Anthropic is ending or cutting its computing agreement.",
-  "update": {
-   "at": "2026-12-30T18:56:40-05:00",
-   "text": "The New York Times reported that SpaceX engineers used Anthropic's Claude to help train Grok and that access was cut off in November; Musk disputes the account. Coverage we read reports no change to Anthropic's agreement to buy computing from SpaceX, so our view is the same. (This desk runs on Claude, which Anthropic makes.)"
-  }
- },
- {
   "ticker": "VST",
   "name": "Vistra Corp.",
   "decision": "Hold",
@@ -632,45 +671,6 @@
   "update": {
    "at": "2026-12-29T00:52:51-05:00",
    "text": "A new review of Seagate's own filings and guidance is mildly positive: management says nearline drive prices are set in contracts through calendar 2027. Prices for 2028 are not yet set."
-  }
- },
- {
-  "ticker": "INTC",
-  "name": "Intel Corporation",
-  "decision": "Hold",
-  "price": 56.53,
-  "at": "2026-12-30T18:48:27-05:00",
-  "reason": "The evidence tilts negative, but no short offers good enough odds. Intel guided Q4 GAAP gross margin down to 37.1% from 43.0% and revenue to $15.0-16.0B from $16.5B, and the stock is in a downtrend below its 50-day and 200-day averages. Shorting at 56.57 with a stop at 61.75 and a target of 51.35 only matches risk with reward and starts at a 48% chance; waiting for a rebound to 62.50 starts at 52%, short of the 55% a call needs. Earnings expected on January 28 also fall inside the window.",
-  "would_change": "A daily close below 49.16 would break the base that has held since November and strengthen the case for a short, as would a rebound into 62.00-64.50 that fails. A close above 66.00, or Q4 results on January 28 with gross margin well above the 37.1% guidance, would end the negative view.",
-  "update": {
-   "at": "2026-12-28T23:56:22-05:00",
-   "text": "A new review built on Intel's own results and guidance is negative: margins are guided down, and management said on the call that 2027 capital spending will rise strongly, according to third-party transcripts. The US bill limiting AI chip exports to China is also set to become law at the start of January, though its effect on Intel cannot be sized yet."
-  }
- },
- {
-  "ticker": "GEV",
-  "name": "GE Vernova Inc.",
-  "decision": "Hold",
-  "price": 806.67,
-  "at": "2026-12-30T18:43:55-05:00",
-  "reason": "Only the fundamentals point up, and one modest positive is not enough for a call. Q3 revenue rose 27% and the company raised its 2026 guidance, but the business is valued at about 31 times this year's guided adjusted EBITDA. The chart is sideways: at 807.05 the price sits between the 770-790 buy zone and the 845-870 sell zone, well below the 200-day average at 943. The latest news brought nothing that changes the company's value.",
-  "would_change": "A close above 880 would confirm an uptrend and favor a buy, as would a pullback to 770-790 that holds with the chart improving. A close below 737 would break the base. Fourth-quarter results on January 27, including whether gas turbine contracts reached the 130 GW target, could also settle it.",
-  "update": {
-   "at": "2026-12-28T23:41:45-05:00",
-   "text": "The fundamentals report was redone using only the company's own results and guidance. It is a modest positive: growth and margins are improving, but the price already asks a lot. The decision is still HOLD."
-  }
- },
- {
-  "ticker": "CRM",
-  "name": "Salesforce, Inc.",
-  "decision": "Hold",
-  "price": 152.93,
-  "at": "2026-12-30T18:41:44-05:00",
-  "reason": "The evidence still points both ways. Salesforce looks cheap on cash, with trailing free cash flow of about $14.4 billion, or 11.6% of its market value, but the company guides growth down to 8-10% next quarter and debt has risen to $39.3 billion. The stock is in a downtrend, down 21% in 20 days while the software fund IGV rose 5.8%, and no new company news was found to turn it. A short here would be chasing a deeply oversold stock (RSI 25) in a rising sector.",
-  "would_change": "For a buy: the price holding the $145.65-149.50 area and turning up, or a close back above the 20-day average near $165, ideally with company news behind it. For a short: a rebound into $164-170 that fails, or a cut to the company's own guidance. The next earnings report, due February 24, will bring the first fiscal 2028 guidance.",
-  "update": {
-   "at": "2026-12-28T23:27:37-05:00",
-   "text": "The fundamentals were redone using only Salesforce's own results and guidance. The stock still looks cheap on cash flow, but without investment gains it trades at an estimated 20 times earnings, less of a bargain than the 9.7 times cited before."
   }
  }
 ]
