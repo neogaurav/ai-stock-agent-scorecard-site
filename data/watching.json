@@ -1,5 +1,31 @@
 [
  {
+  "ticker": "SNPS",
+  "name": "Synopsys, Inc.",
+  "decision": "Hold",
+  "price": 411.41,
+  "at": "2026-12-30T19:19:27-05:00",
+  "reason": "The chart and the news both lean mildly negative: the stock is below its 20, 50 and 200-day averages and trails software stocks by 11 points over 20 days, and the pending US chip export law could reach design software, with China reported at about 10% of revenue. The company's own results are neutral, and it is not confirmed that the law covers Synopsys. On past prices, a short started at 51% from today's price and 51% from a rise to 436, and a drop on light volume is too little to lift either to the 55% a call needs. A short from here would also have to break support at 389-392 to pay more than it risks, and would run through the February 24 earnings report.",
+  "would_change": "For a short: a close below 386 on heavy volume, or confirmation that the export law covers chip design software. For a buy: a close back above 442, the top of its main averages, or official word that design software is exempt.",
+  "update": {
+   "at": "2026-12-30T19:19:27-05:00",
+   "text": "The stock fell 2.0% to 411.41 and closed below the 416-426 range it had held since the December 22 drop, though on about two-thirds of normal volume. There was no new company news of substance."
+  }
+ },
+ {
+  "ticker": "SKHY",
+  "name": "SK hynix Inc.",
+  "decision": "Hold",
+  "price": 116.06,
+  "at": "2026-12-30T19:18:06-05:00",
+  "reason": "The chart and the news both lean mildly negative: the stock is in a downtrend below its 20-day and 50-day averages and has lagged the chip sector fund SMH, a Chinese memory rival is coming off a Pentagon list, and US licences for its China plants expire on December 31 with no renewal found. Against a short, Q3 operating margin was 79.7%, and the shares cost about 7 times trailing operating profit after tax. A short from 116.08 with a target of 102.50 and a stop at 128.50 starts at even odds on past prices, and so does waiting for a bounce to 125.50. Nothing new is strong enough to lift either to the 55% a call needs.",
+  "would_change": "For a short: a close below 114.80 on heavy volume, or US limits that cut output at the China plants. For a buy: a close above 137.50, or a pullback to 102-107 that holds above 101.50. Q4 results are due around January 27.",
+  "update": {
+   "at": "2026-12-30T19:18:06-05:00",
+   "text": "SK hynix agreed on December 30 to buy about $6.9 billion of chipmaking machines from ASML, with the last due by the end of 2028; it gave no new guidance with the order. The stock dipped below its December 15 low of 116.02 during the day but closed just above it, at 116.08."
+  }
+ },
+ {
   "ticker": "NVDA",
   "name": "NVIDIA Corporation",
   "decision": "Hold",
@@ -127,6 +153,29 @@
   "update": {
    "at": "2026-12-30T11:16:12-05:00",
    "text": "The stock fell below $595, a support level that had held on three dips this month. We found no company news behind the drop."
+  }
+ },
+ {
+  "ticker": "TSLA",
+  "name": "Tesla, Inc.",
+  "decision": "Hold",
+  "price": 387.41,
+  "at": "2026-12-30T19:23:39-05:00",
+  "reason": "The evidence still leans mildly negative: third-quarter operating income fell 56% on flat revenue, the shares cost about 425 times trailing earnings, a US door-handle safety probe covers about 3.7 million vehicles, and the stock has trailed its sector fund by 5.9 points over 20 days. That is not enough for a short. At about $388 the price is in the middle of its range and just above its 50-day and 200-day averages, and on past prices a short now or after a rise to $404 starts at about even odds, short of the 55% a call needs. Fourth-quarter deliveries, expected within days, could move the price either way.",
+  "would_change": "For a short: weak fourth-quarter deliveries, a door-handle recall that needs new hardware, or a close below the 200-day average near $379. For a buy: strong deliveries with a close above $431, or a fall to $344-358 that holds.",
+  "update": null
+ },
+ {
+  "ticker": "PSX",
+  "name": "Phillips 66",
+  "decision": "Hold",
+  "price": 260.11,
+  "at": "2026-12-30T19:20:25-05:00",
+  "reason": "The evidence still points both ways. The chart is mildly positive: at $260.14 the stock is above its 50-day average ($254.90), but volume was light and it sits just under resistance at $265.17. Against that, refining supplied about 85% of Q3 adjusted pre-tax profit at record margins, and the benchmark US refining margin roughly halved between mid-September and early December. There was no important new company news to settle it.",
+  "would_change": "For a buy: a close above $276.50, or a close above $265.17 on strong volume together with evidence that refining margins are holding up. For a short: a close below $246.90 together with further falls in refining margins. Q4 results on February 2, 2027 could settle it either way.",
+  "update": {
+   "at": "2026-12-29T19:44:05-05:00",
+   "text": "The stock rose 3.1% to $261.85, closing above its 50-day average and its December 2 high of $255.91, which turns the chart from sideways to an uptrend. We found no company news behind the move."
   }
  },
  {
@@ -622,55 +671,6 @@
   "update": {
    "at": "2026-12-29T19:51:01-05:00",
    "text": "On December 29 a federal appeals court ruled for Moderna on COVID-19 vaccine doses sold to the U.S. government, so it would not owe Arbutus and Genevant up to $1.3 billion more if the ruling stands. They are considering a further appeal. The stock closed at $251.00, and its chart improved from neutral to mildly positive."
-  }
- },
- {
-  "ticker": "PSX",
-  "name": "Phillips 66",
-  "decision": "Hold",
-  "price": 261.89,
-  "at": "2026-12-29T19:44:05-05:00",
-  "reason": "The evidence still points both ways. The chart has improved: at $261.85 the stock is back above its 50-day average ($255.48), but volume was light and it sits just under resistance at $265.17. Against that, refining supplied about 85% of Q3 adjusted pre-tax profit at record margins, and the benchmark US refining margin roughly halved between mid-September and early December. There was no important new company news to settle it.",
-  "would_change": "For a buy: a close above $265.17 on stronger volume, together with evidence that refining margins are holding up. For a short: a close below $246.90 with refining margins still falling. Q4 results on February 2, 2027 could settle it either way.",
-  "update": {
-   "at": "2026-12-29T19:44:05-05:00",
-   "text": "The stock rose 3.1% to $261.85, closing above its 50-day average and its December 2 high of $255.91, which turns the chart from sideways to an uptrend. We found no company news behind the move."
-  }
- },
- {
-  "ticker": "SKHY",
-  "name": "SK hynix Inc.",
-  "decision": "Hold",
-  "price": 117.36,
-  "at": "2026-12-29T19:39:47-05:00",
-  "reason": "The chart and the news both lean mildly negative: the stock is in a downtrend below its 20-day and 50-day averages, a Chinese memory rival is coming off a Pentagon list, and US licences for its China plants expire on December 31 with no confirmed renewal found. Against a short, Q3 operating margin was 79.7%, and the shares cost about 7 times trailing operating profit after tax. A short from 117.32 with a target of 102.50 and a stop at 132 starts at even odds on past prices and pays only about as much as it risks, and nothing new is strong enough to lift it to the 55% a call needs.",
-  "would_change": "For a short: a failed bounce into 128-132.50, or a confirmed lapse of the China plant licences that limits production. For a buy: a hold of the 102-107 area with momentum turning up, a close above 137.50, or strong Q4 results and guidance on January 27.",
-  "update": {
-   "at": "2026-12-29T19:39:47-05:00",
-   "text": "The stock fell 3.4% to 117.32 and its momentum turned down just above the December 15 low of 116.02. That floor now looks too weak to buy against, so the area of interest for a buy drops from 116-119 to 102-107."
-  }
- },
- {
-  "ticker": "TSLA",
-  "name": "Tesla, Inc.",
-  "decision": "Hold",
-  "price": 384.08,
-  "at": "2026-12-29T19:48:22-05:00",
-  "reason": "The evidence leans mildly negative: third-quarter operating income fell 56% on flat revenue, the shares cost about 425 times trailing earnings, US regulators have widened a door-handle safety probe to about 3.7 million vehicles, and the stock has trailed its sector fund by 5.8 points over 20 days. That is not enough for a short. At about $384 the price is in the middle of its range, almost exactly on its 50-day average, and on past prices a short now or after a rise to $404 starts at even odds, short of the 55% a call needs. Fourth-quarter deliveries, not yet published, could move the price either way.",
-  "would_change": "For a short: a close below the 200-day average near $379 with weak fourth-quarter deliveries, or a door-handle recall that needs new hardware. For a buy: a close above $431, or a pullback to $344-358 that holds, with deliveries growing again and operating margin recovering.",
-  "update": null
- },
- {
-  "ticker": "SNPS",
-  "name": "Synopsys, Inc.",
-  "decision": "Hold",
-  "price": 419.48,
-  "at": "2026-12-29T19:41:13-05:00",
-  "reason": "The chart and the news both lean mildly negative: the stock is below its 20, 50 and 200-day averages and trails software stocks, and the pending US chip export law could reach design software, with China reported at about 10% of revenue. The company's own results are neutral, and it is not confirmed that the law covers Synopsys. On past prices, a short started at 51% from today's price and 50% from a rise to 437, and nothing new today lifts either to the 55% a call needs. A 60-day call would also run through the February 24 earnings report.",
-  "would_change": "For a short: confirmation that the export law covers chip design software, a cut to fiscal 2027 guidance, or a close below 386. For a buy: a hold of the 389-400 area with momentum turning up, a close back above 443, or rules that leave design software out.",
-  "update": {
-   "at": "2026-12-29T07:34:38-05:00",
-   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
   }
  }
 ]
