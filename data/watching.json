@@ -1,5 +1,15 @@
 [
  {
+  "ticker": "ASML",
+  "name": "ASML Holding N.V.",
+  "decision": "Hold",
+  "price": 1354.56,
+  "at": "2027-01-01T11:56:35-05:00",
+  "reason": "The business is strong and the chart is mildly positive, but no buy has good enough odds yet. Q3 sales grew 55%, the company's fourth-quarter guidance means growth of about 50%, and the stock has beaten the chip fund SMH by 8 points over 20 days. But both are still in downtrends, and at $1,354 the stock is below its 50-day average near $1,417, which leaves little room above for a stop below the December lows. The plans tested on past prices started at 49-52%, short of the 55% a call needs. A large SK hynix order is offset by a new US export law aimed at sales and servicing in China, which is about 20% of sales.",
+  "would_change": "For a buy: a close above $1,460, or a dip to $1,245-1,300 that holds, or strong 2027 guidance with the January 27 results. For a short: a close below $1,230, or the export law cutting the company's China sales sooner than expected.",
+  "update": null
+ },
+ {
   "ticker": "GOOG",
   "name": "Alphabet Inc.",
   "decision": "Hold",
