@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "VST",
+  "name": "Vistra Corp.",
+  "decision": "Hold",
+  "price": 138.63,
+  "at": "2026-12-31T19:24:44-05:00",
+  "reason": "Only the news still leans positive, and only mildly: the 20-year Amazon power contract and a capacity auction that cleared at the price cap. The chart has slipped to neutral, with the stock at 138.68, below its 200-day average of 146.67, momentum fading, and both the market and the utilities sector in downtrends. Fundamentals are balanced between strong 2026 results and the company's own guidance for slower growth in 2027 with more debt. One mild positive is not enough for a buy, and nothing points clearly to a short.",
+  "would_change": "For a buy: support at 133.80-138.10 holding and momentum turning up, or a close above 151.73, or Vistra disclosing favorable terms for the Amazon contract. For a short: a close below 130.80, or a Texas halt on new data center approvals taking effect.",
+  "update": {
+   "at": "2026-12-31T19:24:44-05:00",
+   "text": "The chart view went from mildly positive to neutral: the stock fell another 2.7% to 138.68, erasing its December 21 jump, while the market and the utilities sector turned down. No company news was found that explains the fall."
+  }
+ },
+ {
   "ticker": "ECO",
   "name": "Okeanis Eco Tankers Corp.",
   "decision": "Hold",
@@ -101,6 +114,81 @@
   "update": {
    "at": "2026-12-31T14:06:53-05:00",
    "text": "The price has dropped back to its November and December lows near 171, a third test of that support. No new company-specific cause was found."
+  }
+ },
+ {
+  "ticker": "PANW",
+  "name": "Palo Alto Networks, Inc.",
+  "decision": "Hold",
+  "price": 513.98,
+  "at": "2026-12-31T19:23:35-05:00",
+  "reason": "The evidence is still split. The trend is up, with the price above its rising 20, 50 and 200-day averages, but it is stretched: RSI is 71.5 and the price is about 28% above its 50-day average. Against that, the stock trades at well over 100 times the company's own fiscal 2027 adjusted earnings guidance, and its revenue guidance implies growth slowing from 39% last quarter to about 18% in the second half. The latest news adds nothing that changes the company's value, so neither a buy nor a short has enough support.",
+  "would_change": "For a buy: a pullback that holds between 479 and 501.50, together with company news or results that show growth holding up without acquisitions. For a short: a close below 466, which would lose the 20-day average and fill the December 18 gap, or a cut to the company's guidance. Next earnings are due February 16.",
+  "update": {
+   "at": "2026-12-30T14:06:33-05:00",
+   "text": "The stock broke above its previous high of 513.68 as security stocks rallied after Google said a hacker stole code from two Gemini models. No new company news was found that changes the view."
+  }
+ },
+ {
+  "ticker": "VRDN",
+  "name": "Viridian Therapeutics, Inc.",
+  "decision": "Hold",
+  "price": 38.97,
+  "at": "2026-12-31T19:22:24-05:00",
+  "reason": "Only the chart favors a buy, and only mildly; nothing favors a short. At $38.99 the stock is well above its 50-day and 200-day averages, but it has slipped below its 20-day average and momentum is fading after a 114% gain in 60 days. The company's finances are balanced between a strong first quarter of Lumvoa sales ($24.7M) and a price of roughly 44 times those sales annualized, after net cash. There was no company news.",
+  "would_change": "For a buy: company news that raises Lumvoa's sales outlook, or Q4 results (expected February 25) showing another steep rise in sales, with the price holding above $37.30. For a short: a close below $37.30 together with bad news on Lumvoa sales or the elegrobart application.",
+  "update": {
+   "at": "2026-12-30T19:42:41-05:00",
+   "text": "The stock closed at $39.20, below its 20-day average of $39.53, on lighter volume than usual. The area where the chart would favor buying moved down to $37.90-$38.90."
+  }
+ },
+ {
+  "ticker": "ULTA",
+  "name": "Ulta Beauty, Inc.",
+  "decision": "Hold",
+  "price": 583.24,
+  "at": "2026-12-31T19:21:36-05:00",
+  "reason": "The evidence still does not favor either side. The business is mildly positive: third-quarter sales rose 7.8% and earnings per share 14.8%, though the company guides to sales growth of only about 5% in the holiday quarter. The chart is mildly negative: at $584 the stock has closed twice below its former $595 support and trails its sector fund XLY by 6.6 points over 20 days, but it is still above its 200-day average of $548. There was no important news.",
+  "would_change": "For a buy: the stock holds the $566-578 area and then closes back above $603, or news that holiday sales beat the company's guidance. For a short: a close below $545, which would break the 200-day average, or a cut to the company's guidance.",
+  "update": {
+   "at": "2026-12-30T11:16:12-05:00",
+   "text": "The stock fell below $595, a support level that had held on three dips this month. We found no company news behind the drop."
+  }
+ },
+ {
+  "ticker": "REPL",
+  "name": "Replimune Group, Inc.",
+  "decision": "Hold",
+  "price": 23.33,
+  "at": "2026-12-31T19:20:30-05:00",
+  "reason": "Only the chart favors a buy, and only mildly: at $23.35 the stock is above its rising 50-day average of $21.41, but momentum is flat and rallies since mid-December have stalled near $24.60. There is no new company news that matters. Early ordering for its melanoma therapy is encouraging, but no product sales have been reported yet, and an enterprise value of about $2.4 billion already assumes a large launch. One mild signal out of three is not enough for a call.",
+  "would_change": "Toward a buy: strong first sales figures, possibly around the January 11 conference or the February 3 earnings report, or a close above $24.64 on heavy volume with no bad news. Toward a short: a close below $20.00, or weak first sales.",
+  "update": {
+   "at": "2026-12-29T01:24:32-05:00",
+   "text": "A fresh look at the company's own filings moved the fundamentals to neutral: good early uptake is offset by the price and the chance of another share sale. That leaves the chart as the only support for a buy."
+  }
+ },
+ {
+  "ticker": "NTAP",
+  "name": "NetApp, Inc.",
+  "decision": "Hold",
+  "price": 202.3,
+  "at": "2026-12-31T19:19:27-05:00",
+  "reason": "The chart and the business are both mildly positive, but no price plan has good enough odds. At $202.35 the stock has slipped back from $207, just under its December high of $208, and there is no meaningful news. Buying now starts at 50% on past prices and waiting for a dip to about $190 starts at 51%, short of the 55% a call needs. October-quarter revenue rose 35% and NetApp raised its fiscal 2027 revenue guidance, but gross margin fell to 66% from 72% and part of the growth comes from higher memory prices that could reverse.",
+  "would_change": "A close above $218 on heavy volume, or a dip to $185.50-191.50 that holds, would make me look again at a buy. A close below $181.50 would end the positive view of the chart. The next earnings report, expected around 4 March, matters most for gross margin and guidance.",
+  "update": null
+ },
+ {
+  "ticker": "META",
+  "name": "Meta Platforms, Inc.",
+  "decision": "Hold",
+  "price": 703.04,
+  "at": "2026-12-31T19:18:16-05:00",
+  "reason": "The evidence still points both ways, so there is no call. The chart favors a buy: at $703 the stock is in an uptrend and inside the 687-706 buy zone, but momentum is fading and the pullback has not yet proved a higher low. Against it, Q3 free cash flow was -$2.1B and Meta's own guidance implies Q4 operating income roughly flat on a year earlier. The latest news changes nothing, and earnings are expected around January 27.",
+  "would_change": "For a buy: Q4 results around January 27 showing margins recovering and 2027 spending that leaves room for free cash flow, with the uptrend intact. For a short: a close below $680, which would break the buy zone, especially alongside weaker guidance or heavier spending plans.",
+  "update": {
+   "at": "2026-12-29T00:06:41-05:00",
+   "text": "A new review based only on Meta's own results and guidance now rates the stock expensive rather than fairly valued, because heavy AI spending has not yet lifted margins or free cash flow."
   }
  },
  {
@@ -583,94 +671,6 @@
   "update": {
    "at": "2026-12-29T07:34:09-05:00",
    "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
-  "ticker": "VRDN",
-  "name": "Viridian Therapeutics, Inc.",
-  "decision": "Hold",
-  "price": 39.22,
-  "at": "2026-12-30T19:42:41-05:00",
-  "reason": "Only the chart favors a buy, and only mildly; nothing favors a short. The stock is well above its 50-day and 200-day averages, but momentum is fading after a 106% gain in 60 days. The company's finances are balanced between a strong first quarter of Lumvoa sales ($24.7M) and a price of roughly 44 times those sales annualized, after net cash. There was no company news.",
-  "would_change": "Fourth-quarter Lumvoa sales, with earnings expected around February 25, or company news that clearly changes the value. On the chart, a rebound from the $37.90-$38.90 area or a close above $43.00 would strengthen the case for a buy; a close below $37.30 would weaken it.",
-  "update": {
-   "at": "2026-12-30T19:42:41-05:00",
-   "text": "The stock closed at $39.20, below its 20-day average of $39.53, on lighter volume than usual. The area where the chart would favor buying moved down to $37.90-$38.90."
-  }
- },
- {
-  "ticker": "VST",
-  "name": "Vistra Corp.",
-  "decision": "Hold",
-  "price": 142.49,
-  "at": "2026-12-30T19:48:16-05:00",
-  "reason": "The chart and the news both lean mildly positive: swing lows are rising, and the 20-year Amazon power contract and strong capacity auction still count. But the stock closed at 142.48, below its 200-day average of 146.80, and the company's own guidance points to slower growth in 2027 with more debt. Buying now with a stop at 133.50 and a target of 151.50, or a stop at 132.90 and a target of 158, starts at 51% on past prices, and so does waiting for 140. No new company news lifts that to the 55% a call needs.",
-  "would_change": "For a buy: a close back above the 200-day average near 147 on strong volume, or Vistra disclosing contract terms or raising 2027 guidance. For a short: a close below 134, which would break the 50-day average, together with negative company news.",
-  "update": {
-   "at": "2026-12-29T07:34:46-05:00",
-   "text": "Vistra's December 21 Amazon power contract and its capacity auction result now count in the stock's favor for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
-  "ticker": "PANW",
-  "name": "Palo Alto Networks, Inc.",
-  "decision": "Hold",
-  "price": 522.9,
-  "at": "2026-12-30T19:45:03-05:00",
-  "reason": "The evidence is still split. The trend is up and the stock set a new 52-week high of 535.85, but it closed about 13 dollars below that on average volume, with RSI at 76 and the price about 31% above its 50-day average. Against that, it trades at well over 100 times the company's own fiscal 2027 adjusted earnings guidance, and its revenue guidance implies growth slowing from 39% last quarter to about 18% in the second half. The news is neutral, so neither a buy nor a short has enough support.",
-  "would_change": "For a buy: a pullback into 479 to 498 that holds above 466, together with company news or results that support the price. For a short: a close below 466, which would lose the 20-day average and fill the December 18 gap, with the growth slowdown still in place.",
-  "update": {
-   "at": "2026-12-30T14:06:33-05:00",
-   "text": "The stock broke above its previous high of 513.68 as security stocks rallied after Google said a hacker stole code from two Gemini models. No new company news was found that changes the view."
-  }
- },
- {
-  "ticker": "ULTA",
-  "name": "Ulta Beauty, Inc.",
-  "decision": "Hold",
-  "price": 590.12,
-  "at": "2026-12-30T19:41:49-05:00",
-  "reason": "The evidence still does not favor either side. The business is mildly positive: third-quarter sales rose 7.8% and earnings per share 14.8%, though the company guides to sales growth of only about 5% in the holiday quarter. The chart is mildly negative: the stock closed at $590, below the $595 support that had held through December, and it has trailed its sector fund XLY by about 6 points over 20 days. We found no news that explains the drop.",
-  "would_change": "For a buy: the price steadies in the $566-584 area and turns up, or closes back above its 20-day average near $628. For a short: a close below $545, just under the 200-day average, or news that holiday sales are falling short of the company's guidance.",
-  "update": {
-   "at": "2026-12-30T11:16:12-05:00",
-   "text": "The stock fell below $595, a support level that had held on three dips this month. We found no company news behind the drop."
-  }
- },
- {
-  "ticker": "REPL",
-  "name": "Replimune Group, Inc.",
-  "decision": "Hold",
-  "price": 22.88,
-  "at": "2026-12-30T19:40:42-05:00",
-  "reason": "Only the chart favors a buy, and only mildly: at $22.85 the stock is above its 50-day average of $21.17, but it fell 4.6% on above-normal volume after stalling again near $24.60, and it has trailed the biotech fund XBI by about 5 points over 20 days. No company news was found to explain the drop. Early ordering for its melanoma therapy is encouraging, but no product sales have been reported yet and the share price already assumes a large launch. One mild signal out of three is not enough for a call.",
-  "would_change": "Toward a buy: strong first sales figures, possibly around the January 11 conference or the February 3 earnings, or a close above $24.64 on heavy volume. Toward a short: a close below $20.00, weak first sales, or another share sale.",
-  "update": {
-   "at": "2026-12-29T01:24:32-05:00",
-   "text": "A fresh look at the company's own filings moved the fundamentals to neutral: good early uptake is offset by the price and the chance of another share sale. That leaves the chart as the only support for a buy."
-  }
- },
- {
-  "ticker": "NTAP",
-  "name": "NetApp, Inc.",
-  "decision": "Hold",
-  "price": 206.07,
-  "at": "2026-12-30T19:39:42-05:00",
-  "reason": "The chart and the business are both mildly positive, but no price plan has good enough odds. At $206.05 the stock sits just under its December high of $208, and today's 2.2% gain came on light volume. Buying now starts at 50% on past prices and waiting for a dip to $190 starts at 51%, short of the 55% a call needs. October-quarter revenue rose 35% and NetApp raised its fiscal 2027 revenue guidance, but gross margin fell to 66% from 72% and part of the growth comes from higher memory prices that could reverse.",
-  "would_change": "A close above $217 on heavy volume, or a pullback to $185-191 that holds, would make me look at a buy again. A close below $181.50 would break the uptrend. The next earnings report, expected on 4 March 2027, will show whether gross margin is steadying.",
-  "update": null
- },
- {
-  "ticker": "META",
-  "name": "Meta Platforms, Inc.",
-  "decision": "Hold",
-  "price": 704.82,
-  "at": "2026-12-30T19:36:55-05:00",
-  "reason": "The evidence still points both ways, so there is no call. The chart favors a buy: at $705 the stock is in an uptrend and inside the 688-706 buy zone, but momentum is fading and there is no sign yet that the pullback is over. Against it, Q3 free cash flow was -$2.1B and Meta's own guidance implies Q4 operating income roughly flat on a year earlier. The latest news changes nothing, and earnings are expected around January 27.",
-  "would_change": "For a buy: Q4 results or guidance showing margins and free cash flow recovering, or significant good news while the uptrend holds. For a short: a close below 680, which would break the pullback's support, with the cash drain continuing.",
-  "update": {
-   "at": "2026-12-29T00:06:41-05:00",
-   "text": "A new review based only on Meta's own results and guidance now rates the stock expensive rather than fairly valued, because heavy AI spending has not yet lifted margins or free cash flow."
   }
  }
 ]
