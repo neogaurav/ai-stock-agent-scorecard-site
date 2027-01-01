@@ -1,5 +1,44 @@
 [
  {
+  "ticker": "CVNA",
+  "name": "Carvana Co.",
+  "decision": "Hold",
+  "price": 77.4,
+  "at": "2026-12-31T19:29:18-05:00",
+  "reason": "The evidence is split, so there is no call in either direction. The chart is still in an uptrend, with the price at 77.39 above its 50-day (72.12) and 200-day (69.14) averages, but momentum is fading and the broad market is in a downtrend. Against that, Q3 2026 operating margin fell to 8.9% from 9.8% and gross profit per retail unit fell 5%, at about 52 times trailing net income once a large non-cash benefit is left out. There was no new company news to settle it.",
+  "would_change": "For a buy: company news or results showing profit per car recovering while the price holds above 72.00, or a close above 85.00 on strong volume. For a short: a close below 72.00 that breaks the uptrend, with profit per car still falling. The next earnings report is due February 17, 2027.",
+  "update": {
+   "at": "2026-12-31T19:29:18-05:00",
+   "text": "The price closed below its 20-day average (77.60), which had anchored the old buy zone, and the broad market slipped into a downtrend. The zone to buy from moves down to 73.60-76.00, from 75.30-77.40."
+  }
+ },
+ {
+  "ticker": "BB",
+  "name": "BlackBerry Limited",
+  "decision": "Hold",
+  "price": 14.35,
+  "at": "2026-12-31T19:27:29-05:00",
+  "reason": "The evidence is still split. BB is in an uptrend above its 50-day and 200-day averages and set a new 52-week high of 14.88 on December 31, but it closed lower at 14.34 on heavy volume, with RSI near 77. The company's own Q4 revenue guidance of $155-163M implies growth between -1% and +4%, while the stock costs about 13 times sales. News is neutral, so neither a buy nor a short has enough support.",
+  "would_change": "For a buy: company news that points to faster growth than the Q4 guidance, with the price holding above 13.05-13.65 on a pullback. For a short: a close below 12.60, which would break the recent rise, or a cut to guidance.",
+  "update": {
+   "at": "2026-12-31T19:27:29-05:00",
+   "text": "Filings reported on December 31 show three executives sold about $1.9 million of stock on December 29 and 30, including the CFO and the chief legal officer. The amounts are small against the company's value, so this is a mild caution and does not change the decision."
+  }
+ },
+ {
+  "ticker": "AMAT",
+  "name": "Applied Materials, Inc.",
+  "decision": "Hold",
+  "price": 286.31,
+  "at": "2026-12-31T19:26:12-05:00",
+  "reason": "The chart and the news both lean negative: at 286.24 the stock is below its 20, 50 and 200-day averages, has trailed the chip sector fund by 8.5 points over 20 days, and a pending export law is expected to require licences for key chipmaking tools sold to China, 27% of fiscal 2026 revenue. Against a short, October-quarter revenue rose 53% and backlog is up 72%, and the break below support near 289.50 was only about 1% on lighter than normal volume. On past prices, shorting now starts at 50% and waiting to short a rebound to 308 at 51%, both short of the 55% a call needs.",
+  "would_change": "For a short: a rebound that stalls around 298 to 311, or export rules that clearly cut Applied's China sales. For a buy: a close above 328.56, or signs of a turn at 255 to 265, just above the 52-week low.",
+  "update": {
+   "at": "2026-12-31T19:26:12-05:00",
+   "text": "The stock closed at 286.24, below the lows near 289.50 that had held since late November. The break is small and came on lighter than normal volume, so it is not yet decisive."
+  }
+ },
+ {
   "ticker": "VST",
   "name": "Vistra Corp.",
   "decision": "Hold",
@@ -114,6 +153,42 @@
   "update": {
    "at": "2026-12-31T14:06:53-05:00",
    "text": "The price has dropped back to its November and December lows near 171, a third test of that support. No new company-specific cause was found."
+  }
+ },
+ {
+  "ticker": "LITE",
+  "name": "Lumentum Holdings Inc.",
+  "decision": "Hold",
+  "price": 605.47,
+  "at": "2026-12-31T19:32:25-05:00",
+  "reason": "The evidence still points in different directions. Lumentum's own results are strong, with revenue up 137% last quarter and guidance implying about 140% growth, but the all-stock sale to Marvell still needs clearance from the FTC and China, and China has threatened countermeasures to the US chip export bill. At 605.44 the stock is below its 20-day, 50-day and 200-day averages with fading momentum, and it has not yet turned up near the 575 to 600 range where a buy would be considered. Only the fundamentals favor a buy, and not strongly enough for a call.",
+  "would_change": "For a buy: the price turning up from 575 to 600, or a close back above the 50-day average near 630, without new trouble for the Marvell deal. For a short: a close below 539, or a Chinese move against the deal. Earnings on February 2 and the merger vote on February 9 could also change the picture.",
+  "update": null
+ },
+ {
+  "ticker": "GOOG",
+  "name": "Alphabet Inc.",
+  "decision": "Hold",
+  "price": 277.55,
+  "at": "2026-12-31T19:31:00-05:00",
+  "reason": "The chart, the company's results and the news all point mildly down, but none strongly. GOOG is in a downtrend at 277.68, below its 50-day (284.73) and 200-day (330.43) averages, and free cash flow was -$9.1 billion in the third quarter while operating income has been flat for three quarters. Against that, revenue grew 24.7%, and support at 271.60 and 266.91 is close below. Short plans tested from today's price and from 285 and 291 did not reach the confidence a call needs, and nothing supports a buy while the trend is down.",
+  "would_change": "A close below 266.90 would strengthen the case for a short, as would confirmation that Gemini model weights were stolen. A close above 301.40 would end the pattern of falling highs and open the case for a buy. The February 3 earnings report, with the 2027 capital spending figure, could settle it either way.",
+  "update": {
+   "at": "2026-12-29T18:50:35-05:00",
+   "text": "Alphabet disclosed on December 29 that an intruder copied code from versions of two released Gemini 4 models on December 24-25. It reports no sign of access to customer, user or training data and says operations are normal, so we count it as a small negative."
+  }
+ },
+ {
+  "ticker": "CRDO",
+  "name": "Credo Technology Group Holding Ltd",
+  "decision": "Hold",
+  "price": 87.67,
+  "at": "2026-12-31T19:28:24-05:00",
+  "reason": "The evidence still points both ways, so there is no call. Fiscal Q2 revenue rose 101.5% to $540.2M and the company guides to $645-655M next quarter, but one customer supplied 51% of revenue and gross margin is guided flat to lower. The stock is in a clear downtrend at 87.68, below its 50-day and 200-day averages, and trails the chip fund SMH by 17.3 points over 20 days. It sits in the 83.50-88.00 support zone, but nothing shows the trend turning, and there is no new company news of substance.",
+  "would_change": "For a buy: a close above 107.80, or a hold of 83.50 followed by a turn up in the trend. For a short: a close below 83.50, or news of a cut in orders from the largest customer. The next earnings report is due March 3.",
+  "update": {
+   "at": "2026-12-28T23:24:13-05:00",
+   "text": "The fundamental report was rebuilt from the company's own filings and guidance alone. It now rates the shares fairly valued, at 29.4 times trailing GAAP earnings, instead of cheap; the decision is the same."
   }
  },
  {
@@ -595,81 +670,6 @@
   "would_change": "For a buy: a close back above the 50-day average near 167, or the export law passing without Chinese action against Marvell or the Lumentum deal while the 147 low holds. For a short: a close below 147, or China blocking the deal or naming Marvell in countermeasures.",
   "update": {
    "at": "2026-12-29T07:34:26-05:00",
-   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
-  "ticker": "LITE",
-  "name": "Lumentum Holdings Inc.",
-  "decision": "Hold",
-  "price": 614.46,
-  "at": "2026-12-31T10:13:24-05:00",
-  "reason": "The price slipped to about 612, the top of the 575 to 613 range where a buy would be considered, but nothing else has turned in its favor. The chart is still in a long-term downtrend with fading momentum, and the all-stock sale to Marvell still needs clearance from the FTC and China. Strong results, with revenue up 137% last quarter and guidance implying about 140% growth, are the only evidence for a buy, and that is not enough for a call.",
-  "would_change": "For a buy: a close back above the 50-day average near 634 with momentum turning up, or clear progress on the FTC or China review. For a short: a close below 539, or China acting against the Marvell deal.",
-  "update": null
- },
- {
-  "ticker": "GOOG",
-  "name": "Alphabet Inc.",
-  "decision": "Hold",
-  "price": 277.61,
-  "at": "2026-12-31T10:12:02-05:00",
-  "reason": "The price slipped back into the 271.60-278.17 buy zone, but the zone alone is not a reason to buy: GOOG is in a downtrend, below its 50-day (285.90) and 200-day (330.58) averages, and the chart, the company's results and the news all point mildly down. Free cash flow was -$9.1 billion in the third quarter and operating income has been flat for three quarters, against revenue growth of 24.7%. A short is not strong enough either: support at 271.60 and 266.91 is close below, and short plans tested from today's price and from 286 and 291 did not reach the confidence a call needs.",
-  "would_change": "A close below 266.90, which would break the December support and strengthen the case for a short, or a close back above the 50-day average near 286 with improving momentum, which would weaken it. New facts on the Gemini 4 code theft, or 2027 capital spending guidance with the February 3 earnings report, could also change the view.",
-  "update": {
-   "at": "2026-12-29T18:50:35-05:00",
-   "text": "Alphabet disclosed on December 29 that an intruder copied code from versions of two released Gemini 4 models on December 24-25. It reports no sign of access to customer, user or training data and says operations are normal, so we count it as a small negative."
-  }
- },
- {
-  "ticker": "CVNA",
-  "name": "Carvana Co.",
-  "decision": "Hold",
-  "price": 76.67,
-  "at": "2026-12-31T10:10:13-05:00",
-  "reason": "The price fell to 76.82, inside the 75.30-77.40 buy zone, but a better price alone does not make a call. Only the chart supports buying: the stock is above its 50-day and 200-day averages, though short-term momentum has weakened. Against that, Q3 2026 operating margin fell to 8.9% from 9.8% and gross profit per retail unit fell 5%, at about 52 times trailing net income once a large non-cash benefit is left out. There was no company news that matters to settle it.",
-  "would_change": "For a buy: company news or results showing profit per car recovering while the uptrend holds, or a much stronger chart, such as a close above 85.00 on heavy volume. For a short: a close below 73.60 that turns the chart negative, with margins still falling.",
-  "update": {
-   "at": "2026-12-28T23:34:26-05:00",
-   "text": "The fundamentals were redone from the company's own results and guidance. They now count against the stock: profit per car is falling, and the trailing P/E of 37.5 is flattered by a non-cash benefit of about $618M in Q4 2025."
-  }
- },
- {
-  "ticker": "CRDO",
-  "name": "Credo Technology Group Holding Ltd",
-  "decision": "Hold",
-  "price": 87.73,
-  "at": "2026-12-31T10:09:23-05:00",
-  "reason": "The price slipped back into the 83.50-88.00 support zone at 87.44, but nothing else has changed, and reaching support is not enough to buy. The stock is in a clear downtrend, below its 50-day and 200-day averages, and trailed the chip fund SMH by 18.5 points over 20 days. The company's results are good, with fiscal Q2 revenue up 101.5% to $540.2M and $645-655M guided for next quarter, but one customer supplied 51% of revenue. News is neutral, with no new company event behind the move, so the evidence still points both ways.",
-  "would_change": "For a buy: a turn up from the 83.50-88.00 zone that closes above 95.53, or company news of a large new order or higher guidance. For a short: a close below 83.50, or bad company news such as a cut in orders from its largest customer.",
-  "update": {
-   "at": "2026-12-28T23:24:13-05:00",
-   "text": "The fundamental report was rebuilt from the company's own filings and guidance alone. It now rates the shares fairly valued, at 29.4 times trailing GAAP earnings, instead of cheap; the decision is the same."
-  }
- },
- {
-  "ticker": "BB",
-  "name": "BlackBerry Limited",
-  "decision": "Hold",
-  "price": 14.73,
-  "at": "2026-12-31T10:08:32-05:00",
-  "reason": "BB reached the 14.65-15.40 zone where the rally could stall, but reaching it is not enough for a short. The stock is still in an uptrend above its 50-day and 200-day averages, and no new company news was found. Against a buy, it closed December 30 up 44% in 20 days with RSI near 79, and the company's own Q4 revenue guidance of $155-163M implies growth between -1% and +4%. The evidence is split, so neither side has enough support.",
-  "would_change": "For a buy: a pullback that holds 13.05-13.65, together with new QNX orders or raised company guidance. For a short: a failed breakout with a close below 12.60, or company news that weakens the QNX growth story.",
-  "update": {
-   "at": "2026-12-30T18:36:54-05:00",
-   "text": "BB jumped 11.7% on December 30 to 14.46, breaking the 13.62 resistance that had capped it since December 18. Press reports credit a rally in cybersecurity stocks after Google disclosed a theft of Gemini code, not news from BlackBerry itself."
-  }
- },
- {
-  "ticker": "AMAT",
-  "name": "Applied Materials, Inc.",
-  "decision": "Hold",
-  "price": 287.98,
-  "at": "2026-12-31T10:07:04-05:00",
-  "reason": "The price fell to about 288, inside the 284 to 290 area where a bounce was possible, but nothing shows a turn: at the last close the stock was below its falling 20, 50 and 200-day averages, and the chip sector fund is also in a downtrend. Only the business supports a buy, with October-quarter revenue up 53% and backlog up 72%, while the chart and a new export law affecting chipmaking tool sales to China, 27% of fiscal 2026 revenue, count against it. A short here would start just above support near 281, and on past prices it starts at 50%, short of the 55% a call needs.",
-  "would_change": "For a buy: a close back above the 20-day average near 311, or clear evidence that the export law costs the company little. For a short: a close below 281, which would open the way to the 52-week low of 254.67, or a Chinese or US measure that cuts into sales.",
-  "update": {
-   "at": "2026-12-29T07:34:09-05:00",
    "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
   }
  }
