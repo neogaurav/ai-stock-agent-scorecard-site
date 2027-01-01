@@ -133,10 +133,10 @@
   "ticker": "RBRK",
   "name": "Rubrik, Inc.",
   "decision": "Hold",
-  "price": 168.05,
-  "at": "2026-12-31T16:06:18-05:00",
-  "reason": "The price reached the $167.15-$173.30 sell zone, but that zone marks how stretched the stock is, not proven selling, so it is not enough for a short. The chart is still in a strong uptrend and the software sector is rising. Against a buy, the shares cost about 20 times trailing sales while revenue growth slowed to 32% and the company's own guidance implies about 21% this quarter, and there is no support close below. No company news was found behind the move, so the evidence stays split and there is no call.",
-  "would_change": "For a short: company news that weakens the growth outlook, or a break below $143.70 that ends the uptrend. For a buy: new company results or guidance showing growth holding up, ideally with a pullback that holds $149-$153.",
+  "price": 167.98,
+  "at": "2026-12-31T19:46:31-05:00",
+  "reason": "The evidence is still split, so there is no call. The chart is in a strong uptrend and set a 52-week high of $170.59 today, but at $167.97 the price is about 4.7 average daily ranges above its 20-day average. Against a buy, the shares cost about 20 times trailing sales while revenue growth slowed to 32% and the company's own guidance implies about 21% this quarter. The only new item, a CEO interview, had no news on results or guidance.",
+  "would_change": "For a buy: a pullback to $149-$153 that holds above $143.70, together with company news or results that show growth holding up better than guided. For a short: a close below $143.70, which would break the recent support while the shares are still expensive.",
   "update": {
    "at": "2026-12-31T16:06:18-05:00",
    "text": "The stock traded at $168.05, above the previous day's record of $167.15, as a rally in cybersecurity stocks continued. No news specific to Rubrik was found behind it."
@@ -146,13 +146,52 @@
   "ticker": "LRCX",
   "name": "Lam Research Corporation",
   "decision": "Hold",
-  "price": 171.46,
-  "at": "2026-12-31T14:06:53-05:00",
-  "reason": "The price fell to about 171.5, the bottom of the zone where a buy could make sense, but only the business supports one: September-quarter revenue rose 54% and the company guides to about 61% growth in the December quarter. The chart is in a downtrend with no confirmed bottom, and the new US export law puts an unknown part of Lam's China sales, 35% of revenue, at risk. A short here would start right on support at 170-171, and on past prices neither shorting now nor waiting for a bounce to 197 started at the 55% a call needs.",
-  "would_change": "For a buy: the 170-171 support holds and the price closes back above 187, or Lam's January 27 results show it can absorb the China limits. For a short: a close below 167, or a bounce toward 200 that fails.",
+  "price": 172.28,
+  "at": "2026-12-31T19:45:38-05:00",
+  "reason": "The chart and the news both lean negative: the stock is below its 50-day and 200-day averages and has lagged the chip fund SMH by 16.7 points over 60 days, and the new US export law puts an unknown part of Lam's China sales, 35% of revenue, at risk. Against a short, September-quarter revenue rose 54% and the company guides to about 61% growth in the December quarter. At 172.29 a short would start just above support at 170-171, which held at the close after a dip to 170.61. On past prices, shorting now or waiting for a bounce to 197 started at 51-52%, short of the 55% a call needs.",
+  "would_change": "A close below 169.98 would break support and strengthen the case for a short. A close above 205, the 50-day average, would strengthen the case for a buy. The scope of the export rules, or the company's results and guidance due January 27, could change the view either way.",
   "update": {
    "at": "2026-12-31T14:06:53-05:00",
    "text": "The price has dropped back to its November and December lows near 171, a third test of that support. No new company-specific cause was found."
+  }
+ },
+ {
+  "ticker": "UBER",
+  "name": "Uber Technologies, Inc.",
+  "decision": "Hold",
+  "price": 58.37,
+  "at": "2026-12-31T19:44:30-05:00",
+  "reason": "The evidence still conflicts, so there is no call to make. Q3 gross bookings rose 20%, operating income rose 30%, and the shares cost about 12 times trailing free cash flow, which looks low. But the stock is in a downtrend below its 50-day and 200-day averages and has trailed the S&P 500 fund by about 10 points over 20 days. It dipped to 57.48 today and closed at 58.37, but on below-average volume, which is not evidence of a turn, and there is no fresh company news to settle it.",
+  "would_change": "For a buy: a close back above the 20-day average near 60.71 on above-average volume, or clearly good company news. For a short: a close below 56.00, which would break the December low, together with bad company news or weaker results. Q4 earnings are due on February 3, 2027.",
+  "update": {
+   "at": "2026-12-29T19:15:27-05:00",
+   "text": "The bounce from the December low of 56.13 stopped at 61.72, and the stock fell 3.3% on December 29. Kingdom Holding disclosed that it had sold part of its Uber stake; the amount was not given, and it says little about Uber's business."
+  }
+ },
+ {
+  "ticker": "NBIS",
+  "name": "Nebius Group N.V.",
+  "decision": "Hold",
+  "price": 85.91,
+  "at": "2026-12-31T19:43:31-05:00",
+  "reason": "The chart, the finances and the news all lean mildly against the stock, but not by enough for a short. At 85.94 it is below its 20, 50 and 200-day averages, and last quarter the business spent $7.6B more cash than it brought in, with $7.4B of cash against $14.2B of debt. But support at 82.78 and 75.60 is close below, and short plans from here and from a bounce to 94.50 or 104 started at only 50-52% on past prices, below the 55% a call needs. No new company news was found to justify raising that, and fourth-quarter results expected around February 11 would land inside a 60-day call.",
+  "would_change": "A close below 75.60, the November low, or new evidence of funding trouble or further data center delays would strengthen the case for a short. A close above 106.78, or company news that 2027 capacity is arriving on time and funded, would end the case against the stock.",
+  "update": {
+   "at": "2026-12-30T18:53:06-05:00",
+   "text": "The price fell from 91.11 to 88.20 and closed below the 90.30 support level, on light volume and with no new company news. It is now close to the 80.40-86.00 zone where buyers could step in."
+  }
+ },
+ {
+  "ticker": "GLW",
+  "name": "Corning Incorporated",
+  "decision": "Hold",
+  "price": 102.41,
+  "at": "2026-12-31T19:42:09-05:00",
+  "reason": "Only the chart takes a side, and one mild signal is not enough for a call. Corning closed at 102.44, in a downtrend below its 50-day (111.93) and 200-day (151.91) averages, and has lagged the technology sector fund by 11.0 points over 20 days. The business is growing steadily, with Q3 sales up 18.4% and the company guiding Q4 core sales up about 19%, but at 43 times trailing reported earnings the price already assumes much of that. No material company news was found to explain the day's 1.9% drop.",
+  "would_change": "For a short: a close below 97.40, which would break the December low, along with bad company news or weaker results. For a buy: a close back above the 50-day average and the 112.25 swing high, along with good company news or stronger results. The next earnings report is due January 27.",
+  "update": {
+   "at": "2026-12-28T23:44:20-05:00",
+   "text": "The fundamentals were redone using only Corning's own results and guidance. On that basis the shares look expensive rather than fairly priced, which weakens the case for a buy."
   }
  },
  {
@@ -632,45 +671,6 @@
   "update": {
    "at": "2026-12-28T23:01:33-05:00",
    "text": "The fundamentals were redone using only AppLovin's own results and guidance, and they now read as mildly positive: trailing free cash flow is about $4.9 billion, and the shares trade at about 34 times trailing earnings. That makes two mildly positive reports instead of one, but still not a strong enough case to buy."
-  }
- },
- {
-  "ticker": "UBER",
-  "name": "Uber Technologies, Inc.",
-  "decision": "Hold",
-  "price": 57.55,
-  "at": "2026-12-31T13:10:21-05:00",
-  "reason": "The price has slipped into the 56.13 to 57.60 buy zone, but a lower price alone is not enough for a buy. The business supports one: Q3 gross bookings rose 20%, operating income rose 30%, and the shares cost about 12 times trailing free cash flow. The chart does not: the stock is in a downtrend below its 50-day and 200-day averages, had closed lower three sessions in a row through December 30, and has shown no sign of turning. There is no fresh company news to settle it.",
-  "would_change": "A buy: the 56.13 low holds and the price closes back above 61.72, the December 24 high, or company news clearly improves the outlook. A short: a close below 56.00 together with company news that weakens the business case.",
-  "update": {
-   "at": "2026-12-29T19:15:27-05:00",
-   "text": "The bounce from the December low of 56.13 stopped at 61.72, and the stock fell 3.3% on December 29. Kingdom Holding disclosed that it had sold part of its Uber stake; the amount was not given, and it says little about Uber's business."
-  }
- },
- {
-  "ticker": "NBIS",
-  "name": "Nebius Group N.V.",
-  "decision": "Hold",
-  "price": 85.29,
-  "at": "2026-12-31T13:08:56-05:00",
-  "reason": "The price has dropped into the 80.40-86.00 area where a buy was possible, but nothing else supports buying: the chart is in a downtrend, last quarter the business spent $7.6B more cash than it brought in, and the news is mildly negative. A buy at 85.32 with a 104 target and a 71 stop started at 49% on past prices, below the 55% a call needs. A short does not pass either: support at 82.78 and 75.60 is close below, and the short plans tested, from here and from a bounce to 95 or 104, started at 50-52%. Fourth-quarter results expected around February 11 would also land inside a 60-day call.",
-  "would_change": "For a buy: support near 80-83 holds and the price closes back above its 20-day average near 95, or the company secures major funding or brings delayed capacity online sooner. For a short: a close below 75.60, or new company news of further delays or costly financing.",
-  "update": {
-   "at": "2026-12-30T18:53:06-05:00",
-   "text": "The price fell from 91.11 to 88.20 and closed below the 90.30 support level, on light volume and with no new company news. It is now close to the 80.40-86.00 zone where buyers could step in."
-  }
- },
- {
-  "ticker": "GLW",
-  "name": "Corning Incorporated",
-  "decision": "Hold",
-  "price": 101.46,
-  "at": "2026-12-31T13:06:54-05:00",
-  "reason": "The price slipped to about 101.47, inside the 98.50-101.60 support zone, but reaching support is not enough for a buy. The chart is still in a downtrend, below the 50-day (112.52) and 200-day (152.04) averages, and Corning has lagged the technology sector fund by 11.6 points over 20 days. The other evidence is neutral: Q3 sales rose 18.4%, but at 43 times trailing reported earnings the price already assumes much of that, and no company news was found to explain the drop. One mild signal against the stock is also too little for a short, especially this close to support.",
-  "would_change": "For a buy: the 98.56 low holds and the price closes back above 112.25-112.52, the last swing high and the 50-day average, or the January 27 earnings report shows growth speeding up. For a short: a close below 97.40 together with company news or results that weaken the growth case.",
-  "update": {
-   "at": "2026-12-28T23:44:20-05:00",
-   "text": "The fundamentals were redone using only Corning's own results and guidance. On that basis the shares look expensive rather than fairly priced, which weakens the case for a buy."
   }
  }
 ]
