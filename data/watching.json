@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "ECO",
+  "name": "Okeanis Eco Tankers Corp.",
+  "decision": "Hold",
+  "price": 96.12,
+  "at": "2026-12-31T19:11:57-05:00",
+  "reason": "Only the chart points up, and a buy needs a second signal. The stock closed at $96.16, above its October high of $93.91, but it slipped back from a new 52-week high of $98.07 on light volume, and the room up to about $104 is roughly equal to the risk down to $88.30. The business is balanced: management said 71% of fourth-quarter days were booked at about $420,000 a day, but tanker rates were falling in mid-December and may have peaked. There was no new company news.",
+  "would_change": "Evidence that tanker rates are rising again, or new bookings at high rates for early 2027, would add the second signal for a buy, ideally on a pullback to $92-94. A close below $88.30 would break the chart's case.",
+  "update": {
+   "at": "2026-12-31T19:11:57-05:00",
+   "text": "Oil jumped about 7% on December 31 on reports that the US is weighing new strikes on Iran, with nothing decided. Okeanis earns tanker rates, not the oil price, and we found no evidence yet that its rates have moved."
+  }
+ },
+ {
   "ticker": "SKHY",
   "name": "SK hynix Inc.",
   "decision": "Hold",
@@ -88,6 +101,58 @@
   "update": {
    "at": "2026-12-31T14:06:53-05:00",
    "text": "The price has dropped back to its November and December lows near 171, a third test of that support. No new company-specific cause was found."
+  }
+ },
+ {
+  "ticker": "NOW",
+  "name": "ServiceNow, Inc.",
+  "decision": "Hold",
+  "price": 81.62,
+  "at": "2026-12-31T19:16:56-05:00",
+  "reason": "The evidence leans against the stock, but the odds of a short are not good enough. At 81.63 it is in a clear downtrend below its 50-day average of 97.84, and the company guides growth in contracts due within 12 months down to 18.5% from 21% while its operating margin has fallen to 9.4% from 16.8%. A short from here with a stop at 87.50 and a target of 74.50 would gain only 1.2 times what it risks, and similar setups on past prices showed no edge, either entered now or after a bounce to 83.50. Selling momentum is easing, the software sector is rising, and earnings on January 27 could move the price sharply either way.",
+  "would_change": "For a short: a failed bounce in the 82.92-84.52 zone with selling picking up again, or a close below 74.13. For a buy: a close above 86.82 that holds, or January 27 results showing contract growth above the 18.5% guide and margins recovering.",
+  "update": {
+   "at": "2026-12-29T00:24:38-05:00",
+   "text": "A new fundamentals report built only on the company's own results and guidance is mildly negative: profit is falling and contract growth is guided to slow. The CFO also said on the October call that early renewals made up about half of the Q3 contract growth above guidance."
+  }
+ },
+ {
+  "ticker": "DELL",
+  "name": "Dell Technologies Inc.",
+  "decision": "Hold",
+  "price": 357.47,
+  "at": "2026-12-31T19:14:46-05:00",
+  "reason": "The chart and the export-control bill lean against the stock: at $357.60 it is below its 50-day and 200-day averages, and the bill covers servers that contain advanced AI chips. Against a short, October-quarter revenue rose 103%, the AI backlog is $132.3B and Dell raised its full-year guidance. Shorts tested from today's price and from a rise to 373, with a stop at 391, started at 50% to 52% on past prices, short of the 55% a call needs, and there was no new company news to justify going higher.",
+  "would_change": "For a short: a close below 335, or new facts showing the export rules cut Dell's AI server sales. For a buy: a close above 389, or a pullback to 298-315 that holds above 295.",
+  "update": {
+   "at": "2026-12-29T07:34:17-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
+  "ticker": "CRWD",
+  "name": "CrowdStrike Holdings, Inc.",
+  "decision": "Hold",
+  "price": 269.5,
+  "at": "2026-12-31T19:13:12-05:00",
+  "reason": "Only the chart argues for buying and only the valuation argues for selling. The stock is in an uptrend and 8.4 points ahead of the software fund IGV over 20 days, but on December 30 and 31 it rose to around the $278.37 December high and closed well below it, ending at $269.57 while SPY slipped into a downtrend. Fiscal Q3 revenue grew 28.3%, yet the last fundamentals report, at $259.28, put the shares at 46.5 times trailing sales with operating income near zero. The latest news brought nothing that changes the company's worth.",
+  "would_change": "For a buy: company news that raises its growth outlook while the uptrend holds, ideally with a close above $287.50 or a pullback that holds $250-259. For a short: a close below $246.50 together with news that hurts growth or the Zscaler deal.",
+  "update": {
+   "at": "2026-12-28T23:31:15-05:00",
+   "text": "The fundamentals were reviewed again using only the company's own results and guidance. The business still looks strong and growth is speeding up, but the price already assumes years of it, which counts slightly against buying here."
+  }
+ },
+ {
+  "ticker": "MRNA",
+  "name": "Moderna, Inc.",
+  "decision": "Hold",
+  "price": 255.19,
+  "at": "2026-12-31T19:10:26-05:00",
+  "reason": "The evidence is still split. The chart is mildly positive: at about $255 the stock is above its 50-day and 200-day averages and has beaten its sector fund by 8.4 points over 20 days, but rallies have stalled at $271-283. Against that, the shares cost about 40 times the company's guided 2026 sales, and that guidance implies fourth-quarter revenue below last year's. Nothing in the latest news tips the balance.",
+  "would_change": "For a buy: a close above $283.50 on heavy volume, or a pullback to $221-234 that holds along with good company news. For a short: a close below $208, or 2027 sales guidance that disappoints when results come, expected February 12.",
+  "update": {
+   "at": "2026-12-29T19:51:01-05:00",
+   "text": "On December 29 a federal appeals court ruled for Moderna on COVID-19 vaccine doses sold to the U.S. government, so it would not owe Arbutus and Genevant up to $1.3 billion more if the ruling stands. They are considering a further appeal. The stock closed at $251.00, and its chart improved from neutral to mildly positive."
   }
  },
  {
@@ -606,71 +671,6 @@
   "update": {
    "at": "2026-12-29T00:06:41-05:00",
    "text": "A new review based only on Meta's own results and guidance now rates the stock expensive rather than fairly valued, because heavy AI spending has not yet lifted margins or free cash flow."
-  }
- },
- {
-  "ticker": "NOW",
-  "name": "ServiceNow, Inc.",
-  "decision": "Hold",
-  "price": 81.0,
-  "at": "2026-12-30T19:31:52-05:00",
-  "reason": "The evidence leans against the stock, but the odds of a short are not good enough. It is in a clear downtrend, at 81.02 against a 50-day average of 99.20, and the company guides growth in contracts due within 12 months down to 18.5% from 21% while its operating margin has fallen to 9.4% from 16.8%. A short from here with a stop at 89 and a target of 74.50 would risk more than it could gain, and waiting for a bounce to 84 improves that ratio but similar setups on past prices showed no edge. Selling momentum is easing, the software sector is rising, and earnings on January 27 could move the price sharply either way.",
-  "would_change": "For a short: a bounce into 83-86 that fails and turns down, or a close below 74.24. For a buy: a close above 88.49 that holds, or January 27 results showing contract growth steadying above the 18.5% guided and margins recovering.",
-  "update": {
-   "at": "2026-12-29T00:24:38-05:00",
-   "text": "A new fundamentals report built only on the company's own results and guidance is mildly negative: profit is falling and contract growth is guided to slow. The CFO also said on the October call that early renewals made up about half of the Q3 contract growth above guidance."
-  }
- },
- {
-  "ticker": "DELL",
-  "name": "Dell Technologies Inc.",
-  "decision": "Hold",
-  "price": 359.25,
-  "at": "2026-12-30T19:30:32-05:00",
-  "reason": "The chart and the export-control bill lean against the stock: it closed at $359.36, below its 50-day and 200-day averages, and the bill covers servers that contain advanced AI chips. Against a short, October-quarter revenue rose 103%, the AI backlog is $132.3B and Dell raised its full-year guidance. Shorts tested from today's price and from a rise to 372-375 started at 49% to 51% on past prices, short of the 55% a call needs, and nothing in the news justifies going higher.",
-  "would_change": "For a buy: closes above 389, or a drop into 298-315 that holds above 295. For a short: a close below 295, or evidence that the export controls or falling memory prices are cutting Dell's server sales or margins.",
-  "update": {
-   "at": "2026-12-29T07:34:17-05:00",
-   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
-  }
- },
- {
-  "ticker": "CRWD",
-  "name": "CrowdStrike Holdings, Inc.",
-  "decision": "Hold",
-  "price": 272.03,
-  "at": "2026-12-30T19:28:59-05:00",
-  "reason": "Only the chart argues for buying and only the valuation argues for selling. The stock is in an uptrend and 11 points ahead of the software fund IGV over 20 days, but on December 30 it rose to $280.66 and closed at $272.10, back below the $278.37 December high. Fiscal Q3 revenue grew 28.3%, yet the last fundamentals report, at $259.28, already put the shares at 46.5 times trailing sales with operating income near zero. The latest news, mostly recaps of a rally across cybersecurity stocks, brought nothing that changes the company's worth.",
-  "would_change": "For a buy: a close above $287.50, clear of the 52-week high, or company news that adds to sales, such as a large contract or raised guidance. For a short: a close below $246.50 together with bad news on growth or the Zscaler deal.",
-  "update": {
-   "at": "2026-12-28T23:31:15-05:00",
-   "text": "The fundamentals were reviewed again using only the company's own results and guidance. The business still looks strong and growth is speeding up, but the price already assumes years of it, which counts slightly against buying here."
-  }
- },
- {
-  "ticker": "ECO",
-  "name": "Okeanis Eco Tankers Corp.",
-  "decision": "Hold",
-  "price": 94.8,
-  "at": "2026-12-30T19:26:20-05:00",
-  "reason": "Only the chart points up, and a buy needs a second signal. The stock closed at $94.82, still above its October high of $93.91, but it gave back most of a run to a new 52-week high of $97.55 on the day. The business is balanced: management said 71% of fourth-quarter days were booked at about $420,000 a day, but tanker rates were falling in mid-December and may have peaked. The latest news held nothing new from the company.",
-  "would_change": "Company news of strong first-quarter 2027 bookings, or evidence that tanker rates are rising again, while the price holds above $88.30, would make this a buy candidate. A close below $88.30 would end the breakout, and with rates still falling would weaken the case further.",
-  "update": {
-   "at": "2026-12-29T19:52:29-05:00",
-   "text": "The stock closed above its October high of $93.91 for the first time, which turned the chart view from hold to buy. That alone is not enough for a call."
-  }
- },
- {
-  "ticker": "MRNA",
-  "name": "Moderna, Inc.",
-  "decision": "Hold",
-  "price": 259.79,
-  "at": "2026-12-30T19:25:11-05:00",
-  "reason": "The evidence is still split. The chart is mildly positive: at about $260 the stock is above its 50-day and 200-day averages and has beaten its sector fund by 13.8 points over 20 days, but it is just below the $267-283 area where earlier rallies stalled. Against that, the shares cost about 40 times the company's guided 2026 sales, and that guidance implies fourth-quarter revenue below last year's. There is no new news that tips the balance either way.",
-  "would_change": "A close above $283.50 on strong volume, or a pullback to $221-234 that holds, would strengthen the case for a buy if the news or business evidence also improved. A close below $208, or weak 2027 guidance with the results due February 12, would strengthen the case for a short.",
-  "update": {
-   "at": "2026-12-29T19:51:01-05:00",
-   "text": "On December 29 a federal appeals court ruled for Moderna on COVID-19 vaccine doses sold to the U.S. government, so it would not owe Arbutus and Genevant up to $1.3 billion more if the ruling stands. They are considering a further appeal. The stock closed at $251.00, and its chart improved from neutral to mildly positive."
   }
  }
 ]
