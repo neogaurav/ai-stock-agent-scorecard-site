@@ -156,6 +156,81 @@
   }
  },
  {
+  "ticker": "HPE",
+  "name": "Hewlett Packard Enterprise Company",
+  "decision": "Hold",
+  "price": 48.69,
+  "at": "2026-12-31T19:40:09-05:00",
+  "reason": "The company's results and the chart are both modestly positive, but the odds are not good enough for a buy. Revenue grew 50% last quarter and the shares cost about 13 times the midpoint of HPE's own GAAP earnings guidance for fiscal 2027, though it guides to lower server margins. From 48.69, a stop outside ordinary daily swings sits near 45.00, and past prices do not support enough confidence in targets of 52.40 or 53.60. Waiting for a dip to 47.50-48.00 would leave that stop too close, and both the market and the technology sector fund are in downtrends.",
+  "would_change": "A close above 51.60, the November high, with the technology sector fund no longer in a downtrend would favour a buy. A close below 45.40, under the 200-day average and the December 17 low, or a cut to HPE's fiscal 2027 guidance would weaken the case.",
+  "update": {
+   "at": "2026-12-28T23:52:26-05:00",
+   "text": "A new review of HPE's own results and guidance is modestly positive, and the chart now leans slightly positive too. That is enough evidence to consider a buy, but the available entry, target and stop levels do not justify one."
+  }
+ },
+ {
+  "ticker": "MXL",
+  "name": "MaxLinear, Inc.",
+  "decision": "Hold",
+  "price": 42.97,
+  "at": "2026-12-31T19:39:06-05:00",
+  "reason": "The evidence still points both ways. Q3 revenue grew 72% and the company guides Q4 to $240-260M, which argues against a short, though that growth is not yet producing cash. The stock closed at 42.98, inside the buy zone (41.00-43.50), but it has fallen five sessions in a row, sits below its 50-day (52.38) and 200-day (66.46) averages, and has lagged a semiconductor fund that is itself falling. News is neutral, so only the company's results favor a buy, and that is not enough.",
+  "would_change": "For a buy: the 41.00 area holds and the stock closes back above its 20-day average (46.61), or the January 28 earnings report shows sales growth turning into cash. For a short: a close below 38.70 together with bad company news, such as weaker optical orders or guidance.",
+  "update": {
+   "at": "2026-12-30T18:51:11-05:00",
+   "text": "A US law tightening export controls on advanced semiconductors is due to take effect on January 1. MaxLinear ships much of its product to Hong Kong and mainland China, but we found no evidence yet that its chips are covered, so the decision is unchanged."
+  }
+ },
+ {
+  "ticker": "ENPH",
+  "name": "Enphase Energy, Inc.",
+  "decision": "Hold",
+  "price": 21.42,
+  "at": "2026-12-31T19:38:15-05:00",
+  "reason": "The company's results and the chart both lean toward a short: revenue fell 28.5% last quarter, guidance for this quarter points to a drop of about 30%, and the price is below its 50-day and 200-day averages. But shorting at $21.42 with a target of $19.60 and a stop at $23.60 risks more than it could gain. Waiting to short at $23.00 with a stop at $25.40 starts at 52% odds on past prices, short of the 55% a call needs, and there is no fresh news to justify adding the difference. About a quarter of the tradable shares are already sold short, so a good report on February 2 could push the price up sharply.",
+  "would_change": "Toward a short: a rally into $22.90-24.10 that fails, or a close below $19.00. Toward a buy: a close above $25.10, or February 2 earnings showing US demand has stopped falling.",
+  "update": null
+ },
+ {
+  "ticker": "AMD",
+  "name": "Advanced Micro Devices, Inc.",
+  "decision": "Hold",
+  "price": 466.25,
+  "at": "2026-12-31T19:36:56-05:00",
+  "reason": "The business is strong, with Q3 revenue up 45% and Q4 guided to about $17 billion, but the price does not offer a good enough entry. At 466.37 AMD sits just above its 200-day average (464) and below its 50-day (480). Buying now with a target of 513, just under the last swing high, and a stop at 422 risks about as much as it could gain and starts at slightly under even odds on past prices; waiting for 455 only reaches even. The semiconductor fund SMH is down 32% over 60 days and new limits on AI chip exports to China are reported to start on January 1, so nothing justifies going above those odds.",
+  "would_change": "For a buy: a close back above the 50-day average near 480 with SMH no longer falling, or AMD reporting on February 2 that its Q4 and 2027 outlook holds. For a short: a close below 429, or a cut to that outlook or to the OpenAI or Meta agreements.",
+  "update": {
+   "at": "2026-12-28T22:57:51-05:00",
+   "text": "A new review based only on AMD's own results and guidance still finds strong health and accelerating growth. It names reliance on OpenAI and Meta as a bigger risk than China export limits."
+  }
+ },
+ {
+  "ticker": "MU",
+  "name": "Micron Technology, Inc.",
+  "decision": "Hold",
+  "price": 680.21,
+  "at": "2026-12-31T19:35:27-05:00",
+  "reason": "The chart is in a downtrend with momentum weakening, and the December 28 news on Chinese rival CXMT and export controls is still a mild negative, so a buy has only Micron's strong results and low price of under 7 times trailing earnings behind it. A short has two mild signals, but support near $654 is much closer than any sensible stop. Past prices give a short about even odds, whether entering at $680 or waiting for a rally to about $746, and nothing here is strong enough to lift that to a call.",
+  "would_change": "For a buy: the $648-675 area holds and the price climbs back above its 20-day average near $746, or new company results or guidance show memory prices still rising. For a short: a close below $648, or a rally into $746-815 that fails, especially with news of falling memory prices or weaker orders.",
+  "update": {
+   "at": "2026-12-30T19:38:21-05:00",
+   "text": "The stock closed at $698, below support at $705, and its momentum turned negative, so the chart view moved from neutral to mildly negative. No new company news explains the slide."
+  }
+ },
+ {
+  "ticker": "MRVL",
+  "name": "Marvell Technology, Inc.",
+  "decision": "Hold",
+  "price": 155.48,
+  "at": "2026-12-31T19:33:50-05:00",
+  "reason": "The chart and the news lean against the stock: at 155.54 it is below its 20-day (157.96), 50-day (165.54) and 200-day (198.17) averages, the semiconductor fund SMH is in a downtrend, and the chip export bill due to become law on January 1 brings a risk of Chinese retaliation. Against a short, revenue grew 52% last quarter, the company guides to about 76% growth, and the stock has beaten SMH by 6 points over 20 days. Shorts tested on past prices, entering now or waiting for a bounce to about 165, started at 49% to 51%, short of the 55% a call needs.",
+  "would_change": "For a short: a close below 142, which would break the December base, or a confirmed Chinese countermeasure that hits Marvell's sales or the Lumentum deal. For a buy: a close above 177.50 with SMH out of its downtrend.",
+  "update": {
+   "at": "2026-12-29T07:34:26-05:00",
+   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
+  }
+ },
+ {
   "ticker": "LITE",
   "name": "Lumentum Holdings Inc.",
   "decision": "Hold",
@@ -596,81 +671,6 @@
   "update": {
    "at": "2026-12-28T23:44:20-05:00",
    "text": "The fundamentals were redone using only Corning's own results and guidance. On that basis the shares look expensive rather than fairly priced, which weakens the case for a buy."
-  }
- },
- {
-  "ticker": "HPE",
-  "name": "Hewlett Packard Enterprise Company",
-  "decision": "Hold",
-  "price": 48.46,
-  "at": "2026-12-31T12:07:15-05:00",
-  "reason": "The price slipped to about 48.44, into the chart's buy zone of 46.70-48.50, with no new company news behind the move. The company's results and the chart are both modestly positive, but the reward to the first resistance at 51.34 is about 3 dollars, while a stop beyond the 200-day average at 45.62 and outside ordinary daily swings sits near 44.70, almost 4 dollars down. Aiming past that resistance to 53.60 improves the balance, but past prices do not support enough confidence in it, and the technology sector fund is still in a downtrend.",
-  "would_change": "A close above 51.59, the November high, which would clear the nearest resistance, or the technology sector fund leaving its downtrend while HPE holds above 46.70. A close below 45.40 would end the case for buying.",
-  "update": {
-   "at": "2026-12-28T23:52:26-05:00",
-   "text": "A new review of HPE's own results and guidance is modestly positive, and the chart now leans slightly positive too. That is enough evidence to consider a buy, but the available entry, target and stop levels do not justify one."
-  }
- },
- {
-  "ticker": "MXL",
-  "name": "MaxLinear, Inc.",
-  "decision": "Hold",
-  "price": 43.53,
-  "at": "2026-12-31T11:09:45-05:00",
-  "reason": "The price touched 43.50, the top of the buy zone (41.00-43.50), but reaching the zone is not enough on its own. Only the company's results favor a buy: Q3 revenue grew 72% and the company guides Q4 to $240-260M, though that growth is not yet producing cash. Against that, the stock is in a downtrend below its 50-day (52.99) and 200-day (66.33) averages, and has lagged a semiconductor fund that is itself falling. News is neutral, and none was found that explains the drop.",
-  "would_change": "For a buy: the 41.00-43.50 zone holds and the price turns up through about 47, with chip stocks steadying, or company news that clearly improves the outlook. For a short: a close below 39.20, or a cut to guidance. The next earnings report is due January 28.",
-  "update": {
-   "at": "2026-12-30T18:51:11-05:00",
-   "text": "A US law tightening export controls on advanced semiconductors is due to take effect on January 1. MaxLinear ships much of its product to Hong Kong and mainland China, but we found no evidence yet that its chips are covered, so the decision is unchanged."
-  }
- },
- {
-  "ticker": "ENPH",
-  "name": "Enphase Energy, Inc.",
-  "decision": "Hold",
-  "price": 21.26,
-  "at": "2026-12-31T11:08:30-05:00",
-  "reason": "The price slipped to about $21.30, the top of the area where a buyer might step in, but nothing besides the price supports a buy: revenue fell 28.5% last quarter, guidance points to a drop of about 30% this quarter, and the stock is below its 50-day and 200-day averages. No news was found that explains the move. Shorting here with a target of $19.60 and a stop at $23.60 risks more than it could gain. Waiting to short at $23.00 with a stop at $25.40 starts at 53% odds on past prices, short of the 55% a call needs, and no new evidence justifies adding the difference.",
-  "would_change": "Toward a short: a rally into $22.90-24.30 that fails, or a close below $19.00. Toward a buy: a close above $25.10, or February 2 earnings showing US demand has stopped falling.",
-  "update": null
- },
- {
-  "ticker": "AMD",
-  "name": "Advanced Micro Devices, Inc.",
-  "decision": "Hold",
-  "price": 462.77,
-  "at": "2026-12-31T11:07:04-05:00",
-  "reason": "The price has dipped into the buy zone of 448 to 463, near its 200-day average, but that alone is not enough for a call. Buying at 462 with a target of 513, just under the last swing high, and a stop at 416 starts at slightly under even odds on past prices, and waiting for 450 is only slightly over even. The business is strong, with Q3 revenue up 45% and Q4 guided to about $17 billion, but the semiconductor fund SMH is down 31% over 60 days and new limits on AI chip exports to China are reported to start on January 1. Nothing new in the news explains the dip or adds a reason to buy it.",
-  "would_change": "A close back above the 50-day average near 482 with SMH no longer in a downtrend, or fourth-quarter results that confirm the $17 billion guidance and the 2027 growth outlook, would support a buy. A close below 429 would end the case for buying this dip.",
-  "update": {
-   "at": "2026-12-28T22:57:51-05:00",
-   "text": "A new review based only on AMD's own results and guidance still finds strong health and accelerating growth. It names reliance on OpenAI and Meta as a bigger risk than China export limits."
-  }
- },
- {
-  "ticker": "MU",
-  "name": "Micron Technology, Inc.",
-  "decision": "Hold",
-  "price": 694.24,
-  "at": "2026-12-31T10:16:55-05:00",
-  "reason": "The price has slipped into the buy zone ($654-694), but only just, and no new event explains the move. Micron's results are strong and it costs under 7 times trailing earnings, but the chart is in a downtrend and the December 28 news on Chinese rival CXMT and export controls still weighs, so a buy has only one of three signals behind it. A short has two mild ones, but support at $654-657 sits closer than any sensible stop, and past prices give it no better than even odds.",
-  "would_change": "For a buy: buyers defending $654-694 and a close back above the 20-day average near $748, or news that clearly lifts Micron's outlook. For a short: a close below $648, which would break the December low, or a failed rally into $748-814.",
-  "update": {
-   "at": "2026-12-30T19:38:21-05:00",
-   "text": "The stock closed at $698, below support at $705, and its momentum turned negative, so the chart view moved from neutral to mildly negative. No new company news explains the slide."
-  }
- },
- {
-  "ticker": "MRVL",
-  "name": "Marvell Technology, Inc.",
-  "decision": "Hold",
-  "price": 156.41,
-  "at": "2026-12-31T10:14:57-05:00",
-  "reason": "The price slipped to about 156, inside the 149 to 157 buy zone, but no new event explains it and only the business results favor a buy: revenue grew 52% last quarter and the company guides to about 76% growth next. The stock is still below its 50-day (167.24) and 200-day (197.84) averages, the semiconductor fund SMH is in a downtrend, and the chip export bill expected to become law on January 1 brings a risk of Chinese retaliation. Tested on past prices, a buy started at 51% and a short at 50% to 51%, short of the 55% a call needs.",
-  "would_change": "For a buy: a close back above the 50-day average near 167, or the export law passing without Chinese action against Marvell or the Lumentum deal while the 147 low holds. For a short: a close below 147, or China blocking the deal or naming Marvell in countermeasures.",
-  "update": {
-   "at": "2026-12-29T07:34:26-05:00",
-   "text": "The new US law limiting chip exports to China, expected to take effect around January 1, now counts against the stock for two weeks. Our previous review wrongly treated the news as neutral. The decision is still to hold."
   }
  }
 ]
