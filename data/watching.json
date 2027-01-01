@@ -1,5 +1,18 @@
 [
  {
+  "ticker": "GOOG",
+  "name": "Alphabet Inc.",
+  "decision": "Hold",
+  "price": 277.55,
+  "at": "2027-01-01T10:07:26-05:00",
+  "reason": "The price is in the 271.60-277.64 buy zone, but the zone alone is not a reason to buy: no new company event explains the move, and GOOG is in a downtrend at 277.68, below its 50-day (284.73) and 200-day (330.43) averages. The chart, the company's results and the news all point mildly down, but none strongly: free cash flow was -$9.1 billion in the third quarter and operating income has been flat for three quarters, against revenue growth of 24.7%. Short plans tested from today's price and from 284.50, 285 and 291 did not reach the confidence a call needs, and support at 271.60 and 266.91 is close below.",
+  "would_change": "For a short: a close below 266.90, or a rebound toward 292-298 that fails. For a buy: a close above 301.40, or fourth-quarter results on February 3 showing operating income growing again and 2027 capital spending the company can fund from its own cash flow.",
+  "update": {
+   "at": "2026-12-29T18:50:35-05:00",
+   "text": "Alphabet disclosed on December 29 that an intruder copied code from versions of two released Gemini 4 models on December 24-25. It reports no sign of access to customer, user or training data and says operations are normal, so we count it as a small negative."
+  }
+ },
+ {
   "ticker": "CVNA",
   "name": "Carvana Co.",
   "decision": "Hold",
@@ -278,19 +291,6 @@
   "reason": "The evidence still points in different directions. Lumentum's own results are strong, with revenue up 137% last quarter and guidance implying about 140% growth, but the all-stock sale to Marvell still needs clearance from the FTC and China, and China has threatened countermeasures to the US chip export bill. At 605.44 the stock is below its 20-day, 50-day and 200-day averages with fading momentum, and it has not yet turned up near the 575 to 600 range where a buy would be considered. Only the fundamentals favor a buy, and not strongly enough for a call.",
   "would_change": "For a buy: the price turning up from 575 to 600, or a close back above the 50-day average near 630, without new trouble for the Marvell deal. For a short: a close below 539, or a Chinese move against the deal. Earnings on February 2 and the merger vote on February 9 could also change the picture.",
   "update": null
- },
- {
-  "ticker": "GOOG",
-  "name": "Alphabet Inc.",
-  "decision": "Hold",
-  "price": 277.55,
-  "at": "2026-12-31T19:31:00-05:00",
-  "reason": "The chart, the company's results and the news all point mildly down, but none strongly. GOOG is in a downtrend at 277.68, below its 50-day (284.73) and 200-day (330.43) averages, and free cash flow was -$9.1 billion in the third quarter while operating income has been flat for three quarters. Against that, revenue grew 24.7%, and support at 271.60 and 266.91 is close below. Short plans tested from today's price and from 285 and 291 did not reach the confidence a call needs, and nothing supports a buy while the trend is down.",
-  "would_change": "A close below 266.90 would strengthen the case for a short, as would confirmation that Gemini model weights were stolen. A close above 301.40 would end the pattern of falling highs and open the case for a buy. The February 3 earnings report, with the 2027 capital spending figure, could settle it either way.",
-  "update": {
-   "at": "2026-12-29T18:50:35-05:00",
-   "text": "Alphabet disclosed on December 29 that an intruder copied code from versions of two released Gemini 4 models on December 24-25. It reports no sign of access to customer, user or training data and says operations are normal, so we count it as a small negative."
-  }
  },
  {
   "ticker": "CRDO",
